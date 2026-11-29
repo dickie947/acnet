@@ -1,12 +1,33 @@
 {
- "updated": "2026-11-28T06:42:18Z",
+ "updated": "2026-11-29T06:42:39Z",
  "items": [
+  {
+   "t": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+   "s": "nasa.gov",
+   "d": "2026-11-28",
+   "f": "2026-11-29T06:42:39Z"
+  },
+  {
+   "t": "NASA, Partners' Preps on Track for Sunday Space Station Cargo Launch",
+   "u": "https://nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch",
+   "s": "nasa.gov",
+   "d": "2026-11-27",
+   "f": "2026-11-29T06:42:39Z"
+  },
   {
    "t": "Venus shines at its brightest in the predawn sky this week. Here's where to look",
    "u": "https://space.com/stargazing/venus-shines-at-its-brightest-in-the-predawn-sky-this-week-heres-where-to-look-nov-27-2026",
    "s": "space.com",
    "d": "2026-11-27",
    "f": "2026-11-27T06:42:42Z"
+  },
+  {
+   "t": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video)",
+   "u": "https://space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live",
+   "s": "space.com",
+   "d": "2026-11-26",
+   "f": "2026-11-29T06:42:39Z"
   },
   {
    "t": "Progress Cargo Craft Docks to Station on Thanksgiving Day",
@@ -539,27 +560,6 @@
    "s": "nasaspaceflight.com",
    "d": "2026-10-20",
    "f": "2026-11-08T06:37:33Z"
-  },
-  {
-   "d": "2026-10-20",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "esa.int",
-   "t": "Lunar Link complete and ready for a new adventure",
-   "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Lunar_Link_complete_and_ready_for_a_new_adventure"
-  },
-  {
-   "d": "2026-10-20",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "esa.int",
-   "t": "Welcoming MetOp-SG-B1 to French Guiana",
-   "u": "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/MetOp_Second_Generation/MetOp-SG-B1_weather_satellite_arrives_at_Europe_s_Spaceport"
-  },
-  {
-   "d": "2026-10-19",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "esa.int",
-   "t": "Science and technology for the Moon",
-   "u": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Science_and_technology_for_the_Moon"
   }
  ],
  "failed": [
