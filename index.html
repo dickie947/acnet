@@ -509,7 +509,7 @@ var SYNC=(function(){
       });
     }).then(function(){
       var d=new Date(); last=("0"+d.getHours()).slice(-2)+":"+("0"+d.getMinutes()).slice(-2); status="OK";
-    }).catch(function(e){ status="ERROR"; err=(e&&e.message)||"FAILED"; })
+    }).catch(function(e){ status="ERROR"; err=((e&&e.message)||"FAILED")+((e&&e.name==="TypeError")?" (network blocked?)":""); })
     .then(function(){ busy=false; draw(); if(again){again=false; later()} });
   }
   function later(){clearTimeout(timer); timer=setTimeout(run,2500)}
@@ -523,7 +523,7 @@ var SYNC=(function(){
     var el=document.getElementById("sync"); if(!el) return;
     var h="";
     if(cfg){
-      h='<b>SYNC</b> '+(status==="ERROR"?'<span class="err">error: '+err+'</span>':status==="SYNCING"?'syncing…':'on'+(last?' · synced '+last:''))+
+      h='<b>SYNC</b> '+(status==="ERROR"?'<span class="err">error: '+err+'</span>':status==="SYNCING"?'syncing…':'on'+(last?' · synced '+last:'')+' · '+Object.keys(readMap).length+' read · gist '+(cfg.g?cfg.g.slice(-4):'?'))+
         ' <button type="button" data-a="now">Sync now</button><button type="button" data-a="off">Turn off</button>';
     }else{
       h='<b>SYNC</b> off <button type="button" data-a="setup">Set up</button>';
