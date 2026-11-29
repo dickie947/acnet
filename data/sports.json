@@ -159,7 +159,7 @@
   "podium": null,
   "podiumLabel": null,
   "score": "FT  LFC 4 - 0 MUN",
-  "source": "FOX SPORTS / LIVERPOOLFC.COM / SKY SPORTS",
+  "source": "FOX SPORTS / LIVERPOOLFC.COM / SKY SPORTS / SOCCERNEWS",
   "table": [
    [
     "ARSENAL",
@@ -199,7 +199,7 @@
    ],
    [
     "CHELSEA",
-    "11",
+    "12",
     "16"
    ],
    [
@@ -233,6 +233,11 @@
     "12"
    ],
    [
+    "NOTTINGHAM FOREST",
+    "12",
+    "12"
+   ],
+   [
     "FULHAM",
     "11",
     "11"
@@ -241,11 +246,6 @@
     "IPSWICH TOWN",
     "11",
     "11"
-   ],
-   [
-    "NOTTINGHAM FOREST",
-    "11",
-    "9"
    ],
    [
     "SUNDERLAND",
@@ -264,6 +264,6 @@
    ]
   ],
   "tableLabel": "PREMIER LEAGUE  (PLD / PTS)",
-  "updated": "2026-11-25T06:55:00Z"
+  "updated": "2026-11-29T06:42:00Z"
  }
 }
