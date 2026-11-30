@@ -1,58 +1,58 @@
 {
  "f1": {
   "last": [
-   "LAS VEGAS GRAND PRIX",
-   "22 Nov 2026",
-   "Las Vegas, USA"
-  ],
-  "next": [
    "QATAR GRAND PRIX",
    "29 Nov 2026",
    "Lusail, Qatar"
   ],
+  "next": [
+   "ABU DHABI GRAND PRIX",
+   "06 Dec 2026",
+   "Yas Marina, UAE"
+  ],
   "podium": [
-   "VERSTAPPEN (RED BULL)",
-   "NORRIS (MCLAREN)",
+   "ANTONELLI (MERCEDES)",
+   "RUSSELL (MERCEDES)",
    "PIASTRI (MCLAREN)"
   ],
   "podiumLabel": "LAST RACE PODIUM",
-  "source": "RACINGNEWS365",
+  "source": "GPBLOG / NBC / RACINGNEWS365",
   "table": [
    [
     "ANTONELLI",
-    "402"
+    "427"
    ],
    [
     "VERSTAPPEN",
-    "304"
-   ],
-   [
-    "HAMILTON",
-    "267"
+    "316"
    ],
    [
     "RUSSELL",
-    "264"
+    "282"
+   ],
+   [
+    "HAMILTON",
+    "275"
    ],
    [
     "NORRIS",
-    "264"
+    "274"
    ],
    [
     "LECLERC",
-    "250"
+    "256"
    ],
    [
     "PIASTRI",
-    "167"
+    "182"
    ],
    [
     "HADJAR",
-    "122"
+    "126"
    ],
    [
     "LAWSON",
-    "89"
+    "91"
    ],
    [
     "GASLY",
@@ -60,7 +60,7 @@
    ]
   ],
   "tableLabel": "DRIVERS CHAMPIONSHIP",
-  "updated": "2026-11-23T06:45:00Z"
+  "updated": "2026-11-30T06:50:00Z"
  },
  "wec": {
   "last": [
@@ -145,21 +145,21 @@
  },
  "lfc": {
   "last": [
-   "MANCHESTER UNITED",
-   "22 Nov 2026",
-   "Anfield \u00b7 HOME"
+   "EVERTON",
+   "29 Nov 2026",
+   "Hill Dickinson Stadium \u00b7 AWAY"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "EVERTON",
-   "28 Nov 2026 15:00",
-   "Hill Dickinson Stadium \u00b7 AWAY"
+   "SUNDERLAND",
+   "02 Dec 2026 19:30",
+   "Anfield \u00b7 HOME"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  LFC 4 - 0 MUN",
-  "source": "FOX SPORTS / LIVERPOOLFC.COM / SKY SPORTS / SOCCERNEWS",
+  "score": "FT  EVE 1 - 1 LFC",
+  "source": "PREMIERLEAGUE.COM / SKY SPORTS / LIVESCORE",
   "table": [
    [
     "ARSENAL",
@@ -263,7 +263,7 @@
     "7"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS)",
-  "updated": "2026-11-29T06:42:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER MW11",
+  "updated": "2026-11-30T06:50:00Z"
  }
 }
