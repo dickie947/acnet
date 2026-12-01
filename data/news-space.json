@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:43:02Z",
+ "updated": "2026-12-01T06:42:52Z",
  "items": [
   {
    "t": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
@@ -35,6 +35,13 @@
    "s": "nasa.gov",
    "d": "2026-11-26",
    "f": "2026-11-27T06:42:42Z"
+  },
+  {
+   "t": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-26",
+   "f": "2026-12-01T06:42:52Z"
   },
   {
    "t": "Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch",
@@ -553,13 +560,6 @@
    "s": "nasaspaceflight.com",
    "d": "2026-10-26",
    "f": "2026-11-20T06:42:50Z"
-  },
-  {
-   "d": "2026-10-26",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "nasa.gov",
-   "t": "NASA's Perseverance Offers Clues to Protect Crews From Mars Dust",
-   "u": "https://www.nasa.gov/missions/mars-2020-perseverance/nasas-perseverance-offers-clues-to-protect-crews-from-mars-dust/"
   }
  ],
  "failed": [
