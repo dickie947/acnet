@@ -1,20 +1,21 @@
 {
- "date": "2026 Nov 1",
- "issue": "JSR 861",
+ "date": "2026 Dec 1",
+ "issue": "JSR 862",
  "items": [
-  "ISS Expedition 75 under way: Crew-13 Dragon docked Oct 1, Crew-12 landed Oct 8",
-  "Cygnus NG-24 unberthed Oct 9 and burned up over the South Pacific Oct 12",
-  "Dragon CRS-35 docked Oct 15 carrying two IROSA solar arrays; EVA-100 on Oct 29 installed the 2A array on P4",
-  "Falcon Heavy launched NROL-97 from KSC on Oct 2",
-  "21 SDA Tranche 1 Transport Layer satellites launched Oct 10; USSF-481 flew Oct 16",
-  "Starlink Group 15 launches on Oct 13, 23, 27 and 31 from Vandenberg",
-  "Transporter 18 (Oct 1) and Bandwagon 5 (Oct 20) rideshares flew",
-  "JAXA H3 launched the MMX Phobos sample-return probe Oct 19; it left Earth's Hill sphere Oct 24; capsule due back at Woomera in 2031",
-  "China: Xingwang batches on CZ-12 and CZ-8A, Yaogan 50, 53 and 56 launches, Landspace Zhuque-2E orbital computing sats",
-  "Rocket Lab Electron launched three Hawk sigint satellites Oct 23",
-  "ISRO GSLV Mk II put NVS-03 into geotransfer orbit Oct 30",
-  "Starship V3 test flight with Ship 41 on Sep 28"
+  "ISS Expedition 75: US EVA-101 spacewalk on 5 Nov moved and deployed the 3B IROSA solar array.",
+  "Progress MS-36 docked at Rassvet on 26 Nov; Dragon CRS-35 splashed down 21 Nov; Cygnus NG-25 launched 29 Nov.",
+  "China: Shenzhou-24 launched 25 Nov with Tang Hongbo, Wu Yi and Pakistan's Muhammad Zeeshan Ali, docking the same day.",
+  "Shenzhou-23 crew landed 29 Nov; Zhu Yangzhu stays aboard Tiangong to chase a Chinese orbital duration record.",
+  "Starship Flight 15: Ship 42 reached orbit with 26 V3 Starlinks and was caught at the tower; the booster was lost near the water.",
+  "SpaceX flew six national security launches in November, including an NRO Starshield batch of 8 satellites.",
+  "China's November was busy: Yaogan sigint and radar satellites, Xingwang internet batches and the Tanluzhe radio astronomy pathfinder.",
+  "CAS Space put 18 Qianfan internet satellites up on a Lijian-2; Galactic Energy's Ceres-2 flew four payloads.",
+  "Rocket Lab flew its 100th Electron launch, carrying a QPS-SAR radar satellite for iQPS.",
+  "Vulcan VC6L failed on 15 Nov after low first-stage thrust; its 40 Amazon Leo satellites were lost on reentry.",
+  "Ariane 64 launched Amazon Leo satellites on 24 Nov; Russia launched Glonass (7 Nov) and a Soyuz/Fregat imaging mission (14 Nov).",
+  "BepiColombo's Mercury orbit insertion burn on 21 Nov cut off early; final orbit details still pending.",
+  "ESA's Hera has reached Didymos and is imaging the DART crater on Dimorphos from 25 to 40 km away."
  ],
- "updated": "2026-11-02T17:30:00Z",
+ "updated": "2026-12-03T10:35:54Z",
  "url": "https://planet4589.org/space/jsr/jsr.html"
 }
