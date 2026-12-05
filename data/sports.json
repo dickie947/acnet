@@ -145,87 +145,87 @@
  },
  "lfc": {
   "last": [
-   "EVERTON",
-   "29 Nov 2026",
-   "Hill Dickinson Stadium \u00b7 AWAY"
+   "SUNDERLAND",
+   "02 Dec 2026",
+   "Anfield \u00b7 HOME"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "SUNDERLAND",
-   "02 Dec 2026 19:30",
-   "Anfield \u00b7 HOME"
+   "CHELSEA",
+   "05 Dec 2026 12:30",
+   "Stamford Bridge \u00b7 AWAY"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  EVE 1 - 1 LFC",
-  "source": "ESPN / PREMIERLEAGUE.COM / SKY SPORTS",
+  "score": "FT  LFC 2 - 1 SUN",
+  "source": "ESPN / SPORTSCHAU / FOTMOB / LIVESCORE",
   "table": [
    [
     "ARSENAL",
-    "12",
-    "29"
+    "13",
+    "30"
    ],
    [
     "MANCHESTER CITY",
-    "12",
-    "23"
-   ],
-   [
-    "BRIGHTON & HOVE ALBION",
-    "12",
-    "22"
+    "13",
+    "26"
    ],
    [
     "LIVERPOOL",
-    "12",
-    "22",
+    "13",
+    "25",
     "hl"
    ],
    [
+    "BRIGHTON & HOVE ALBION",
+    "13",
+    "23"
+   ],
+   [
     "AFC BOURNEMOUTH",
-    "12",
-    "21"
+    "13",
+    "22"
    ],
    [
     "BRENTFORD",
-    "12",
-    "20"
+    "13",
+    "21"
    ],
    [
     "LEEDS UNITED",
-    "12",
+    "13",
     "20"
    ],
    [
     "TOTTENHAM HOTSPUR",
-    "12",
-    "18"
-   ],
-   [
-    "HULL CITY",
-    "12",
-    "17"
-   ],
-   [
-    "EVERTON",
-    "12",
-    "17"
+    "13",
+    "19"
    ],
    [
     "CHELSEA",
-    "12",
-    "16"
+    "13",
+    "19"
    ],
    [
     "NEWCASTLE UNITED",
-    "12",
-    "16"
+    "13",
+    "19"
+   ],
+   [
+    "HULL CITY",
+    "13",
+    "18"
    ],
    [
     "ASTON VILLA",
-    "12",
-    "15"
+    "13",
+    "18"
+   ],
+   [
+    "EVERTON",
+    "13",
+    "17"
    ],
    [
     "COVENTRY CITY",
@@ -234,7 +234,12 @@
    ],
    [
     "NOTTINGHAM FOREST",
-    "12",
+    "13",
+    "13"
+   ],
+   [
+    "FULHAM",
+    "13",
     "12"
    ],
    [
@@ -243,27 +248,22 @@
     "12"
    ],
    [
-    "FULHAM",
-    "12",
-    "11"
-   ],
-   [
     "SUNDERLAND",
-    "12",
+    "13",
     "9"
    ],
    [
     "MANCHESTER UNITED",
-    "12",
+    "13",
     "8"
    ],
    [
     "CRYSTAL PALACE",
-    "12",
+    "13",
     "7"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 29 NOV",
-  "updated": "2026-12-04T06:45:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 2 DEC",
+  "updated": "2026-12-05T06:50:00Z"
  }
 }
