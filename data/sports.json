@@ -145,21 +145,21 @@
  },
  "lfc": {
   "last": [
-   "SUNDERLAND",
-   "02 Dec 2026",
-   "Anfield \u00b7 HOME"
+   "CHELSEA",
+   "05 Dec 2026",
+   "Stamford Bridge \u00b7 AWAY"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "CHELSEA",
-   "05 Dec 2026 12:30",
-   "Stamford Bridge \u00b7 AWAY"
+   "FC PORTO (UCL)",
+   "09 Dec 2026 20:00",
+   "Anfield \u00b7 HOME"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  LFC 2 - 1 SUN",
-  "source": "ESPN / SPORTSCHAU / FOTMOB / LIVESCORE",
+  "score": "FT  CHE 3 - 0 LFC",
+  "source": "LIVERPOOLFC.COM / ESPN / SPORTSCHAU / FOTMOB / LIVESCORE",
   "table": [
    [
     "ARSENAL",
@@ -264,6 +264,6 @@
    ]
   ],
   "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 2 DEC",
-  "updated": "2026-12-05T06:50:00Z"
+  "updated": "2026-12-06T06:36:00Z"
  }
 }
