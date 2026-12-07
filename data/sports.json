@@ -1,22 +1,22 @@
 {
  "f1": {
   "last": [
-   "QATAR GRAND PRIX",
-   "29 Nov 2026",
-   "Lusail, Qatar"
-  ],
-  "next": [
    "ABU DHABI GRAND PRIX",
    "06 Dec 2026",
    "Yas Marina, UAE"
   ],
+  "next": [
+   "BAHRAIN GRAND PRIX",
+   "14 Mar 2027",
+   "Bahrain"
+  ],
   "podium": [
-   "ANTONELLI (MERCEDES)",
-   "RUSSELL (MERCEDES)",
-   "PIASTRI (MCLAREN)"
+   "VERSTAPPEN (RED BULL)",
+   "PIASTRI (MCLAREN)",
+   "ANTONELLI (MERCEDES)"
   ],
   "podiumLabel": "LAST RACE PODIUM",
-  "source": "GPBLOG / NBC / RACINGNEWS365",
+  "source": "FORMULAONEHISTORY / ABC NEWS (AP) / GPBLOG",
   "table": [
    [
     "ANTONELLI",
@@ -59,8 +59,8 @@
     "52"
    ]
   ],
-  "tableLabel": "DRIVERS CHAMPIONSHIP",
-  "updated": "2026-11-30T06:50:00Z"
+  "tableLabel": "DRIVERS (AFTER R22 QATAR)",
+  "updated": "2026-12-07T06:50:00Z"
  },
  "wec": {
   "last": [
