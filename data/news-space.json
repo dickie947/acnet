@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:42:03Z",
+ "updated": "2026-12-07T06:42:15Z",
  "items": [
   {
    "t": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
@@ -563,16 +563,13 @@
   }
  ],
  "failed": [
-  "NASA",
-  "ScienceDaily",
-  "ESA Exploration",
-  "ESA Space Science",
-  "ESA Observing the Earth",
-  "NASA ISS news",
-  "Space.com",
-  "SpaceNews",
-  "UK Space Agency",
-  "UKspace",
-  "ADS Advance"
+  "nasa.gov",
+  "sciencedaily.com",
+  "esa.int",
+  "space.com",
+  "spacenews.com",
+  "gov.uk",
+  "ukspace.org",
+  "adsadvance.co.uk"
  ]
 }
