@@ -16,39 +16,39 @@
    "ANTONELLI (MERCEDES)"
   ],
   "podiumLabel": "LAST RACE PODIUM",
-  "source": "FORMULAONEHISTORY / ABC NEWS (AP) / GPBLOG",
+  "source": "FORMULA1.COM / FORMULAONEHISTORY",
   "table": [
    [
     "ANTONELLI",
-    "427"
+    "442"
    ],
    [
     "VERSTAPPEN",
-    "316"
+    "341"
    ],
    [
     "RUSSELL",
-    "282"
-   ],
-   [
-    "HAMILTON",
-    "275"
+    "294"
    ],
    [
     "NORRIS",
-    "274"
+    "284"
+   ],
+   [
+    "HAMILTON",
+    "283"
    ],
    [
     "LECLERC",
-    "256"
+    "262"
    ],
    [
     "PIASTRI",
-    "182"
+    "200"
    ],
    [
     "HADJAR",
-    "126"
+    "130"
    ],
    [
     "LAWSON",
@@ -56,11 +56,11 @@
    ],
    [
     "GASLY",
-    "52"
+    "54"
    ]
   ],
-  "tableLabel": "DRIVERS (AFTER R22 QATAR)",
-  "updated": "2026-12-07T06:50:00Z"
+  "tableLabel": "DRIVERS (AFTER R23 ABU DHABI)",
+  "updated": "2026-12-08T06:40:00Z"
  },
  "wec": {
   "last": [
@@ -159,111 +159,111 @@
   "podium": null,
   "podiumLabel": null,
   "score": "FT  CHE 3 - 0 LFC",
-  "source": "LIVERPOOLFC.COM / ESPN / SPORTSCHAU / FOTMOB / LIVESCORE",
+  "source": "SPORTSCHAU / LIVERPOOLFC.COM",
   "table": [
    [
     "ARSENAL",
-    "13",
-    "30"
+    "14",
+    "31"
    ],
    [
     "MANCHESTER CITY",
-    "13",
-    "26"
+    "14",
+    "27"
    ],
    [
     "LIVERPOOL",
-    "13",
+    "14",
     "25",
     "hl"
    ],
    [
     "BRIGHTON & HOVE ALBION",
-    "13",
-    "23"
-   ],
-   [
-    "AFC BOURNEMOUTH",
-    "13",
-    "22"
-   ],
-   [
-    "BRENTFORD",
-    "13",
-    "21"
+    "14",
+    "24"
    ],
    [
     "LEEDS UNITED",
-    "13",
-    "20"
+    "14",
+    "23"
    ],
    [
-    "TOTTENHAM HOTSPUR",
-    "13",
-    "19"
+    "BRENTFORD",
+    "14",
+    "22"
    ],
    [
     "CHELSEA",
-    "13",
+    "14",
+    "22"
+   ],
+   [
+    "AFC BOURNEMOUTH",
+    "14",
+    "22"
+   ],
+   [
+    "HULL CITY",
+    "14",
+    "21"
+   ],
+   [
+    "TOTTENHAM HOTSPUR",
+    "14",
+    "20"
+   ],
+   [
+    "ASTON VILLA",
+    "14",
     "19"
    ],
    [
     "NEWCASTLE UNITED",
-    "13",
+    "14",
     "19"
    ],
    [
-    "HULL CITY",
-    "13",
-    "18"
-   ],
-   [
-    "ASTON VILLA",
-    "13",
-    "18"
-   ],
-   [
     "EVERTON",
-    "13",
-    "17"
+    "14",
+    "18"
    ],
    [
     "COVENTRY CITY",
-    "13",
+    "14",
     "15"
    ],
    [
     "NOTTINGHAM FOREST",
-    "13",
-    "13"
+    "14",
+    "14"
    ],
    [
     "FULHAM",
-    "13",
-    "12"
+    "14",
+    "13"
    ],
    [
     "IPSWICH TOWN",
-    "13",
+    "14",
     "12"
    ],
    [
     "SUNDERLAND",
-    "13",
-    "9"
+    "14",
+    "12"
    ],
    [
     "MANCHESTER UNITED",
-    "13",
-    "8"
+    "14",
+    "11"
    ],
    [
     "CRYSTAL PALACE",
-    "13",
-    "7"
+    "14",
+    "8"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 2 DEC",
-  "updated": "2026-12-06T06:36:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 5 DEC",
+  "updated": "2026-12-08T06:40:00Z"
  }
 }
