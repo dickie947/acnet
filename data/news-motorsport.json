@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:36:08Z",
+ "updated": "2026-12-10T06:36:10Z",
  "items": [
   {
    "t": "Who slept best last night: Gianpiero Lambiase",
@@ -42,6 +42,20 @@
    "s": "motorsport.com",
    "d": null,
    "f": "2026-12-07T06:36:16Z"
+  },
+  {
+   "t": "F1 Abu Dhabi GP: Max Verstappen beats Oscar Piastri to sensational victory",
+   "u": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/",
+   "s": "motorsport.com",
+   "d": "2026-12-07",
+   "f": "2026-12-10T06:36:10Z"
+  },
+  {
+   "t": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+   "u": "https://motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123",
+   "s": "motorsport.com",
+   "d": "2026-12-07",
+   "f": "2026-12-10T06:36:10Z"
   },
   {
    "t": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
@@ -546,20 +560,6 @@
    "s": "motorsport.com",
    "d": null,
    "f": "2026-11-10T06:36:17Z"
-  },
-  {
-   "t": "WEC Monza: Cadillac wins chaotic finale, #8 Toyota seals drivers’ title",
-   "u": "https://www.motorsport.com/wec/news/wec-monza-cadillac-wins-chaotic-finale-8-toyota-seals-drivers-title/10872984/",
-   "s": "motorsport.com",
-   "d": null,
-   "f": "2026-11-09T06:36:42Z"
-  },
-  {
-   "t": "Winners and losers from F1's chaotic Brazilian Grand Prix",
-   "u": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-chaotic-brazilian-grand-prix/10873189/",
-   "s": "motorsport.com",
-   "d": null,
-   "f": "2026-11-09T06:36:42Z"
   }
  ],
  "failed": [
