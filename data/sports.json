@@ -145,21 +145,21 @@
  },
  "lfc": {
   "last": [
-   "FC PORTO (UCL)",
-   "09 Dec 2026",
+   "LEEDS UNITED",
+   "12 Dec 2026",
    "Anfield \u00b7 HOME"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "LEEDS UNITED",
-   "12 Dec 2026 15:00",
+   "AFC BOURNEMOUTH (CARABAO CUP)",
+   "16 Dec 2026 20:00",
    "Anfield \u00b7 HOME"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  LFC 1 - 2 POR",
-  "source": "SKY SPORTS / LIVERPOOLFC.COM / KOPTALK",
+  "score": "FT  LFC 0 - 0 LEE",
+  "source": "LIVERPOOLFC.COM / SKY SPORTS / FOOTBALLWEBPAGES / VAVEL",
   "table": [
    [
     "ARSENAL",
@@ -168,14 +168,19 @@
    ],
    [
     "MANCHESTER CITY",
-    "14",
-    "27"
+    "15",
+    "28"
    ],
    [
     "LIVERPOOL",
-    "14",
-    "25",
+    "15",
+    "26",
     "hl"
+   ],
+   [
+    "BRENTFORD",
+    "15",
+    "25"
    ],
    [
     "BRIGHTON & HOVE ALBION",
@@ -184,22 +189,22 @@
    ],
    [
     "LEEDS UNITED",
-    "14",
-    "23"
-   ],
-   [
-    "BRENTFORD",
-    "14",
-    "22"
+    "15",
+    "24"
    ],
    [
     "CHELSEA",
-    "14",
-    "22"
+    "15",
+    "23"
    ],
    [
     "AFC BOURNEMOUTH",
     "14",
+    "22"
+   ],
+   [
+    "NEWCASTLE UNITED",
+    "15",
     "22"
    ],
    [
@@ -214,11 +219,6 @@
    ],
    [
     "ASTON VILLA",
-    "14",
-    "19"
-   ],
-   [
-    "NEWCASTLE UNITED",
     "14",
     "19"
    ],
@@ -239,17 +239,17 @@
    ],
    [
     "FULHAM",
-    "14",
+    "15",
     "13"
-   ],
-   [
-    "IPSWICH TOWN",
-    "14",
-    "12"
    ],
    [
     "SUNDERLAND",
     "14",
+    "12"
+   ],
+   [
+    "IPSWICH TOWN",
+    "15",
     "12"
    ],
    [
@@ -263,7 +263,7 @@
     "8"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 5 DEC",
-  "updated": "2026-12-10T06:50:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 12 DEC",
+  "updated": "2026-12-13T06:35:00Z"
  }
 }
