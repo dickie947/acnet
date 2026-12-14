@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:31:17Z",
+ "updated": "2026-12-14T05:46:16Z",
  "items": [
   {
    "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
@@ -79,10 +79,24 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
+   "t": "Russian cargo spacecraft spotted over Africa on its way to the ISS",
+   "u": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
+   "s": "space.com",
+   "d": "2026-12-07",
+   "f": "2026-12-14T05:46:16Z"
+  },
+  {
    "t": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
    "s": "nasa.gov",
    "d": "2026-12-03",
+   "f": "2026-12-14T05:31:17Z"
+  },
+  {
+   "t": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-02",
    "f": "2026-12-14T05:31:17Z"
   },
   {
@@ -91,13 +105,6 @@
    "s": "nasa.gov",
    "d": "2026-12-02",
    "f": "2026-12-03T06:42:45Z"
-  },
-  {
-   "t": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-02",
-   "f": "2026-12-14T05:31:17Z"
   },
   {
    "t": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
@@ -121,6 +128,13 @@
    "f": "2026-11-27T06:42:42Z"
   },
   {
+   "t": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-26",
+   "f": "2026-12-01T06:42:52Z"
+  },
+  {
    "t": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video)",
    "u": "https://space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live",
    "s": "space.com",
@@ -135,11 +149,18 @@
    "f": "2026-11-27T06:42:42Z"
   },
   {
-   "t": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "t": "Progress Cargo Craft Counts Down to Launch from Kazakhstan",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/",
+   "s": "nasa.gov",
+   "d": "2026-11-24",
+   "f": "2026-11-30T06:43:02Z"
+  },
+  {
+   "t": "A space telescope hunting for dark matter just discovered something unexpected",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
    "s": "sciencedaily.com",
-   "d": "2026-11-26",
-   "f": "2026-12-01T06:42:52Z"
+   "d": "2026-11-24",
+   "f": "2026-11-30T06:43:02Z"
   },
   {
    "t": "Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch",
@@ -156,17 +177,10 @@
    "f": "2026-11-26T06:42:48Z"
   },
   {
-   "t": "Progress Cargo Craft Counts Down to Launch from Kazakhstan",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/",
+   "t": "Advanced Biomedical Research Tops Crew Schedule Aboard Station",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
    "s": "nasa.gov",
-   "d": "2026-11-24",
-   "f": "2026-11-30T06:43:02Z"
-  },
-  {
-   "t": "A space telescope hunting for dark matter just discovered something unexpected",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-24",
+   "d": "2026-11-23",
    "f": "2026-11-30T06:43:02Z"
   },
   {
@@ -191,10 +205,10 @@
    "f": "2026-11-23T06:45:00Z"
   },
   {
-   "t": "Advanced Biomedical Research Tops Crew Schedule Aboard Station",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
+   "t": "Dragon Undocks from Station Packed With Science and Cargo",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
    "s": "nasa.gov",
-   "d": "2026-11-23",
+   "d": "2026-11-20",
    "f": "2026-11-30T06:43:02Z"
   },
   {
@@ -203,13 +217,6 @@
    "s": "nasa.gov",
    "d": "2026-11-20",
    "f": "2026-11-23T06:45:00Z"
-  },
-  {
-   "t": "Dragon Undocks from Station Packed With Science and Cargo",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
-   "s": "nasa.gov",
-   "d": "2026-11-20",
-   "f": "2026-11-30T06:43:02Z"
   },
   {
    "t": "Two massive stars may be secretly feeding the Milky Way's supermassive black hole",
@@ -542,11 +549,10 @@
   }
  ],
  "failed": [
-  "space.com",
+  "esa.int",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk",
-  "esa.int"
+  "adsadvance.co.uk"
  ]
 }
