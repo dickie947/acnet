@@ -2,8 +2,6 @@
  "failed": [
   "esa.int",
   "nature.com",
-  "ati.org.uk",
-  "turing.ac.uk",
   "sciencedaily.com",
   "bas.ac.uk",
   "aria.org.uk",
@@ -47,11 +45,25 @@
    "f": "2026-12-14T05:40:51Z"
   },
   {
+   "t": "Preparing UK aerospace for a generational opportunity",
+   "u": "https://www.ati.org.uk/news-events/news/preparing-uk-aerospace-for-a-generational-opportunity/",
+   "s": "ati.org.uk",
+   "d": "2026-12-10",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
    "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
    "s": "nasa.gov",
    "d": "2026-12-09",
    "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "Two new members appointed to the Turing's Board of Trustees",
+   "u": "https://www.turing.ac.uk/news/two-new-members-appointed-turings-board-trustees-0",
+   "s": "turing.ac.uk",
+   "d": "2026-12-03",
+   "f": "2026-12-14T06:12:02Z"
   },
   {
    "t": "NASA Wallops to Support December Sounding Rocket Launch",
@@ -61,11 +73,39 @@
    "f": "2026-12-14T05:40:51Z"
   },
   {
+   "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
+   "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
+   "s": "turing.ac.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
    "t": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
    "u": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm",
    "s": "sciencedaily.com",
    "d": "2026-11-20",
    "f": "2026-11-28T06:43:12Z"
+  },
+  {
+   "t": "Winners announced for ATI Awards 2026",
+   "u": "https://www.ati.org.uk/news-events/news/winners-announced-for-ati-awards-2026/",
+   "s": "ati.org.uk",
+   "d": "2026-11-19",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "New policy roadmap sets out practical steps to reduce UK's exposure to AI disruption",
+   "u": "https://www.turing.ac.uk/news/new-policy-roadmap-sets-out-practical-steps-reduce-uks-exposure-ai-disruption",
+   "s": "turing.ac.uk",
+   "d": "2026-11-18",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "UK needs new AI capabilities, as threats evolve faster than our ability to respond, Turing CEO warns",
+   "u": "https://www.turing.ac.uk/news/uk-needs-new-ai-capabilities-threats-evolve-faster-our-ability-respond-turing-ceo-warns",
+   "s": "turing.ac.uk",
+   "d": "2026-11-17",
+   "f": "2026-12-14T06:12:02Z"
   },
   {
    "t": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
@@ -80,6 +120,13 @@
    "s": "sciencedaily.com",
    "d": "2026-11-15",
    "f": "2026-11-28T06:43:12Z"
+  },
+  {
+   "t": "ATI sets out priorities to secure UK share of growing aerospace assembly market",
+   "u": "https://www.ati.org.uk/news-events/news/ati-sets-out-priorities-to-secure-uk-share-of-growing-aerospace-assembly-market/",
+   "s": "ati.org.uk",
+   "d": "2026-11-12",
+   "f": "2026-12-14T06:12:02Z"
   },
   {
    "d": "2026-11-08",
@@ -117,6 +164,13 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261103003154.htm"
   },
   {
+   "t": "The Alan Turing Institute appoints new Chair of the Board",
+   "u": "https://www.turing.ac.uk/news/alan-turing-institute-appoints-new-chair-board",
+   "s": "turing.ac.uk",
+   "d": "2026-11-03",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
    "d": "2026-11-02",
    "f": "2026-11-02T17:45:00Z",
    "s": "esa.int",
@@ -138,5 +192,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261101010538.htm"
   }
  ],
- "updated": "2026-12-14T05:40:51Z"
+ "updated": "2026-12-14T06:12:02Z"
 }
