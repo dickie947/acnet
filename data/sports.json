@@ -159,17 +159,22 @@
   "podium": null,
   "podiumLabel": null,
   "score": "FT  LFC 0 - 0 LEE",
-  "source": "LIVERPOOLFC.COM / SKY SPORTS / FOOTBALLWEBPAGES / VAVEL",
+  "source": "FOOTBALLWEBPAGES / LIVERPOOLFC.COM / SKY SPORTS",
   "table": [
    [
     "ARSENAL",
-    "14",
-    "31"
+    "15",
+    "34"
    ],
    [
     "MANCHESTER CITY",
     "15",
     "28"
+   ],
+   [
+    "BRIGHTON & HOVE ALBION",
+    "15",
+    "27"
    ],
    [
     "LIVERPOOL",
@@ -183,11 +188,6 @@
     "25"
    ],
    [
-    "BRIGHTON & HOVE ALBION",
-    "14",
-    "24"
-   ],
-   [
     "LEEDS UNITED",
     "15",
     "24"
@@ -198,12 +198,17 @@
     "23"
    ],
    [
-    "AFC BOURNEMOUTH",
-    "14",
+    "ASTON VILLA",
+    "15",
     "22"
    ],
    [
     "NEWCASTLE UNITED",
+    "15",
+    "22"
+   ],
+   [
+    "AFC BOURNEMOUTH",
     "15",
     "22"
    ],
@@ -218,24 +223,19 @@
     "20"
    ],
    [
-    "ASTON VILLA",
-    "14",
-    "19"
-   ],
-   [
     "EVERTON",
-    "14",
+    "15",
     "18"
    ],
    [
-    "COVENTRY CITY",
-    "14",
+    "NOTTINGHAM FOREST",
+    "15",
     "15"
    ],
    [
-    "NOTTINGHAM FOREST",
-    "14",
-    "14"
+    "COVENTRY CITY",
+    "15",
+    "15"
    ],
    [
     "FULHAM",
@@ -244,8 +244,8 @@
    ],
    [
     "SUNDERLAND",
-    "14",
-    "12"
+    "15",
+    "13"
    ],
    [
     "IPSWICH TOWN",
@@ -254,16 +254,16 @@
    ],
    [
     "MANCHESTER UNITED",
-    "14",
+    "15",
     "11"
    ],
    [
     "CRYSTAL PALACE",
-    "14",
-    "8"
+    "15",
+    "11"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 12 DEC",
-  "updated": "2026-12-13T06:35:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 13 DEC",
+  "updated": "2026-12-14T06:36:00Z"
  }
 }
