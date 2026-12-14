@@ -1,15 +1,14 @@
 {
  "failed": [
-  "bas.ac.uk",
-  "aria.org.uk",
-  "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
-  "nasa.gov",
   "esa.int",
   "nature.com",
   "ati.org.uk",
   "turing.ac.uk",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "bas.ac.uk",
+  "aria.org.uk",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com"
  ],
  "items": [
   {
@@ -39,6 +38,27 @@
    "s": "sciencedaily.com",
    "d": null,
    "f": "2026-12-14T05:26:12Z"
+  },
+  {
+   "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
+   "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+   "s": "nasa.gov",
+   "d": "2026-12-12",
+   "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
+   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+   "s": "nasa.gov",
+   "d": "2026-12-09",
+   "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "NASA Wallops to Support December Sounding Rocket Launch",
+   "u": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+   "s": "nasa.gov",
+   "d": "2026-12-02",
+   "f": "2026-12-14T05:40:51Z"
   },
   {
    "t": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
@@ -118,5 +138,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261101010538.htm"
   }
  ],
- "updated": "2026-12-14T05:26:12Z"
+ "updated": "2026-12-14T05:40:51Z"
 }
