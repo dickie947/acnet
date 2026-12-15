@@ -361,17 +361,19 @@ function getJSON(u){return fetch(u+"?v="+Math.floor(Date.now()/600000),{cache:"n
 // ---------- ARTICLE OF THE DAY: one item per weekday from data/reading.json ----------
 // "Done" reuses the read list (readMap), so it syncs between devices with everything else.
 var READING=null, AOTD_DAY="";
+// Done-state key for a reading item: URL hash, salted with the list revision so a restarted list begins with nothing done.
+function rkey(it){return h53((READING&&READING.rev?READING.rev+"|":"")+it.u)}
 function ymd(d){return d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate())}
 function fmtDay(s){var m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||""); if(!m) return "";
   var d=new Date(+m[1],+m[2]-1,+m[3]); return DAYS[d.getDay()].slice(0,3)+" "+p2(d.getDate())+" "+MONTHS[d.getMonth()].slice(0,3)}
-function aLink(it,cls){return '<a class="'+cls+'" href="'+esc(it.u)+'" target="_blank" rel="noopener" data-rk="'+h53(it.u)+'">'+esc(it.t)+'</a>'}
+function aLink(it,cls){return '<a class="'+cls+'" href="'+esc(it.u)+'" target="_blank" rel="noopener" data-rk="'+rkey(it)+'">'+esc(it.t)+'</a>'}
 function renderAotd(){
   var el=document.getElementById("aotd"); if(!el) return;
   var items=((READING&&READING.items)||[]).filter(function(it){return it&&it.u&&it.t&&it.d&&/^https?:\/\//.test(it.u)});
   if(!items.length){ el.hidden=true; return }
   el.hidden=false; AOTD_DAY=ymd(new Date());
   var today=AOTD_DAY, total=items.length;
-  function isDone(it){return !!readMap[h53(it.u)]}
+  function isDone(it){return !!readMap[rkey(it)]}
   var done=items.filter(isDone).length;
   var cur=null,next=null;
   items.forEach(function(it){ if(it.d===today) cur=it; if(!next&&it.d>today) next=it });
@@ -390,7 +392,7 @@ function renderAotd(){
     body='<div class="aotd-rest">'+(done>=total?'List complete.':'Nothing scheduled.')+'</div>';
   }
   var foot='<div class="aotd-f">';
-  if(show){ foot+= isDone(show)?'<span class="ok">DONE ✓</span>':'<button type="button" data-rk="'+h53(show.u)+'">Mark done</button>' }
+  if(show){ foot+= isDone(show)?'<span class="ok">DONE ✓</span>':'<button type="button" data-rk="'+rkey(show)+'">Mark done</button>' }
   foot+='<span>'+done+' / '+total+' DONE</span><span class="aotd-bar"><i style="width:'+(done/total*100)+'%"></i></span></div>';
   var bl="";
   if(backlog.length){
