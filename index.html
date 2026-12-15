@@ -81,6 +81,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .aotd summary{cursor:pointer;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--muted)}
 .aotd details ul{list-style:none;margin:6px 0 0;padding:0}
 .aotd details li{padding:2px 0;overflow-wrap:anywhere}
+.aotd details li button{font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--fg);background:none;border:1px solid var(--rule);padding:1px 7px;margin-left:6px;cursor:pointer}
 
 /* main */
 .cols{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;margin-top:20px;align-items:start}
@@ -397,7 +398,7 @@ function renderAotd(){
   var bl="";
   if(backlog.length){
     bl='<details><summary>Earlier items not done ('+backlog.length+')</summary><ul>'+backlog.map(function(it){
-      return '<li><span class="aotd-m">'+esc(fmtDay(it.d))+'</span> '+aLink(it,"")+'</li>'}).join("")+'</ul></details>';
+      return '<li><span class="aotd-m">'+esc(fmtDay(it.d))+'</span> '+aLink(it,"")+' <button type="button" data-rk="'+rkey(it)+'">Mark done</button></li>'}).join("")+'</ul></details>';
   }
   el.innerHTML='<div class="aotd-h"><span>Article of the day</span><span class="ct">'+esc(tag)+'</span></div>'+body+foot+bl;
 }
