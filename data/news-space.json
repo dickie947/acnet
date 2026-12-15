@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-14T05:46:16Z",
+ "updated": "2026-12-15T05:31:43Z",
  "items": [
+  {
+   "t": "NASA Data to Discovery Challenge",
+   "u": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "s": "nasa.gov",
+   "d": "2026-12-15",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "Record Heat in California's Coastal Waters",
+   "u": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "NASA's Mission to Study Ice Clouds Undergoes Integration",
+   "u": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "ULA Team Begins Early Atlas V Preps for NASA's Boeing Starliner-1",
+   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:31:43Z"
+  },
   {
    "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
    "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
@@ -23,11 +58,25 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
+   "t": "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for Life",
+   "u": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+   "s": "nasa.gov",
+   "d": "2026-12-12",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
    "t": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
    "s": "nasa.gov",
    "d": "2026-12-11",
    "f": "2026-12-14T05:31:17Z"
+  },
+  {
+   "t": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
+   "u": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+   "s": "nasa.gov",
+   "d": "2026-12-11",
+   "f": "2026-12-15T05:31:43Z"
   },
   {
    "t": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
@@ -58,6 +107,13 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
+   "t": "NASA's Europa Clipper Snaps Earth Images on Way to Jupiter's Icy Moon",
+   "u": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "s": "nasa.gov",
+   "d": "2026-12-10",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
    "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
    "s": "nasa.gov",
@@ -77,6 +133,20 @@
    "s": "sciencedaily.com",
    "d": "2026-12-09",
    "f": "2026-12-14T05:31:17Z"
+  },
+  {
+   "t": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+   "u": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+   "s": "nasa.gov",
+   "d": "2026-12-09",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "Wound Healing and Lunar Construction Studies Top Research Schedule",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
+   "s": "nasa.gov",
+   "d": "2026-12-08",
+   "f": "2026-12-15T05:31:43Z"
   },
   {
    "t": "Russian cargo spacecraft spotted over Africa on its way to the ISS",
@@ -490,69 +560,13 @@
    "s": "adsadvance.co.uk",
    "d": "2026-10-31",
    "f": "2026-11-07T12:38:33Z"
-  },
-  {
-   "t": "Plextek receives King's Award for Enterprise in Innovation",
-   "u": "https://www.adsadvance.co.uk/plextek-receives-kings-award-for-enterprise-in-innovation/",
-   "s": "adsadvance.co.uk",
-   "d": "2026-10-30",
-   "f": "2026-11-07T12:38:33Z"
-  },
-  {
-   "t": "UK sets out plans for quantum technology in space, with secure satellites and navigation as priorities",
-   "u": "https://www.adsadvance.co.uk/uk-quantum-technology-space-roadmap/",
-   "s": "adsadvance.co.uk",
-   "d": "2026-10-30",
-   "f": "2026-11-07T12:38:33Z"
-  },
-  {
-   "t": "SaxaVord finalises £60m funding for rocket launches",
-   "u": "https://www.adsadvance.co.uk/saxavord-finalises-60m-funding-for-rocket-launches/",
-   "s": "adsadvance.co.uk",
-   "d": "2026-10-30",
-   "f": "2026-11-07T12:38:33Z"
-  },
-  {
-   "d": "2026-10-30",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "nasa.gov",
-   "t": "Space Crops and Advanced Tech Wrap Up Week Following Spacewalk",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/10/30/space-crops-and-advanced-tech-wrap-up-week-following-spacewalk/"
-  },
-  {
-   "d": "2026-10-30",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "nasa.gov",
-   "t": "November's Night Sky Notes: Light-Day Away",
-   "u": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/novembers-night-sky-notes-light-day-away/"
-  },
-  {
-   "d": "2026-10-30",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "Hubble Reveals a Stunning Twist in How the Universe Emerged from Darkness",
-   "u": "https://www.sciencedaily.com/releases/2026/10/261029072113.htm"
-  },
-  {
-   "d": "2026-10-30",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "Astronauts Just Gave the International Space Station a Powerful Upgrade",
-   "u": "https://www.sciencedaily.com/releases/2026/10/261030002931.htm"
-  },
-  {
-   "d": "2026-10-30",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "Scientists Smash Oxygen Nuclei to Recreate Matter from the Big Bang",
-   "u": "https://www.sciencedaily.com/releases/2026/10/261030002935.htm"
   }
  ],
  "failed": [
-  "esa.int",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "esa.int"
  ]
 }
