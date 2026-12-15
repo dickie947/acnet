@@ -1,12 +1,14 @@
 {
  "failed": [
   "esa.int",
-  "nature.com",
   "sciencedaily.com",
   "bas.ac.uk",
   "aria.org.uk",
   "aerospacetestinginternational.com",
-  "uncrewed-systems.com"
+  "uncrewed-systems.com",
+  "nature.com",
+  "ati.org.uk",
+  "turing.ac.uk"
  ],
  "items": [
   {
@@ -227,5 +229,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261101010538.htm"
   }
  ],
- "updated": "2026-12-15T05:40:57Z"
+ "updated": "2026-12-15T06:11:11Z"
 }
