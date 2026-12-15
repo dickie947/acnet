@@ -404,10 +404,8 @@ function renderAotd(){
 (function(){
   var el=document.getElementById("aotd");
   el.addEventListener("click",function(e){
-    var b=e.target.closest&&e.target.closest("[data-rk]"); if(b) markRead(b.getAttribute("data-rk"));
-  });
-  el.addEventListener("auxclick",function(e){
-    var a=e.target.closest&&e.target.closest("a[data-rk]"); if(a) markRead(a.getAttribute("data-rk"));
+    // Only the "Mark done" button marks an item; opening the article link does not.
+    var b=e.target.closest&&e.target.closest("button[data-rk]"); if(b) markRead(b.getAttribute("data-rk"));
   });
   document.addEventListener("visibilitychange",function(){ if(!document.hidden) renderAotd() });
   setInterval(function(){ if(ymd(new Date())!==AOTD_DAY) renderAotd() },60000);
