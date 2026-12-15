@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:31:43Z",
+ "updated": "2026-12-15T05:46:07Z",
  "items": [
   {
    "t": "NASA Data to Discovery Challenge",
@@ -563,10 +563,12 @@
   }
  ],
  "failed": [
+  "esa.int",
+  "space.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk",
-  "esa.int"
+  "nasaspaceflight.com"
  ]
 }
