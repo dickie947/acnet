@@ -188,6 +188,11 @@
     "25"
    ],
    [
+    "HULL CITY",
+    "15",
+    "24"
+   ],
+   [
     "LEEDS UNITED",
     "15",
     "24"
@@ -213,13 +218,8 @@
     "22"
    ],
    [
-    "HULL CITY",
-    "14",
-    "21"
-   ],
-   [
     "TOTTENHAM HOTSPUR",
-    "14",
+    "15",
     "20"
    ],
    [
@@ -263,7 +263,7 @@
     "11"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 13 DEC",
-  "updated": "2026-12-14T06:36:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 14 DEC",
+  "updated": "2026-12-15T06:36:00Z"
  }
 }
