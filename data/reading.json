@@ -1,7 +1,7 @@
 {
  "title": "Reading list: one a day, weekdays",
  "start": "2026-12-16",
- "end": "2027-04-01",
+ "end": "2027-04-23",
  "items": [
   {
    "n": 1,
@@ -618,6 +618,134 @@
    "u": "https://www.google.com/search?q=how+to+apply+transactional+analysis&hl=en-gb",
    "k": "Search",
    "c": "Untitled or unclear links (check first, keep or bin)"
+  },
+  {
+   "n": 78,
+   "d": "2027-04-02",
+   "t": "Chapter 21: Avionics (flight testing of avionics systems) — AGARD flight test guidance, NASA NTRS",
+   "u": "https://ntrs.nasa.gov/citations/20050209979",
+   "k": "Report",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 79,
+   "d": "2027-04-05",
+   "t": "L-band Digital Aeronautical Communications System (LDACS) — Mäurer and Gräupl (eds.), DLR, IETF draft",
+   "u": "https://datatracker.ietf.org/doc/html/draft-ietf-raw-ldacs",
+   "k": "Web",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 80,
+   "d": "2027-04-06",
+   "t": "Handling Transition from Legacy Aircraft Communication Services to New Ones — IntechOpen chapter",
+   "u": "https://library.oapen.org/bitstream/20.500.12657/48945/1/20426.pdf",
+   "k": "PDF",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 81,
+   "d": "2027-04-07",
+   "t": "Aeronautical Ad Hoc Networking for the Internet-Above-The-Clouds — Zhang et al., arXiv 2019",
+   "u": "https://arxiv.org/abs/1905.07486",
+   "k": "Paper",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 82,
+   "d": "2027-04-08",
+   "t": "ML meets aerospace: challenges of certifying airborne AI — Frontiers in Aerospace Engineering, 2024",
+   "u": "https://www.frontiersin.org/articles/10.3389/fpace.2024.1475139/full",
+   "k": "Paper",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 83,
+   "d": "2027-04-09",
+   "t": "Towards certifiable AI in aviation: landscape, challenges, and opportunities — arXiv 2024",
+   "u": "https://arxiv.org/abs/2409.08666",
+   "k": "Paper",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 84,
+   "d": "2027-04-12",
+   "t": "Formulating an Engineering Framework for Future AI Certification in Aviation — Christensen et al., DLR",
+   "u": "https://elib.dlr.de/213293/1/Christensen2025%20-%20Formulating%20an%20Engineering%20Framework%20for%20Future%20AI%20Certification%20in%20Aviation.pdf",
+   "k": "PDF",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 85,
+   "d": "2027-04-13",
+   "t": "Certification of machine learning algorithms for safe-life assessment of landing gear — El Mir and Perinpanayagam, Frontiers, 2022",
+   "u": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2022.896877/pdf",
+   "k": "PDF",
+   "c": "Avionics, comms and AI"
+  },
+  {
+   "n": 86,
+   "d": "2027-04-14",
+   "t": "Rapid Manufacturing of Lightweight Drone Frames Using Single-Tow Architected Composites — Khan et al., arXiv 2025",
+   "u": "https://arxiv.org/abs/2509.09024",
+   "k": "Paper",
+   "c": "3D-printed UAVs"
+  },
+  {
+   "n": 87,
+   "d": "2027-04-15",
+   "t": "Composite Filament Materials for 3D-Printed Drone Parts — Kantaros et al., Materials 2025",
+   "u": "https://doi.org/10.3390/ma18112465",
+   "k": "Paper",
+   "c": "3D-printed UAVs"
+  },
+  {
+   "n": 88,
+   "d": "2027-04-16",
+   "t": "Investigating Additive Manufacturing Possibilities for an Unmanned Aerial Vehicle with Polymeric Materials — Šostakaitė et al., Polymers 2024",
+   "u": "https://www.mdpi.com/2073-4360/16/18/2600/html",
+   "k": "Paper",
+   "c": "3D-printed UAVs"
+  },
+  {
+   "n": 89,
+   "d": "2027-04-19",
+   "t": "Design and Construction of an ROV for Underwater Exploration — Sensors 2019",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6960555",
+   "k": "Paper",
+   "c": "ROV construction"
+  },
+  {
+   "n": 90,
+   "d": "2027-04-20",
+   "t": "A review of different designs and control models of remotely operated underwater vehicle — Measurement and Control, 2020",
+   "u": "https://journals.sagepub.com/doi/ref/10.1177/0020294020952483",
+   "k": "Paper",
+   "c": "ROV construction"
+  },
+  {
+   "n": 91,
+   "d": "2027-04-21",
+   "t": "Design and development of Spaiser remotely operated vehicle — Journal of Engineering and Applied Science",
+   "u": "https://jeas.springeropen.com/articles/10.1186/s44147-022-00068-6",
+   "k": "Paper",
+   "c": "ROV construction"
+  },
+  {
+   "n": 92,
+   "d": "2027-04-22",
+   "t": "Design and Fabrication of 3D Printed Remotely Operated Vehicles (ROVs) for Shallow Underwater Environmental Monitoring — Int. J. Integrated Engineering, 2026",
+   "u": "https://publisher.uthm.edu.my/ojs/index.php/ijie/article/download/23274/8008/119806",
+   "k": "PDF",
+   "c": "ROV construction"
+  },
+  {
+   "n": 93,
+   "d": "2027-04-23",
+   "t": "Modelling, Design and Robust Control of a Remotely Operated Underwater Vehicle — Int. J. Advanced Robotic Systems",
+   "u": "https://doi.org/10.5772/56810",
+   "k": "Paper",
+   "c": "ROV construction"
   }
  ],
  "rev": "2026-12-15"
