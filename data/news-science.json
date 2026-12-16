@@ -11,7 +11,11 @@
   "frontiersin.org",
   "easa.europa.eu",
   "eurocae.net",
-  "gov.uk (CAA)"
+  "gov.uk (CAA)",
+  "gov.uk (MOD)",
+  "gov.uk (Dstl)",
+  "gov.uk (DE&S)",
+  "gov.uk (DASA)"
  ],
  "items": [
   {
@@ -232,5 +236,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261101010538.htm"
   }
  ],
- "updated": "2026-12-16T06:41:02Z"
+ "updated": "2026-12-16T06:56:09Z"
 }
