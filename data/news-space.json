@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:11:15Z",
+ "updated": "2026-12-16T06:25:58Z",
  "items": [
   {
    "t": "NASA Data to Discovery Challenge",
@@ -35,6 +35,13 @@
    "s": "nasa.gov",
    "d": "2026-12-14",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+   "u": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
+   "s": "satnews.com",
+   "d": "2026-12-13",
+   "f": "2026-12-16T06:25:58Z"
   },
   {
    "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
@@ -163,6 +170,13 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
+   "t": "Thales Alenia Space and Cisco Team on European Orbital Data Center System",
+   "u": "https://satnews.com/2026/12/03/thales-alenia-space-and-cisco-team-on-european-orbital-data-center-system/",
+   "s": "satnews.com",
+   "d": "2026-12-03",
+   "f": "2026-12-16T06:25:58Z"
+  },
+  {
    "t": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
    "u": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
    "s": "sciencedaily.com",
@@ -275,6 +289,13 @@
    "f": "2026-11-23T06:45:00Z"
   },
   {
+   "t": "Thales Alenia Space Signs €240 Million Contract With OHB for Sentinel-3NG Topography Altimeters",
+   "u": "https://satnews.com/2026/11/23/thales-alenia-space-signs-e240-million-contract-with-ohb-for-sentinel-3ng-topography-altimeters/",
+   "s": "satnews.com",
+   "d": "2026-11-23",
+   "f": "2026-12-16T06:25:58Z"
+  },
+  {
    "t": "Dragon Undocks from Station Packed With Science and Cargo",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
    "s": "nasa.gov",
@@ -301,6 +322,13 @@
    "s": "nasa.gov",
    "d": "2026-11-19",
    "f": "2026-11-23T06:45:00Z"
+  },
+  {
+   "t": "ESA Awards OHB €102 Million Prime Contract for ClearSpace-1 Debris Removal Mission",
+   "u": "https://satnews.com/2026/11/19/esa-awards-ohb-e102-million-prime-contract-for-clearspace-1-debris-removal-mission/",
+   "s": "satnews.com",
+   "d": "2026-11-19",
+   "f": "2026-12-16T06:25:58Z"
   },
   {
    "t": "NASA, SpaceX Prepare for Dragon Undocking as Science Packing Continues",
@@ -357,6 +385,13 @@
    "s": "space.com",
    "d": "2026-11-16",
    "f": "2026-11-19T06:42:32Z"
+  },
+  {
+   "t": "Thales Alenia Space Signs ESA Contract Amendments to Advance TeQuantS Quantum Satellite Project",
+   "u": "https://satnews.com/2026/11/16/thales-alenia-space-signs-esa-contract-amendments-to-advance-tequants-quantum-satellite-project/",
+   "s": "satnews.com",
+   "d": "2026-11-16",
+   "f": "2026-12-16T06:25:58Z"
   },
   {
    "t": "Astronomers discover a dead star spinning every 8 minutes and sending mysterious radio pulses",
@@ -525,39 +560,12 @@
    "s": "nasa.gov",
    "t": "What's Up: November 2026 Skywatching Tips from NASA",
    "u": "https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "IceCube Detects Ghost Particles with 10 Billion Times the Energy of Solar Neutrinos",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261101010533.htm"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "NASA's Perseverance Mars Rover Breaks Historic Record After Traveling 28 Miles",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261101010536.htm"
-  },
-  {
-   "d": "2026-11-01",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "NASA's Hubble and Webb Discover Ancient Worlds That Remember Their Past",
-   "u": "https://www.sciencedaily.com/releases/2026/10/261031221209.htm"
-  },
-  {
-   "d": "2026-11-01",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "sciencedaily.com",
-   "t": "Scientists Say a Forgotten Particle May Explain Why the Universe Exists",
-   "u": "https://www.sciencedaily.com/releases/2026/10/261031221201.htm"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
-  "nature.com"
+  "nature.com",
+  "springer.com"
  ]
 }
