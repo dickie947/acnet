@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:25:58Z",
+ "updated": "2026-12-17T05:31:07Z",
  "items": [
   {
    "t": "NASA Data to Discovery Challenge",
@@ -37,6 +37,13 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
+   "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-17T05:31:07Z"
+  },
+  {
    "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
    "u": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
    "s": "satnews.com",
@@ -70,6 +77,13 @@
    "s": "nasa.gov",
    "d": "2026-12-12",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-12",
+   "f": "2026-12-17T05:31:07Z"
   },
   {
    "t": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
@@ -546,20 +560,6 @@
    "s": "nasa.gov",
    "t": "NASA’s Twin ESCAPADE Spacecraft to Slingshot Past Earth on Way to Mars",
    "u": "https://science.nasa.gov/blogs/escapade/2026/11/02/nasas-twin-escapade-spacecraft-to-slingshot-past-earth-on-way-to-mars/"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-03T07:11:00Z",
-   "s": "nasa.gov",
-   "t": "NASA’s Hubble Uncovers Case of Missing Oxygen in Nearby Dwarf Galaxies",
-   "u": "https://science.nasa.gov/missions/hubble/nasas-hubble-uncovers-case-of-missing-oxygen-in-nearby-dwarf-galaxies/"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-03T07:11:00Z",
-   "s": "nasa.gov",
-   "t": "What's Up: November 2026 Skywatching Tips from NASA",
-   "u": "https://science.nasa.gov/solar-system/skywatching/whats-up-november-2026-skywatching-tips-from-nasa/"
   }
  ],
  "failed": [
