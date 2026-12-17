@@ -145,21 +145,21 @@
  },
  "lfc": {
   "last": [
-   "LEEDS UNITED",
-   "12 Dec 2026",
+   "AFC BOURNEMOUTH (CARABAO CUP)",
+   "16 Dec 2026",
    "Anfield \u00b7 HOME"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "AFC BOURNEMOUTH (CARABAO CUP)",
-   "16 Dec 2026 20:00",
+   "TOTTENHAM HOTSPUR",
+   "19 Dec 2026 17:30",
    "Anfield \u00b7 HOME"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  LFC 0 - 0 LEE",
-  "source": "FOOTBALLWEBPAGES / LIVERPOOLFC.COM / SKY SPORTS",
+  "score": "FT  LFC 4 - 2 BOU",
+  "source": "FOOTBALLWEBPAGES / SKY SPORTS / ESPN / EMPIREOFTHEKOP",
   "table": [
    [
     "ARSENAL",
@@ -264,6 +264,6 @@
    ]
   ],
   "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 14 DEC",
-  "updated": "2026-12-15T06:36:00Z"
+  "updated": "2026-12-17T06:40:00Z"
  }
 }
