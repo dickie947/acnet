@@ -2,9 +2,6 @@
  "failed": [
   "esa.int",
   "sciencedaily.com",
-  "aria.org.uk",
-  "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
   "ati.org.uk",
   "turing.ac.uk",
   "mdpi.com",
@@ -16,9 +13,19 @@
   "gov.uk (Dstl)",
   "gov.uk (DE&S)",
   "gov.uk (DASA)",
-  "arxiv.org"
+  "arxiv.org",
+  "aria.org.uk",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com"
  ],
  "items": [
+  {
+   "t": "NASA’s X-59 Completes 50th Flight",
+   "u": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+   "s": "nasa.gov",
+   "d": "2026-12-16",
+   "f": "2026-12-17T05:40:58Z"
+  },
   {
    "t": "After eight years in space, two spacecraft make history at Mercury",
    "u": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
@@ -223,5 +230,5 @@
    "u": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/CubeSat_achieves_challenging_laser_link_to_ground"
   }
  ],
- "updated": "2026-12-17T05:26:16Z"
+ "updated": "2026-12-17T05:40:58Z"
 }
