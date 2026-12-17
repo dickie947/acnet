@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:31:07Z",
+ "updated": "2026-12-17T05:46:26Z",
  "items": [
   {
    "t": "NASA Data to Discovery Challenge",
@@ -177,6 +177,13 @@
    "f": "2026-12-14T05:46:16Z"
   },
   {
+   "t": "UK Space Agency funds new space debris research",
+   "u": "https://space.blog.gov.uk/2026/12/07/uk-space-agency-funds-new-space-debris-research/",
+   "s": "gov.uk",
+   "d": "2026-12-07",
+   "f": "2026-12-17T05:46:26Z"
+  },
+  {
    "t": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
    "s": "nasa.gov",
@@ -203,6 +210,13 @@
    "s": "nasa.gov",
    "d": "2026-12-02",
    "f": "2026-12-03T06:42:45Z"
+  },
+  {
+   "t": "Do you know what CONFERS is? The UK Space Agency is now a member, so read on…",
+   "u": "https://space.blog.gov.uk/2026/12/01/do-you-know-what-confers-is-the-uk-space-agency-is-now-a-member-so-read-on/",
+   "s": "gov.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-17T05:46:26Z"
   },
   {
    "t": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
@@ -546,26 +560,17 @@
    "s": "nasaspaceflight.com",
    "d": "2026-11-02",
    "f": "2026-11-07T12:38:33Z"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-03T07:11:00Z",
-   "s": "nasa.gov",
-   "t": "NASA’s Swift Observatory to Re-Enter Atmosphere",
-   "u": "https://science.nasa.gov/blogs/swift/2026/11/02/nasas-swift-observatory-to-re-enter-atmosphere/"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-03T07:11:00Z",
-   "s": "nasa.gov",
-   "t": "NASA’s Twin ESCAPADE Spacecraft to Slingshot Past Earth on Way to Mars",
-   "u": "https://science.nasa.gov/blogs/escapade/2026/11/02/nasas-twin-escapade-spacecraft-to-slingshot-past-earth-on-way-to-mars/"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
-  "springer.com"
+  "springer.com",
+  "space.com",
+  "spacenews.com",
+  "ukspace.org",
+  "adsadvance.co.uk",
+  "nasaspaceflight.com"
  ]
 }
