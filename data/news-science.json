@@ -4,8 +4,6 @@
   "sciencedaily.com",
   "ati.org.uk",
   "turing.ac.uk",
-  "mdpi.com",
-  "frontiersin.org",
   "easa.europa.eu",
   "eurocae.net",
   "gov.uk (CAA)",
@@ -16,7 +14,9 @@
   "arxiv.org",
   "aria.org.uk",
   "aerospacetestinginternational.com",
-  "uncrewed-systems.com"
+  "uncrewed-systems.com",
+  "mdpi.com",
+  "frontiersin.org"
  ],
  "items": [
   {
@@ -230,5 +230,5 @@
    "u": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/CubeSat_achieves_challenging_laser_link_to_ground"
   }
  ],
- "updated": "2026-12-17T05:40:58Z"
+ "updated": "2026-12-17T06:26:08Z"
 }
