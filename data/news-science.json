@@ -11,12 +11,11 @@
   "gov.uk (DE&S)",
   "gov.uk (DASA)",
   "arxiv.org",
-  "aria.org.uk",
-  "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
   "mdpi.com",
   "frontiersin.org",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com"
  ],
  "items": [
   {
@@ -25,6 +24,13 @@
    "s": "nasa.gov",
    "d": "2026-12-16",
    "f": "2026-12-17T05:40:58Z"
+  },
+  {
+   "t": "Our 2026 highlights",
+   "u": "https://aria.org.uk/insights/2026/our-2026-highlights",
+   "s": "aria.org.uk",
+   "d": "2026-12-16",
+   "f": "2026-12-18T05:41:42Z"
   },
   {
    "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
@@ -39,6 +45,20 @@
    "s": "sciencedaily.com",
    "d": "2026-12-15",
    "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Robot Locomotion",
+   "u": "https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-locomotion/funding",
+   "s": "aria.org.uk",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Exploring AI in Science",
+   "u": "https://aria.org.uk/ai-in-science/exploring-ai-in-science",
+   "s": "aria.org.uk",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:41:42Z"
   },
   {
    "t": "After eight years in space, two spacecraft make history at Mercury",
@@ -118,6 +138,13 @@
    "f": "2026-12-14T06:12:02Z"
   },
   {
+   "t": "Field notes from the Arctic",
+   "u": "https://aria.org.uk/insights/2026/field-notes-from-the-arctic",
+   "s": "aria.org.uk",
+   "d": "2026-12-10",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
    "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
    "s": "nasa.gov",
@@ -130,6 +157,13 @@
    "s": "sciencedaily.com",
    "d": "2026-12-08",
    "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Resilient Climate and Ecosystems",
+   "u": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/opportunity-seeds?tabId=mark-portfolio",
+   "s": "aria.org.uk",
+   "d": "2026-12-08",
+   "f": "2026-12-18T05:41:42Z"
   },
   {
    "t": "Two new members appointed to the Turing's Board of Trustees",
@@ -160,6 +194,13 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
+   "t": "Trust Everything, Everywhere",
+   "u": "https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/opportunity-seeds?tabId=alex-portfolio",
+   "s": "aria.org.uk",
+   "d": "2026-12-02",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
    "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
    "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
    "s": "turing.ac.uk",
@@ -174,11 +215,39 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
+   "t": "Accelerated Adaptation",
+   "u": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/accelerated-adaptation/funding?tabId=evaluation-partner",
+   "s": "aria.org.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
    "t": "Princeton Scientists Build a Computer with Living Brain Cells That Could Transform AI",
    "u": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
    "s": "sciencedaily.com",
    "d": "2026-11-30",
    "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Opportunity seeds: two years on, what we have learnt",
+   "u": "https://aria.org.uk/insights/2026/opportunity-seeds-two-years-on-what-we-have-learnt",
+   "s": "aria.org.uk",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Futures we can build",
+   "u": "https://aria.org.uk/insights/2026/futures-we-can-build",
+   "s": "aria.org.uk",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Choosing better targets for a cancer vaccine",
+   "u": "https://aria.org.uk/insights/2026/choosing-better-targets-for-a-cancer-vaccine",
+   "s": "aria.org.uk",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:41:42Z"
   },
   {
    "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
@@ -293,5 +362,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-18T05:26:42Z"
+ "updated": "2026-12-18T05:41:42Z"
 }
