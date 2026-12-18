@@ -1,7 +1,6 @@
 {
  "failed": [
   "esa.int",
-  "sciencedaily.com",
   "ati.org.uk",
   "turing.ac.uk",
   "easa.europa.eu",
@@ -16,7 +15,8 @@
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
   "mdpi.com",
-  "frontiersin.org"
+  "frontiersin.org",
+  "sciencedaily.com"
  ],
  "items": [
   {
@@ -25,6 +25,20 @@
    "s": "nasa.gov",
    "d": "2026-12-16",
    "f": "2026-12-17T05:40:58Z"
+  },
+  {
+   "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Scientists Give Robots Glowing Skin That Lights Up with Every Move",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "After eight years in space, two spacecraft make history at Mercury",
@@ -62,6 +76,13 @@
    "f": "2026-12-15T05:40:57Z"
   },
   {
+   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
    "t": "Diamonds aren't forever at eight times the speed of sound",
    "u": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
    "s": "sciencedaily.com",
@@ -83,6 +104,13 @@
    "f": "2026-12-14T05:40:51Z"
   },
   {
+   "t": "AI Beats Humans at Creative Writing but Has One Surprising Weakness",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-11",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
    "t": "Preparing UK aerospace for a generational opportunity",
    "u": "https://www.ati.org.uk/news-events/news/preparing-uk-aerospace-for-a-generational-opportunity/",
    "s": "ati.org.uk",
@@ -95,6 +123,13 @@
    "s": "nasa.gov",
    "d": "2026-12-09",
    "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "AI Reveals a Hidden Weakness in the Deadliest Form of Brain Cancer",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-08",
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "Two new members appointed to the Turing's Board of Trustees",
@@ -111,11 +146,46 @@
    "f": "2026-12-14T05:40:51Z"
   },
   {
+   "t": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-02",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Yale Scientists Develop Brain-computer Interface That Lets You Play Video Games with Your Mind",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-02",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
    "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
    "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
    "s": "turing.ac.uk",
    "d": "2026-12-01",
    "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "A Tiny Electronic Device That Learns Like the Brain Could Transform AI",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-01",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Princeton Scientists Build a Computer with Living Brain Cells That Could Transform AI",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-25",
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "IBM quantum computer solves problem classical computers can't in just 15 minutes",
@@ -221,14 +291,7 @@
    "s": "turing.ac.uk",
    "d": "2026-11-03",
    "f": "2026-12-14T06:12:02Z"
-  },
-  {
-   "d": "2026-11-02",
-   "f": "2026-11-02T17:45:00Z",
-   "s": "esa.int",
-   "t": "CubeSat achieves challenging laser link to ground",
-   "u": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/CubeSat_achieves_challenging_laser_link_to_ground"
   }
  ],
- "updated": "2026-12-17T06:26:08Z"
+ "updated": "2026-12-18T05:26:42Z"
 }
