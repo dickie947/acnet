@@ -11,15 +11,28 @@
   "gov.uk (DE&S)",
   "gov.uk (DASA)",
   "arxiv.org",
-  "mdpi.com",
-  "frontiersin.org",
   "sciencedaily.com",
   "aria.org.uk",
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
-  "nasa.gov"
+  "nasa.gov",
+  "frontiersin.org"
  ],
  "items": [
+  {
+   "t": "Design and Energy Management of a Solar Powered UAV as an Energy Aware Aerial IoT Node: An Integrated Structural, Power, and Edge Computing Approach",
+   "u": "https://www.mdpi.com/2504-446X/10/12/933",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-19T06:26:17Z"
+  },
+  {
+   "t": "A Penetration Testing Architecture for Civil Aircraft Avionics Networks Based on Large Language Model",
+   "u": "https://www.mdpi.com/2226-4310/13/12/1202",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-19T06:26:17Z"
+  },
   {
    "t": "NASA’s X-59 Completes 50th Flight",
    "u": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
@@ -343,5 +356,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261105224547.htm"
   }
  ],
- "updated": "2026-12-19T05:41:00Z"
+ "updated": "2026-12-19T06:26:17Z"
 }
