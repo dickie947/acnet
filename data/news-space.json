@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T06:26:09Z",
+ "updated": "2026-12-19T05:31:05Z",
  "items": [
+  {
+   "t": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/18/biotech-spacesuits-and-dragon-preps-wrap-up-workweek/",
+   "s": "nasa.gov",
+   "d": "2026-12-18",
+   "f": "2026-12-19T05:31:05Z"
+  },
   {
    "t": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
@@ -184,6 +191,13 @@
    "f": "2026-12-18T05:31:56Z"
   },
   {
+   "t": "NASA's Roman Space Telescope just captured 300 million stars in a single image",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-12",
+   "f": "2026-12-19T05:31:05Z"
+  },
+  {
    "t": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
    "s": "nasa.gov",
@@ -231,6 +245,13 @@
    "s": "nasa.gov",
    "d": "2026-12-10",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-10",
+   "f": "2026-12-19T05:31:05Z"
   },
   {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
@@ -539,27 +560,6 @@
    "s": "space.com",
    "d": "2026-11-14",
    "f": "2026-11-15T06:42:55Z"
-  },
-  {
-   "t": "SpaceX Starship Flight 15 live updates: How to spot Starship in the night sky as it coasts in orbit",
-   "u": "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-13-2026-starship-first-double-landing-attempt",
-   "s": "space.com",
-   "d": "2026-11-13",
-   "f": "2026-11-14T06:43:04Z"
-  },
-  {
-   "t": "Watch SpaceX attempt a historic Starship launch and double-catch landing today (Nov. 13)",
-   "u": "https://space.com/space-exploration/launches-spacecraft/spacex-launching-historic-double-catch-starship-test-flight-today-watch-it-live",
-   "s": "space.com",
-   "d": "2026-11-13",
-   "f": "2026-11-14T06:43:04Z"
-  },
-  {
-   "t": "Launch Preview: Starship, Vulcan, and Electron launches scheduled for busy week",
-   "u": "https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
-   "s": "nasaspaceflight.com",
-   "d": "2026-11-09",
-   "f": "2026-11-10T06:42:52Z"
   }
  ],
  "failed": [
