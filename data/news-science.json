@@ -14,8 +14,10 @@
   "mdpi.com",
   "frontiersin.org",
   "sciencedaily.com",
+  "aria.org.uk",
   "aerospacetestinginternational.com",
-  "uncrewed-systems.com"
+  "uncrewed-systems.com",
+  "nasa.gov"
  ],
  "items": [
   {
@@ -341,5 +343,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261105224547.htm"
   }
  ],
- "updated": "2026-12-19T05:26:13Z"
+ "updated": "2026-12-19T05:41:00Z"
 }
