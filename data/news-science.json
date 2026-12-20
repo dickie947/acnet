@@ -1,366 +1,359 @@
 {
-  "failed": [
-    "esa.int",
-    "ati.org.uk",
-    "turing.ac.uk",
-    "easa.europa.eu",
-    "eurocae.net",
-    "gov.uk (CAA)",
-    "gov.uk (MOD)",
-    "gov.uk (Dstl)",
-    "gov.uk (DE&S)",
-    "gov.uk (DASA)",
-    "arxiv.org",
-    "sciencedaily.com",
-    "aerospacetestinginternational.com",
-    "uncrewed-systems.com",
-    "mdpi.com",
-    "frontiersin.org"
-  ],
-  "items": [
-    {
-      "t": "A 72-year-old invention could unlock more powerful quantum computers",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-      "s": "sciencedaily.com",
-      "d": null,
-      "f": "2026-12-20T05:26:12Z"
-    },
-    {
-      "t": "Design and Energy Management of a Solar Powered UAV as an Energy Aware Aerial IoT Node: An Integrated Structural, Power, and Edge Computing Approach",
-      "u": "https://www.mdpi.com/2504-446X/10/12/933",
-      "s": "mdpi.com",
-      "d": null,
-      "f": "2026-12-19T06:26:17Z"
-    },
-    {
-      "t": "A Penetration Testing Architecture for Civil Aircraft Avionics Networks Based on Large Language Model",
-      "u": "https://www.mdpi.com/2226-4310/13/12/1202",
-      "s": "mdpi.com",
-      "d": null,
-      "f": "2026-12-19T06:26:17Z"
-    },
-    {
-      "t": "NASA’s X-59 Completes 50th Flight",
-      "u": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
-      "s": "nasa.gov",
-      "d": "2026-12-16",
-      "f": "2026-12-17T05:40:58Z"
-    },
-    {
-      "t": "Our 2026 highlights",
-      "u": "https://aria.org.uk/insights/2026/our-2026-highlights",
-      "s": "aria.org.uk",
-      "d": "2026-12-16",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-15",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Scientists Give Robots Glowing Skin That Lights Up with Every Move",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-15",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Robot Locomotion",
-      "u": "https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-locomotion/funding",
-      "s": "aria.org.uk",
-      "d": "2026-12-15",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "Exploring AI in Science",
-      "u": "https://aria.org.uk/ai-in-science/exploring-ai-in-science",
-      "s": "aria.org.uk",
-      "d": "2026-12-15",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "After eight years in space, two spacecraft make history at Mercury",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-      "s": "sciencedaily.com",
-      "d": null,
-      "f": "2026-12-14T05:26:12Z"
-    },
-    {
-      "t": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-      "s": "sciencedaily.com",
-      "d": null,
-      "f": "2026-12-14T05:26:12Z"
-    },
-    {
-      "t": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-      "s": "sciencedaily.com",
-      "d": null,
-      "f": "2026-12-14T05:26:12Z"
-    },
-    {
-      "t": "James Webb reveals the surprisingly rocky past of giant gas planets",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
-      "s": "sciencedaily.com",
-      "d": null,
-      "f": "2026-12-14T05:26:12Z"
-    },
-    {
-      "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
-      "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
-      "s": "nasa.gov",
-      "d": "2026-12-14",
-      "f": "2026-12-15T05:40:57Z"
-    },
-    {
-      "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-14",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Diamonds aren't forever at eight times the speed of sound",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-13",
-      "f": "2026-12-15T05:25:57Z"
-    },
-    {
-      "t": "NASA Wallops to Support December Rocket Launch",
-      "u": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
-      "s": "nasa.gov",
-      "d": "2026-12-13",
-      "f": "2026-12-15T05:40:57Z"
-    },
-    {
-      "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
-      "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-      "s": "nasa.gov",
-      "d": "2026-12-12",
-      "f": "2026-12-14T05:40:51Z"
-    },
-    {
-      "t": "AI Beats Humans at Creative Writing but Has One Surprising Weakness",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-11",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Preparing UK aerospace for a generational opportunity",
-      "u": "https://www.ati.org.uk/news-events/news/preparing-uk-aerospace-for-a-generational-opportunity/",
-      "s": "ati.org.uk",
-      "d": "2026-12-10",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "Field notes from the Arctic",
-      "u": "https://aria.org.uk/insights/2026/field-notes-from-the-arctic",
-      "s": "aria.org.uk",
-      "d": "2026-12-10",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
-      "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
-      "s": "nasa.gov",
-      "d": "2026-12-09",
-      "f": "2026-12-14T05:40:51Z"
-    },
-    {
-      "t": "AI Reveals a Hidden Weakness in the Deadliest Form of Brain Cancer",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-08",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Resilient Climate and Ecosystems",
-      "u": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/opportunity-seeds?tabId=mark-portfolio",
-      "s": "aria.org.uk",
-      "d": "2026-12-08",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "Two new members appointed to the Turing's Board of Trustees",
-      "u": "https://www.turing.ac.uk/news/two-new-members-appointed-turings-board-trustees-0",
-      "s": "turing.ac.uk",
-      "d": "2026-12-03",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "NASA Wallops to Support December Sounding Rocket Launch",
-      "u": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
-      "s": "nasa.gov",
-      "d": "2026-12-02",
-      "f": "2026-12-14T05:40:51Z"
-    },
-    {
-      "t": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-02",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Yale Scientists Develop Brain-computer Interface That Lets You Play Video Games with Your Mind",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-02",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Trust Everything, Everywhere",
-      "u": "https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/opportunity-seeds?tabId=alex-portfolio",
-      "s": "aria.org.uk",
-      "d": "2026-12-02",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
-      "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
-      "s": "turing.ac.uk",
-      "d": "2026-12-01",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "A Tiny Electronic Device That Learns Like the Brain Could Transform AI",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-12-01",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Accelerated Adaptation",
-      "u": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/accelerated-adaptation/funding?tabId=evaluation-partner",
-      "s": "aria.org.uk",
-      "d": "2026-12-01",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "Princeton Scientists Build a Computer with Living Brain Cells That Could Transform AI",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-30",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "Opportunity seeds: two years on, what we have learnt",
-      "u": "https://aria.org.uk/insights/2026/opportunity-seeds-two-years-on-what-we-have-learnt",
-      "s": "aria.org.uk",
-      "d": "2026-11-30",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "Futures we can build",
-      "u": "https://aria.org.uk/insights/2026/futures-we-can-build",
-      "s": "aria.org.uk",
-      "d": "2026-11-30",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "Choosing better targets for a cancer vaccine",
-      "u": "https://aria.org.uk/insights/2026/choosing-better-targets-for-a-cancer-vaccine",
-      "s": "aria.org.uk",
-      "d": "2026-11-30",
-      "f": "2026-12-18T05:41:42Z"
-    },
-    {
-      "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-25",
-      "f": "2026-12-18T05:26:42Z"
-    },
-    {
-      "t": "IBM quantum computer solves problem classical computers can't in just 15 minutes",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-23",
-      "f": "2026-12-15T05:25:57Z"
-    },
-    {
-      "t": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-20",
-      "f": "2026-11-28T06:43:12Z"
-    },
-    {
-      "t": "Winners announced for ATI Awards 2026",
-      "u": "https://www.ati.org.uk/news-events/news/winners-announced-for-ati-awards-2026/",
-      "s": "ati.org.uk",
-      "d": "2026-11-19",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "New policy roadmap sets out practical steps to reduce UK's exposure to AI disruption",
-      "u": "https://www.turing.ac.uk/news/new-policy-roadmap-sets-out-practical-steps-reduce-uks-exposure-ai-disruption",
-      "s": "turing.ac.uk",
-      "d": "2026-11-18",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "UK needs new AI capabilities, as threats evolve faster than our ability to respond, Turing CEO warns",
-      "u": "https://www.turing.ac.uk/news/uk-needs-new-ai-capabilities-threats-evolve-faster-our-ability-respond-turing-ceo-warns",
-      "s": "turing.ac.uk",
-      "d": "2026-11-17",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-16",
-      "f": "2026-11-28T06:43:12Z"
-    },
-    {
-      "t": "NASA is offering $1 million for bold ideas to help build a Moon base",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-15",
-      "f": "2026-11-28T06:43:12Z"
-    },
-    {
-      "t": "ATI sets out priorities to secure UK share of growing aerospace assembly market",
-      "u": "https://www.ati.org.uk/news-events/news/ati-sets-out-priorities-to-secure-uk-share-of-growing-aerospace-assembly-market/",
-      "s": "ati.org.uk",
-      "d": "2026-11-12",
-      "f": "2026-12-14T06:12:02Z"
-    },
-    {
-      "t": "Inside this quantum computer, memory vibrates like a guitar string",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261109205416.htm",
-      "s": "sciencedaily.com",
-      "d": "2026-11-09",
-      "f": "2026-12-15T05:25:57Z"
-    },
-    {
-      "d": "2026-11-08",
-      "f": "2026-11-14T06:42:54Z",
-      "s": "sciencedaily.com",
-      "t": "Caltech robot makes history by building a structure in space",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261108233043.htm"
-    },
-    {
-      "d": "2026-11-08",
-      "f": "2026-11-14T06:42:54Z",
-      "s": "sciencedaily.com",
-      "t": "NASA reveals bold new plan to return astronauts to the Moon in 2028",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261108233054.htm"
-    },
-    {
-      "d": "2026-11-05",
-      "f": "2026-11-14T06:42:54Z",
-      "s": "sciencedaily.com",
-      "t": "Don't miss: Meteor showers, fireballs, and a supermoon light up November's night sky",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261105224547.htm"
-    }
-  ],
-  "updated": "2026-12-20T06:25:58Z"
+ "failed": [
+  "esa.int",
+  "ati.org.uk",
+  "turing.ac.uk",
+  "easa.europa.eu",
+  "eurocae.net",
+  "gov.uk (CAA)",
+  "gov.uk (MOD)",
+  "gov.uk (Dstl)",
+  "gov.uk (DE&S)",
+  "gov.uk (DASA)",
+  "arxiv.org",
+  "sciencedaily.com",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com",
+  "mdpi.com",
+  "frontiersin.org"
+ ],
+ "items": [
+  {
+   "t": "A 72-year-old invention could unlock more powerful quantum computers",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-20T05:26:12Z"
+  },
+  {
+   "t": "Design and Energy Management of a Solar Powered UAV as an Energy Aware Aerial IoT Node: An Integrated Structural, Power, and Edge Computing Approach",
+   "u": "https://www.mdpi.com/2504-446X/10/12/933",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-19T06:26:17Z"
+  },
+  {
+   "t": "A Penetration Testing Architecture for Civil Aircraft Avionics Networks Based on Large Language Model",
+   "u": "https://www.mdpi.com/2226-4310/13/12/1202",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-19T06:26:17Z"
+  },
+  {
+   "t": "NASA’s X-59 Completes 50th Flight",
+   "u": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+   "s": "nasa.gov",
+   "d": "2026-12-16",
+   "f": "2026-12-17T05:40:58Z"
+  },
+  {
+   "t": "Our 2026 highlights",
+   "u": "https://aria.org.uk/insights/2026/our-2026-highlights",
+   "s": "aria.org.uk",
+   "d": "2026-12-16",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Scientists Give Robots Glowing Skin That Lights Up with Every Move",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Robot Locomotion",
+   "u": "https://aria.org.uk/opportunity-spaces/adaptive-machines/robot-locomotion/funding",
+   "s": "aria.org.uk",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Exploring AI in Science",
+   "u": "https://aria.org.uk/ai-in-science/exploring-ai-in-science",
+   "s": "aria.org.uk",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "After eight years in space, two spacecraft make history at Mercury",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-14T05:26:12Z"
+  },
+  {
+   "t": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-14T05:26:12Z"
+  },
+  {
+   "t": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-14T05:26:12Z"
+  },
+  {
+   "t": "James Webb reveals the surprisingly rocky past of giant gas planets",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-14T05:26:12Z"
+  },
+  {
+   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:40:57Z"
+  },
+  {
+   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Diamonds aren't forever at eight times the speed of sound",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-13",
+   "f": "2026-12-15T05:25:57Z"
+  },
+  {
+   "t": "NASA Wallops to Support December Rocket Launch",
+   "u": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
+   "s": "nasa.gov",
+   "d": "2026-12-13",
+   "f": "2026-12-15T05:40:57Z"
+  },
+  {
+   "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
+   "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+   "s": "nasa.gov",
+   "d": "2026-12-12",
+   "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "AI Beats Humans at Creative Writing but Has One Surprising Weakness",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-11",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Preparing UK aerospace for a generational opportunity",
+   "u": "https://www.ati.org.uk/news-events/news/preparing-uk-aerospace-for-a-generational-opportunity/",
+   "s": "ati.org.uk",
+   "d": "2026-12-10",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "Field notes from the Arctic",
+   "u": "https://aria.org.uk/insights/2026/field-notes-from-the-arctic",
+   "s": "aria.org.uk",
+   "d": "2026-12-10",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
+   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+   "s": "nasa.gov",
+   "d": "2026-12-09",
+   "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "AI Reveals a Hidden Weakness in the Deadliest Form of Brain Cancer",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-08",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Resilient Climate and Ecosystems",
+   "u": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/opportunity-seeds?tabId=mark-portfolio",
+   "s": "aria.org.uk",
+   "d": "2026-12-08",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Two new members appointed to the Turing's Board of Trustees",
+   "u": "https://www.turing.ac.uk/news/two-new-members-appointed-turings-board-trustees-0",
+   "s": "turing.ac.uk",
+   "d": "2026-12-03",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "NASA Wallops to Support December Sounding Rocket Launch",
+   "u": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+   "s": "nasa.gov",
+   "d": "2026-12-02",
+   "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-02",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Yale Scientists Develop Brain-computer Interface That Lets You Play Video Games with Your Mind",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-02",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Trust Everything, Everywhere",
+   "u": "https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/opportunity-seeds?tabId=alex-portfolio",
+   "s": "aria.org.uk",
+   "d": "2026-12-02",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
+   "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
+   "s": "turing.ac.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "A Tiny Electronic Device That Learns Like the Brain Could Transform AI",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-01",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Accelerated Adaptation",
+   "u": "https://aria.org.uk/opportunity-spaces/resilient-climate-and-ecosystems/accelerated-adaptation/funding?tabId=evaluation-partner",
+   "s": "aria.org.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Princeton Scientists Build a Computer with Living Brain Cells That Could Transform AI",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Opportunity seeds: two years on, what we have learnt",
+   "u": "https://aria.org.uk/insights/2026/opportunity-seeds-two-years-on-what-we-have-learnt",
+   "s": "aria.org.uk",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Futures we can build",
+   "u": "https://aria.org.uk/insights/2026/futures-we-can-build",
+   "s": "aria.org.uk",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Choosing better targets for a cancer vaccine",
+   "u": "https://aria.org.uk/insights/2026/choosing-better-targets-for-a-cancer-vaccine",
+   "s": "aria.org.uk",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-25",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "IBM quantum computer solves problem classical computers can't in just 15 minutes",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-23",
+   "f": "2026-12-15T05:25:57Z"
+  },
+  {
+   "t": "NASA’s Voyager 1 is now so far away that light takes 24 hours to reach it",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261120075554.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-20",
+   "f": "2026-11-28T06:43:12Z"
+  },
+  {
+   "t": "Winners announced for ATI Awards 2026",
+   "u": "https://www.ati.org.uk/news-events/news/winners-announced-for-ati-awards-2026/",
+   "s": "ati.org.uk",
+   "d": "2026-11-19",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "New policy roadmap sets out practical steps to reduce UK's exposure to AI disruption",
+   "u": "https://www.turing.ac.uk/news/new-policy-roadmap-sets-out-practical-steps-reduce-uks-exposure-ai-disruption",
+   "s": "turing.ac.uk",
+   "d": "2026-11-18",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "UK needs new AI capabilities, as threats evolve faster than our ability to respond, Turing CEO warns",
+   "u": "https://www.turing.ac.uk/news/uk-needs-new-ai-capabilities-threats-evolve-faster-our-ability-respond-turing-ceo-warns",
+   "s": "turing.ac.uk",
+   "d": "2026-11-17",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-16",
+   "f": "2026-11-28T06:43:12Z"
+  },
+  {
+   "t": "NASA is offering $1 million for bold ideas to help build a Moon base",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-15",
+   "f": "2026-11-28T06:43:12Z"
+  },
+  {
+   "t": "ATI sets out priorities to secure UK share of growing aerospace assembly market",
+   "u": "https://www.ati.org.uk/news-events/news/ati-sets-out-priorities-to-secure-uk-share-of-growing-aerospace-assembly-market/",
+   "s": "ati.org.uk",
+   "d": "2026-11-12",
+   "f": "2026-12-14T06:12:02Z"
+  },
+  {
+   "t": "Inside this quantum computer, memory vibrates like a guitar string",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261109205416.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-09",
+   "f": "2026-12-15T05:25:57Z"
+  },
+  {
+   "d": "2026-11-08",
+   "f": "2026-11-14T06:42:54Z",
+   "s": "sciencedaily.com",
+   "t": "Caltech robot makes history by building a structure in space",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261108233043.htm"
+  },
+  {
+   "d": "2026-11-08",
+   "f": "2026-11-14T06:42:54Z",
+   "s": "sciencedaily.com",
+   "t": "NASA reveals bold new plan to return astronauts to the Moon in 2028",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261108233054.htm"
+  }
+ ],
+ "updated": "2026-12-20T06:56:17Z"
 }
