@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:26:17Z",
+ "updated": "2026-12-20T05:31:00Z",
  "items": [
   {
    "t": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek",
@@ -119,6 +119,13 @@
    "s": "sciencedaily.com",
    "d": "2026-12-14",
    "f": "2026-12-18T05:31:56Z"
+  },
+  {
+   "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+   "u": "https://sciencedaily.com/releases/2026/12/261214013827.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-20T05:31:00Z"
   },
   {
    "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
@@ -553,13 +560,6 @@
    "s": "sciencedaily.com",
    "d": "2026-11-14",
    "f": "2026-11-25T06:42:34Z"
-  },
-  {
-   "t": "SpaceX Starship Flight 15 live updates: Starship lands from orbit for 1st time",
-   "u": "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt",
-   "s": "space.com",
-   "d": "2026-11-14",
-   "f": "2026-11-15T06:42:55Z"
   }
  ],
  "failed": [
@@ -570,6 +570,8 @@
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
