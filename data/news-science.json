@@ -11,14 +11,21 @@
   "gov.uk (DE&S)",
   "gov.uk (DASA)",
   "arxiv.org",
-  "sciencedaily.com",
   "aria.org.uk",
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
   "nasa.gov",
-  "frontiersin.org"
+  "frontiersin.org",
+  "sciencedaily.com"
  ],
  "items": [
+  {
+   "t": "A 72-year-old invention could unlock more powerful quantum computers",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-20T05:26:12Z"
+  },
   {
    "t": "Design and Energy Management of a Solar Powered UAV as an Energy Aware Aerial IoT Node: An Integrated Structural, Power, and Edge Computing Approach",
    "u": "https://www.mdpi.com/2504-446X/10/12/933",
@@ -356,5 +363,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261105224547.htm"
   }
  ],
- "updated": "2026-12-19T06:26:17Z"
+ "updated": "2026-12-20T05:26:12Z"
 }
