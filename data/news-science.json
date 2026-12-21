@@ -11,11 +11,11 @@
   "gov.uk (DE&S)",
   "gov.uk (DASA)",
   "arxiv.org",
-  "sciencedaily.com",
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
   "mdpi.com",
-  "frontiersin.org"
+  "frontiersin.org",
+  "sciencedaily.com"
  ],
  "items": [
   {
@@ -355,5 +355,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261108233054.htm"
   }
  ],
- "updated": "2026-12-20T06:56:17Z"
+ "updated": "2026-12-21T05:26:16Z"
 }
