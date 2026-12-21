@@ -1,12 +1,26 @@
 {
- "updated": "2026-12-21T05:31:01Z",
+ "updated": "2026-12-21T05:46:29Z",
  "items": [
+  {
+   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
+   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "s": "space.com",
+   "d": null,
+   "f": "2026-12-21T05:46:29Z"
+  },
   {
    "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20?",
    "u": "https://space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
    "s": "space.com",
    "d": "2026-12-20",
    "f": "2026-12-20T05:46:20Z"
+  },
+  {
+   "t": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
+   "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+   "s": "space.com",
+   "d": "2026-12-20",
+   "f": "2026-12-21T05:46:29Z"
   },
   {
    "t": "Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
@@ -546,32 +560,19 @@
    "s": "sciencedaily.com",
    "d": "2026-11-16",
    "f": "2026-11-25T06:42:34Z"
-  },
-  {
-   "t": "Biotechnology, Spacesuit Work, and Dragon Packing Start Week Aboard Station",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/16/biotechnology-spacesuit-work-and-dragon-packing-start-week-aboard-station/",
-   "s": "nasa.gov",
-   "d": "2026-11-16",
-   "f": "2026-11-23T06:45:00Z"
-  },
-  {
-   "t": "Launch Preview: Ariane 6 to launch Amazon satellites, Falcon 9 to launch government missions",
-   "u": "https://www.nasaspaceflight.com/2026/11/launch-preview-111626/",
-   "s": "nasaspaceflight.com",
-   "d": "2026-11-16",
-   "f": "2026-11-20T06:42:50Z"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
-  "spacenews.com",
-  "ukspace.org",
-  "adsadvance.co.uk",
   "satnews.com",
   "springer.com",
   "nasa.gov",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "spacenews.com",
+  "gov.uk",
+  "ukspace.org",
+  "adsadvance.co.uk"
  ]
 }
