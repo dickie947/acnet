@@ -145,56 +145,61 @@
  },
  "lfc": {
   "last": [
-   "AFC BOURNEMOUTH (CARABAO CUP)",
-   "16 Dec 2026",
+   "TOTTENHAM HOTSPUR",
+   "19 Dec 2026",
    "Anfield \u00b7 HOME"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "TOTTENHAM HOTSPUR",
-   "19 Dec 2026 17:30",
-   "Anfield \u00b7 HOME"
+   "ASTON VILLA",
+   "30 Dec 2026 20:15",
+   "Villa Park \u00b7 AWAY"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  LFC 4 - 2 BOU",
-  "source": "FOOTBALLWEBPAGES / SKY SPORTS / ESPN / EMPIREOFTHEKOP",
+  "score": "FT  LFC 2 - 1 TOT",
+  "source": "FOOTBALLWEBPAGES",
   "table": [
    [
     "ARSENAL",
-    "15",
-    "34"
+    "16",
+    "37"
    ],
    [
     "MANCHESTER CITY",
-    "15",
-    "28"
+    "16",
+    "31"
    ],
    [
     "BRIGHTON & HOVE ALBION",
-    "15",
-    "27"
+    "16",
+    "30"
    ],
    [
     "LIVERPOOL",
-    "15",
-    "26",
+    "16",
+    "29",
     "hl"
    ],
    [
+    "LEEDS UNITED",
+    "16",
+    "27"
+   ],
+   [
     "BRENTFORD",
-    "15",
+    "16",
+    "25"
+   ],
+   [
+    "NEWCASTLE UNITED",
+    "16",
     "25"
    ],
    [
     "HULL CITY",
-    "15",
-    "24"
-   ],
-   [
-    "LEEDS UNITED",
-    "15",
+    "16",
     "24"
    ],
    [
@@ -203,67 +208,62 @@
     "23"
    ],
    [
+    "AFC BOURNEMOUTH",
+    "16",
+    "23"
+   ],
+   [
     "ASTON VILLA",
     "15",
     "22"
    ],
    [
-    "NEWCASTLE UNITED",
-    "15",
-    "22"
-   ],
-   [
-    "AFC BOURNEMOUTH",
-    "15",
-    "22"
-   ],
-   [
     "TOTTENHAM HOTSPUR",
-    "15",
+    "16",
     "20"
    ],
    [
-    "EVERTON",
-    "15",
+    "NOTTINGHAM FOREST",
+    "16",
     "18"
    ],
    [
-    "NOTTINGHAM FOREST",
-    "15",
-    "15"
+    "EVERTON",
+    "16",
+    "18"
    ],
    [
     "COVENTRY CITY",
-    "15",
-    "15"
-   ],
-   [
-    "FULHAM",
-    "15",
-    "13"
+    "16",
+    "16"
    ],
    [
     "SUNDERLAND",
-    "15",
+    "16",
+    "14"
+   ],
+   [
+    "FULHAM",
+    "16",
     "13"
    ],
    [
+    "CRYSTAL PALACE",
+    "16",
+    "12"
+   ],
+   [
     "IPSWICH TOWN",
-    "15",
+    "16",
     "12"
    ],
    [
     "MANCHESTER UNITED",
-    "15",
-    "11"
-   ],
-   [
-    "CRYSTAL PALACE",
-    "15",
+    "16",
     "11"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 14 DEC",
-  "updated": "2026-12-17T06:40:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 20 DEC",
+  "updated": "2026-12-21T06:45:00Z"
  }
 }
