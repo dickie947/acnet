@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:11:24Z",
+ "updated": "2026-12-21T06:26:32Z",
  "items": [
   {
    "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
@@ -77,6 +77,13 @@
    "s": "nasa.gov",
    "d": "2026-12-16",
    "f": "2026-12-18T05:31:56Z"
+  },
+  {
+   "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
+   "u": "http://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
+   "s": "satnews.com",
+   "d": "2026-12-16",
+   "f": "2026-12-21T06:26:32Z"
   },
   {
    "t": "NASA Data to Discovery Challenge",
@@ -252,6 +259,13 @@
    "s": "nasa.gov",
    "d": "2026-12-11",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+   "u": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
+   "s": "satnews.com",
+   "d": "2026-12-11",
+   "f": "2026-12-21T06:26:32Z"
   },
   {
    "t": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
@@ -546,33 +560,18 @@
    "s": "nasa.gov",
    "d": "2026-11-18",
    "f": "2026-11-19T06:42:32Z"
-  },
-  {
-   "t": "Supernova explodes before astronomers' eyes",
-   "u": "https://www.space.com/astronomy/a-newfound-supernova-explodes-50-million-light-years-away-space-photo-of-the-day-for-nov-18-2026",
-   "s": "space.com",
-   "d": "2026-11-18",
-   "f": "2026-11-19T06:42:32Z"
-  },
-  {
-   "t": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-16",
-   "f": "2026-11-25T06:42:34Z"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
-  "satnews.com",
-  "springer.com",
   "nasa.gov",
   "sciencedaily.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "springer.com"
  ]
 }
