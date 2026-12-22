@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-22T05:30:57Z",
+ "updated": "2026-12-22T05:46:13Z",
  "items": [
   {
-   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
-   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "t": "SpaceX Starship Flight 16 live updates: coasting in orbit after Starlink satellite deployment",
+   "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
    "s": "space.com",
-   "d": null,
-   "f": "2026-12-21T05:46:29Z"
+   "d": "2026-12-21",
+   "f": "2026-12-22T05:46:13Z"
+  },
+  {
+   "t": "SpaceX launches Starship Flight 16 megarocket, catches booster in double landing attempt",
+   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+   "s": "space.com",
+   "d": "2026-12-21",
+   "f": "2026-12-22T05:46:13Z"
   },
   {
    "t": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
@@ -16,11 +23,11 @@
    "f": "2026-12-22T05:30:57Z"
   },
   {
-   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20?",
-   "u": "https://space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
+   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
    "s": "space.com",
-   "d": "2026-12-20",
-   "f": "2026-12-20T05:46:20Z"
+   "d": null,
+   "f": "2026-12-21T05:46:29Z"
   },
   {
    "t": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
@@ -30,10 +37,24 @@
    "f": "2026-12-21T05:46:29Z"
   },
   {
+   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20?",
+   "u": "https://space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "s": "space.com",
+   "d": "2026-12-20",
+   "f": "2026-12-20T05:46:20Z"
+  },
+  {
    "t": "Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
    "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
    "s": "space.com",
    "d": "2026-12-19",
+   "f": "2026-12-20T05:46:20Z"
+  },
+  {
+   "t": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch",
+   "u": "https://space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+   "s": "space.com",
+   "d": "2026-12-18",
    "f": "2026-12-20T05:46:20Z"
   },
   {
@@ -42,13 +63,6 @@
    "s": "nasa.gov",
    "d": "2026-12-18",
    "f": "2026-12-19T05:31:05Z"
-  },
-  {
-   "t": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch",
-   "u": "https://space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
-   "s": "space.com",
-   "d": "2026-12-18",
-   "f": "2026-12-20T05:46:20Z"
   },
   {
    "t": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
@@ -72,11 +86,11 @@
    "f": "2026-12-18T05:31:56Z"
   },
   {
-   "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-   "s": "sciencedaily.com",
+   "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
+   "u": "http://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
+   "s": "satnews.com",
    "d": "2026-12-16",
-   "f": "2026-12-17T05:31:07Z"
+   "f": "2026-12-21T06:26:32Z"
   },
   {
    "t": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits",
@@ -86,18 +100,11 @@
    "f": "2026-12-18T05:31:56Z"
   },
   {
-   "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
-   "u": "http://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
-   "s": "satnews.com",
+   "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+   "s": "sciencedaily.com",
    "d": "2026-12-16",
-   "f": "2026-12-21T06:26:32Z"
-  },
-  {
-   "t": "NASA Data to Discovery Challenge",
-   "u": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-   "s": "nasa.gov",
-   "d": "2026-12-15",
-   "f": "2026-12-15T05:31:43Z"
+   "f": "2026-12-17T05:31:07Z"
   },
   {
    "t": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
@@ -119,6 +126,41 @@
    "s": "sciencedaily.com",
    "d": "2026-12-15",
    "f": "2026-12-18T05:31:56Z"
+  },
+  {
+   "t": "NASA Data to Discovery Challenge",
+   "u": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+   "s": "nasa.gov",
+   "d": "2026-12-15",
+   "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+   "u": "https://sciencedaily.com/releases/2026/12/261214013827.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-20T05:31:00Z"
+  },
+  {
+   "t": "One of the Biggest Assumptions About Dark Matter May Be Wrong",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:31:56Z"
+  },
+  {
+   "t": "A Planet Up to Twice Earth’s Mass May Be Hiding Beyond Neptune",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:31:56Z"
+  },
+  {
+   "t": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-17T05:31:07Z"
   },
   {
    "t": "Record Heat in California's Coastal Waters",
@@ -149,32 +191,18 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+   "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
    "s": "sciencedaily.com",
-   "d": "2026-12-14",
-   "f": "2026-12-17T05:31:07Z"
-  },
-  {
-   "t": "One of the Biggest Assumptions About Dark Matter May Be Wrong",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-14",
+   "d": "2026-12-13",
    "f": "2026-12-18T05:31:56Z"
   },
   {
-   "t": "A Planet Up to Twice Earth’s Mass May Be Hiding Beyond Neptune",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+   "t": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
    "s": "sciencedaily.com",
-   "d": "2026-12-14",
+   "d": "2026-12-13",
    "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-   "u": "https://sciencedaily.com/releases/2026/12/261214013827.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-14",
-   "f": "2026-12-20T05:31:00Z"
   },
   {
    "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
@@ -198,39 +226,11 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
-   "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-13",
-   "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-13",
-   "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
-   "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-   "s": "nasa.gov",
-   "d": "2026-12-12",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA's Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+   "t": "NASA's Roman Space Telescope just captured 300 million stars in a single image",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
    "s": "sciencedaily.com",
    "d": "2026-12-12",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for Life",
-   "u": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
-   "s": "nasa.gov",
-   "d": "2026-12-12",
-   "f": "2026-12-15T05:31:43Z"
+   "f": "2026-12-19T05:31:05Z"
   },
   {
    "t": "NASA’s Roman Space Telescope Reveals the Stunning Aftermath of a Galactic Collision",
@@ -247,18 +247,32 @@
    "f": "2026-12-18T05:31:56Z"
   },
   {
-   "t": "NASA's Roman Space Telescope just captured 300 million stars in a single image",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-   "s": "sciencedaily.com",
+   "t": "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for Life",
+   "u": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+   "s": "nasa.gov",
    "d": "2026-12-12",
-   "f": "2026-12-19T05:31:05Z"
+   "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
+   "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
+   "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
    "s": "nasa.gov",
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "f": "2026-12-14T05:31:17Z"
+  },
+  {
+   "t": "NASA's Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-12",
+   "f": "2026-12-14T05:31:17Z"
+  },
+  {
+   "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+   "u": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
+   "s": "satnews.com",
+   "d": "2026-12-11",
+   "f": "2026-12-21T06:26:32Z"
   },
   {
    "t": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
@@ -268,11 +282,25 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-   "u": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
-   "s": "satnews.com",
+   "t": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
+   "s": "nasa.gov",
    "d": "2026-12-11",
-   "f": "2026-12-21T06:26:32Z"
+   "f": "2026-12-14T05:31:17Z"
+  },
+  {
+   "t": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-10",
+   "f": "2026-12-19T05:31:05Z"
+  },
+  {
+   "t": "NASA's Europa Clipper Snaps Earth Images on Way to Jupiter's Icy Moon",
+   "u": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "s": "nasa.gov",
+   "d": "2026-12-10",
+   "f": "2026-12-15T05:31:43Z"
   },
   {
    "t": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
@@ -303,18 +331,11 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
-   "t": "NASA's Europa Clipper Snaps Earth Images on Way to Jupiter's Icy Moon",
-   "u": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+   "t": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+   "u": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
    "s": "nasa.gov",
-   "d": "2026-12-10",
+   "d": "2026-12-09",
    "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-10",
-   "f": "2026-12-19T05:31:05Z"
   },
   {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
@@ -331,11 +352,11 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
-   "t": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
-   "u": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "s": "nasa.gov",
-   "d": "2026-12-09",
-   "f": "2026-12-15T05:31:43Z"
+   "t": "Global fossil fuel emissions are finally falling, but there’s a catch",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-08",
+   "f": "2026-12-18T05:31:56Z"
   },
   {
    "t": "Wound Healing and Lunar Construction Studies Top Research Schedule",
@@ -345,18 +366,11 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "Global fossil fuel emissions are finally falling, but there’s a catch",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+   "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
    "s": "sciencedaily.com",
-   "d": "2026-12-08",
-   "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "Russian cargo spacecraft spotted over Africa on its way to the ISS",
-   "u": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-   "s": "space.com",
    "d": "2026-12-07",
-   "f": "2026-12-14T05:46:16Z"
+   "f": "2026-12-18T05:31:56Z"
   },
   {
    "t": "UK Space Agency funds new space debris research",
@@ -366,18 +380,11 @@
    "f": "2026-12-17T05:46:26Z"
   },
   {
-   "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-   "s": "sciencedaily.com",
+   "t": "Russian cargo spacecraft spotted over Africa on its way to the ISS",
+   "u": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
+   "s": "space.com",
    "d": "2026-12-07",
-   "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
-   "s": "nasa.gov",
-   "d": "2026-12-03",
-   "f": "2026-12-14T05:31:17Z"
+   "f": "2026-12-14T05:46:16Z"
   },
   {
    "t": "Thales Alenia Space and Cisco Team on European Orbital Data Center System",
@@ -385,6 +392,13 @@
    "s": "satnews.com",
    "d": "2026-12-03",
    "f": "2026-12-16T06:25:58Z"
+  },
+  {
+   "t": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+   "s": "nasa.gov",
+   "d": "2026-12-03",
+   "f": "2026-12-14T05:31:17Z"
   },
   {
    "t": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
@@ -401,18 +415,18 @@
    "f": "2026-12-03T06:42:45Z"
   },
   {
-   "t": "Do you know what CONFERS is? The UK Space Agency is now a member, so read on…",
-   "u": "https://space.blog.gov.uk/2026/12/01/do-you-know-what-confers-is-the-uk-space-agency-is-now-a-member-so-read-on/",
-   "s": "gov.uk",
-   "d": "2026-12-01",
-   "f": "2026-12-17T05:46:26Z"
-  },
-  {
    "t": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
    "s": "nasa.gov",
    "d": "2026-12-01",
    "f": "2026-12-21T05:31:01Z"
+  },
+  {
+   "t": "Do you know what CONFERS is? The UK Space Agency is now a member, so read on…",
+   "u": "https://space.blog.gov.uk/2026/12/01/do-you-know-what-confers-is-the-uk-space-agency-is-now-a-member-so-read-on/",
+   "s": "gov.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-17T05:46:26Z"
   },
   {
    "t": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
@@ -485,6 +499,13 @@
    "f": "2026-11-26T06:42:48Z"
   },
   {
+   "t": "Thales Alenia Space Signs €240 Million Contract With OHB for Sentinel-3NG Topography Altimeters",
+   "u": "https://satnews.com/2026/11/23/thales-alenia-space-signs-e240-million-contract-with-ohb-for-sentinel-3ng-topography-altimeters/",
+   "s": "satnews.com",
+   "d": "2026-11-23",
+   "f": "2026-12-16T06:25:58Z"
+  },
+  {
    "t": "Advanced Biomedical Research Tops Crew Schedule Aboard Station",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
    "s": "nasa.gov",
@@ -513,13 +534,6 @@
    "f": "2026-11-23T06:45:00Z"
   },
   {
-   "t": "Thales Alenia Space Signs €240 Million Contract With OHB for Sentinel-3NG Topography Altimeters",
-   "u": "https://satnews.com/2026/11/23/thales-alenia-space-signs-e240-million-contract-with-ohb-for-sentinel-3ng-topography-altimeters/",
-   "s": "satnews.com",
-   "d": "2026-11-23",
-   "f": "2026-12-16T06:25:58Z"
-  },
-  {
    "t": "Dragon Undocks from Station Packed With Science and Cargo",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
    "s": "nasa.gov",
@@ -534,20 +548,6 @@
    "f": "2026-11-23T06:45:00Z"
   },
   {
-   "t": "Two massive stars may be secretly feeding the Milky Way's supermassive black hole",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-19",
-   "f": "2026-11-25T06:42:34Z"
-  },
-  {
-   "t": "Science and Suits Fill Schedule as Crew Preps for Cargo Missions",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/19/science-and-suits-fill-schedule-as-crew-preps-for-cargo-missions/",
-   "s": "nasa.gov",
-   "d": "2026-11-19",
-   "f": "2026-11-23T06:45:00Z"
-  },
-  {
    "t": "ESA Awards OHB €102 Million Prime Contract for ClearSpace-1 Debris Removal Mission",
    "u": "https://satnews.com/2026/11/19/esa-awards-ohb-e102-million-prime-contract-for-clearspace-1-debris-removal-mission/",
    "s": "satnews.com",
@@ -555,21 +555,21 @@
    "f": "2026-12-16T06:25:58Z"
   },
   {
-   "t": "NASA, SpaceX Prepare for Dragon Undocking as Science Packing Continues",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-prepare-for-dragon-undocking-as-science-packing-continues/",
-   "s": "nasa.gov",
-   "d": "2026-11-18",
-   "f": "2026-11-23T06:45:00Z"
+   "t": "Two massive stars may be secretly feeding the Milky Way's supermassive black hole",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261119194605.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-19",
+   "f": "2026-11-25T06:42:34Z"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
+  "springer.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk",
-  "springer.com"
+  "adsadvance.co.uk"
  ]
 }
