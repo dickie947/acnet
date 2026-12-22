@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:26:32Z",
+ "updated": "2026-12-22T05:30:57Z",
  "items": [
   {
    "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
@@ -7,6 +7,13 @@
    "s": "space.com",
    "d": null,
    "f": "2026-12-21T05:46:29Z"
+  },
+  {
+   "t": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
+   "u": "https://nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-22T05:30:57Z"
   },
   {
    "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20?",
@@ -553,21 +560,12 @@
    "s": "nasa.gov",
    "d": "2026-11-18",
    "f": "2026-11-23T06:45:00Z"
-  },
-  {
-   "t": "NASA, SpaceX Stand Down from Dragon's Undocking on Wednesday",
-   "u": "https://nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-stand-down-from-dragons-undocking-on-wednesday",
-   "s": "nasa.gov",
-   "d": "2026-11-18",
-   "f": "2026-11-19T06:42:32Z"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
-  "nasa.gov",
-  "sciencedaily.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
