@@ -193,6 +193,11 @@
     "25"
    ],
    [
+    "ASTON VILLA",
+    "16",
+    "25"
+   ],
+   [
     "NEWCASTLE UNITED",
     "16",
     "25"
@@ -204,18 +209,13 @@
    ],
    [
     "CHELSEA",
-    "15",
+    "16",
     "23"
    ],
    [
     "AFC BOURNEMOUTH",
     "16",
     "23"
-   ],
-   [
-    "ASTON VILLA",
-    "15",
-    "22"
    ],
    [
     "TOTTENHAM HOTSPUR",
@@ -263,7 +263,7 @@
     "11"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 20 DEC",
-  "updated": "2026-12-21T06:45:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 21 DEC",
+  "updated": "2026-12-22T06:36:39Z"
  }
 }
