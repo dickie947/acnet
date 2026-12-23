@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-22T06:26:02Z",
+ "updated": "2026-12-23T05:32:50Z",
  "items": [
+  {
+   "t": "NASA's Golden Age: Historic 2026, From Moon to Mars",
+   "u": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Space Out in the Large Magellanic Cloud",
+   "u": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA Awards Contracts to Expand Moon Base Development",
+   "u": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA Looks Ahead to Moon Base Mission Control",
+   "u": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA's Voyager 1 Returns Science Data to Earth Again",
+   "u": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+   "s": "nasa.gov",
+   "d": "2026-12-22",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA's Roman Coronagraph Achieves Key Goal",
+   "u": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+   "s": "nasa.gov",
+   "d": "2026-12-22",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Moon Rocks Sealed Since 1972 Reveal a Chemical Signature Unlike Anything on Earth",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-22",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Supermassive Black Holes May Be Hurtling Through Galaxies at Millions of Miles an Hour",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-22",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA Troubleshooting Space Station Thermal System Issue",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at 'Valle Grande'",
+   "u": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "James Webb's Mysterious Little Red Dots May Not Be What We Thought",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-21",
+   "f": "2026-12-23T05:32:50Z"
+  },
   {
    "t": "SpaceX Starship Flight 16 live updates: coasting in orbit after Starlink satellite deployment",
    "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
@@ -30,6 +107,13 @@
    "f": "2026-12-21T05:46:29Z"
   },
   {
+   "t": "Scientists Discover the Secret Behind the Tiny Sparks That May Have Started Life on Earth",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-20",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
    "t": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
    "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
    "s": "space.com",
@@ -44,11 +128,32 @@
    "f": "2026-12-20T05:46:20Z"
   },
   {
+   "t": "South Pole Telescope Reveals the Clearest Map Yet of the Invisible Universe",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-19",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Mars May Still Be Capable of Supporting Life Today, Scientists Say",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-19",
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
    "t": "Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
    "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
    "s": "space.com",
    "d": "2026-12-19",
    "f": "2026-12-20T05:46:20Z"
+  },
+  {
+   "t": "One of Earth's Toughest Creatures Could Survive on Mars for Over 1,000 Years",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-18",
+   "f": "2026-12-23T05:32:50Z"
   },
   {
    "t": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch",
@@ -87,6 +192,13 @@
   },
   {
    "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
+   "u": "https://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
+   "s": "satnews.com",
+   "d": "2026-12-16",
+   "f": "2026-12-22T06:26:02Z"
+  },
+  {
+   "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
    "u": "http://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
    "s": "satnews.com",
    "d": "2026-12-16",
@@ -105,13 +217,6 @@
    "s": "sciencedaily.com",
    "d": "2026-12-16",
    "f": "2026-12-17T05:31:07Z"
-  },
-  {
-   "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
-   "u": "https://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
-   "s": "satnews.com",
-   "d": "2026-12-16",
-   "f": "2026-12-22T06:26:02Z"
   },
   {
    "t": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
@@ -394,6 +499,13 @@
    "f": "2026-12-14T05:46:16Z"
   },
   {
+   "t": "Britain’s Skynet Decision Will Show What a ‘Sovereign’ Satellite Means",
+   "u": "https://satnews.com/2026/12/03/britains-skynet-decision-will-show-what-a-sovereign-satellite-means/",
+   "s": "satnews.com",
+   "d": "2026-12-03",
+   "f": "2026-12-22T06:26:02Z"
+  },
+  {
    "t": "Thales Alenia Space and Cisco Team on European Orbital Data Center System",
    "u": "https://satnews.com/2026/12/03/thales-alenia-space-and-cisco-team-on-european-orbital-data-center-system/",
    "s": "satnews.com",
@@ -406,13 +518,6 @@
    "s": "nasa.gov",
    "d": "2026-12-03",
    "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "Britain’s Skynet Decision Will Show What a ‘Sovereign’ Satellite Means",
-   "u": "https://satnews.com/2026/12/03/britains-skynet-decision-will-show-what-a-sovereign-satellite-means/",
-   "s": "satnews.com",
-   "d": "2026-12-03",
-   "f": "2026-12-22T06:26:02Z"
   },
   {
    "t": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
@@ -455,111 +560,6 @@
    "s": "nasa.gov",
    "d": "2026-11-27",
    "f": "2026-11-29T06:42:39Z"
-  },
-  {
-   "t": "Venus shines at its brightest in the predawn sky this week. Here's where to look",
-   "u": "https://space.com/stargazing/venus-shines-at-its-brightest-in-the-predawn-sky-this-week-heres-where-to-look-nov-27-2026",
-   "s": "space.com",
-   "d": "2026-11-27",
-   "f": "2026-11-27T06:42:42Z"
-  },
-  {
-   "t": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-26",
-   "f": "2026-12-01T06:42:52Z"
-  },
-  {
-   "t": "Rocket Lab launches Japanese satellite into orbit in record-setting Thanksgiving Day liftoff (video)",
-   "u": "https://space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live",
-   "s": "space.com",
-   "d": "2026-11-26",
-   "f": "2026-11-29T06:42:39Z"
-  },
-  {
-   "t": "Progress Cargo Craft Docks to Station on Thanksgiving Day",
-   "u": "https://nasa.gov/blogs/spacestation/2026/11/26/progress-cargo-craft-docks-to-station-on-thanksgiving-day",
-   "s": "nasa.gov",
-   "d": "2026-11-26",
-   "f": "2026-11-27T06:42:42Z"
-  },
-  {
-   "t": "Progress Cargo Craft Counts Down to Launch from Kazakhstan",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/24/progress-cargo-craft-counts-down-to-launch-from-kazakhstan/",
-   "s": "nasa.gov",
-   "d": "2026-11-24",
-   "f": "2026-11-30T06:43:02Z"
-  },
-  {
-   "t": "A space telescope hunting for dark matter just discovered something unexpected",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261124055852.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-24",
-   "f": "2026-11-30T06:43:02Z"
-  },
-  {
-   "t": "Crew Awaits Thanksgiving Day Delivery as Another Cargo Craft Nears Launch",
-   "u": "https://nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch",
-   "s": "nasa.gov",
-   "d": "2026-11-24",
-   "f": "2026-11-27T06:42:42Z"
-  },
-  {
-   "t": "Double asteroid solar eclipse caught on camera",
-   "u": "https://space.com/astronomy/asteroids/double-asteroid-solar-eclipse-caught-on-camera-space-photo-of-the-day-for-nov-24-2026",
-   "s": "space.com",
-   "d": "2026-11-24",
-   "f": "2026-11-26T06:42:48Z"
-  },
-  {
-   "t": "Thales Alenia Space Signs €240 Million Contract With OHB for Sentinel-3NG Topography Altimeters",
-   "u": "https://satnews.com/2026/11/23/thales-alenia-space-signs-e240-million-contract-with-ohb-for-sentinel-3ng-topography-altimeters/",
-   "s": "satnews.com",
-   "d": "2026-11-23",
-   "f": "2026-12-16T06:25:58Z"
-  },
-  {
-   "t": "Advanced Biomedical Research Tops Crew Schedule Aboard Station",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/23/advanced-biomedical-research-tops-crew-schedule-aboard-station/",
-   "s": "nasa.gov",
-   "d": "2026-11-23",
-   "f": "2026-11-30T06:43:02Z"
-  },
-  {
-   "t": "NASA Officially Takes Ownership of X-59 Supersonic Aircraft",
-   "u": "https://nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft",
-   "s": "nasa.gov",
-   "d": "2026-11-23",
-   "f": "2026-11-25T06:42:34Z"
-  },
-  {
-   "t": "NASA's ESCAPADE Captures Parting Images of Earth on Its Way to Mars",
-   "u": "https://science.nasa.gov/blogs/escapade/2026/11/23/nasas-escapade-captures-parting-images-of-earth-on-its-way-to-mars",
-   "s": "nasa.gov",
-   "d": "2026-11-23",
-   "f": "2026-11-25T06:42:34Z"
-  },
-  {
-   "t": "Watch live on Nov. 23: Amazon launching 1st batch of internet satellites since Vulcan Centaur failure",
-   "u": "https://space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-amazon-leo-internet-satellite-launch",
-   "s": "space.com",
-   "d": "2026-11-23",
-   "f": "2026-11-23T06:45:00Z"
-  },
-  {
-   "t": "Dragon Undocks from Station Packed With Science and Cargo",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
-   "s": "nasa.gov",
-   "d": "2026-11-20",
-   "f": "2026-11-30T06:43:02Z"
-  },
-  {
-   "t": "Dragon Undocks from Station Packed With Science and Cargo",
-   "u": "https://www.nasa.gov/blogs/general-blog/2026/11/20/dragon-undocks-from-station-packed-with-science-and-cargo/",
-   "s": "nasa.gov",
-   "d": "2026-11-20",
-   "f": "2026-11-23T06:45:00Z"
   }
  ],
  "failed": [
@@ -569,6 +569,8 @@
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
