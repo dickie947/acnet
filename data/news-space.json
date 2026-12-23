@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T05:32:50Z",
+ "updated": "2026-12-23T05:46:08Z",
  "items": [
+  {
+   "t": "Starship launches on Flight 16, catches booster",
+   "u": "https://spacenews.com/starship-launches-on-flight-16-catches-booster/",
+   "s": "spacenews.com",
+   "d": null,
+   "f": "2026-12-23T05:46:08Z"
+  },
   {
    "t": "NASA's Golden Age: Historic 2026, From Moon to Mars",
    "u": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
@@ -28,6 +35,13 @@
    "s": "nasa.gov",
    "d": null,
    "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
+   "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "s": "space.com",
+   "d": "2026-12-22",
+   "f": "2026-12-23T05:46:08Z"
   },
   {
    "t": "NASA's Voyager 1 Returns Science Data to Earth Again",
@@ -546,31 +560,16 @@
    "s": "gov.uk",
    "d": "2026-12-01",
    "f": "2026-12-17T05:46:26Z"
-  },
-  {
-   "t": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
-   "s": "nasa.gov",
-   "d": "2026-11-28",
-   "f": "2026-11-29T06:42:39Z"
-  },
-  {
-   "t": "NASA, Partners' Preps on Track for Sunday Space Station Cargo Launch",
-   "u": "https://nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch",
-   "s": "nasa.gov",
-   "d": "2026-11-27",
-   "f": "2026-11-29T06:42:39Z"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
-  "spacenews.com",
+  "nasa.gov",
+  "sciencedaily.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk",
-  "nasa.gov",
-  "sciencedaily.com"
+  "adsadvance.co.uk"
  ]
 }
