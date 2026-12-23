@@ -12,13 +12,20 @@
   "gov.uk (DASA)",
   "arxiv.org",
   "sciencedaily.com",
-  "mdpi.com",
-  "frontiersin.org",
   "aria.org.uk",
   "aerospacetestinginternational.com",
-  "uncrewed-systems.com"
+  "uncrewed-systems.com",
+  "mdpi.com",
+  "frontiersin.org"
  ],
  "items": [
+  {
+   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
+   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-23T06:26:18Z"
+  },
   {
    "t": "A 72-year-old invention could unlock more powerful quantum computers",
    "u": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
@@ -356,5 +363,5 @@
    "u": "https://www.sciencedaily.com/releases/2026/11/261108233054.htm"
   }
  ],
- "updated": "2026-12-23T05:40:54Z"
+ "updated": "2026-12-23T06:26:18Z"
 }
