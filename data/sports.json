@@ -151,15 +151,15 @@
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "ASTON VILLA",
-   "30 Dec 2026 20:15",
-   "Villa Park \u00b7 AWAY"
+   "HULL CITY",
+   "26 Dec 2026 17:30",
+   "MKM Stadium \u00b7 AWAY"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
   "score": "FT  LFC 2 - 1 TOT",
-  "source": "FOOTBALLWEBPAGES",
+  "source": "LIVERPOOLFC.COM / FOOTBALLWEBPAGES",
   "table": [
    [
     "ARSENAL",
@@ -264,6 +264,6 @@
    ]
   ],
   "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 21 DEC",
-  "updated": "2026-12-22T06:36:39Z"
+  "updated": "2026-12-23T06:31:40Z"
  }
 }
