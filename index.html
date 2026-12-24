@@ -15,6 +15,7 @@
 
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=VT323&display=swap">
+<script>try{if(localStorage.getItem("acnet-theme")==="win98")document.documentElement.setAttribute("data-theme","win98")}catch(e){}</script>
 <style>
 /* Layout: NASA graphics-standards manual page on top, mission-control CRT screens (ticker + sports) set into it.
    Colour: nasa-red logo/rules, nasa-blue links, phosphor amber ticker, phosphor green sports screen. */
@@ -163,6 +164,81 @@ ol.feed{list-style:none;margin:0;padding:0}
   .ticker .track{animation:none}
   .ticker .view{overflow-x:auto}
 }
+/* ---- Windows 98 theme (opt-in via the Theme button; NASA look stays the default) ---- */
+:root[data-theme="win98"]{
+  --bg:#C0C0C0; --fg:#000; --muted:#404040; --rule:#808080;
+  --red:#000080; --blue:#000080; --link:#0000EE; --visited:#551A8B; --hover:#D4D0C8; color-scheme:light;
+  --crt-bg:#000; --crt-fg:#C0C0C0; --crt-dim:#808080; --crt-line:#404040;
+  --amber-bg:#FFFFE1; --amber:#000; --amber-dim:#808080;
+  --display:Tahoma,"MS Sans Serif",Verdana,Arial,sans-serif;
+  --crt:"Lucida Console","Courier New",monospace;
+}
+:root[data-theme="win98"] body{background:#008080;font-size:13px;line-height:1.3;padding-block:12px 52px}
+:root[data-theme="win98"] .wrap{background:#C0C0C0;border:2px solid;border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px #808080,inset 1px 1px #DFDFDF;padding:3px 12px 14px}
+:root[data-theme="win98"] .wrap::before{content:"ACnet - Aerospace & space news aggregator   [ _ ][ \25A1 ][ X ]";display:block;margin:0 -9px 10px;padding:3px 6px;
+  background:linear-gradient(90deg,#000080,#1084D0);color:#fff;font:700 13px/1.4 var(--display);white-space:pre;overflow:hidden}
+:root[data-theme="win98"] .banner{border-bottom:2px groove #fff;padding:8px 0 10px}
+:root[data-theme="win98"] .logo{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:clamp(34px,6vw,48px);letter-spacing:0;color:#000080;
+  background:none;-webkit-text-fill-color:currentColor;text-shadow:2px 2px 0 #808080}
+:root[data-theme="win98"] .tag,:root[data-theme="win98"] .stamp small{letter-spacing:0;text-transform:none;font-size:12px;font-weight:400}
+:root[data-theme="win98"] .stamp{font-size:15px}
+:root[data-theme="win98"] .stamp .utc{color:#000080}
+:root[data-theme="win98"] button,:root[data-theme="win98"] .mode,:root[data-theme="win98"] .aotd-f button,:root[data-theme="win98"] .aotd details li button,
+:root[data-theme="win98"] .sync button,:root[data-theme="win98"] .dots button{
+  font:12px/1.2 var(--display);letter-spacing:0;text-transform:none;font-weight:400;color:#000;background:#C0C0C0;border:2px solid;
+  border-color:#fff #404040 #404040 #fff;box-shadow:inset -1px -1px #808080,inset 1px 1px #DFDFDF;border-radius:0;padding:3px 10px}
+:root[data-theme="win98"] button:hover{background:#C0C0C0}
+:root[data-theme="win98"] button:active{border-color:#404040 #fff #fff #404040;box-shadow:inset 1px 1px #808080;padding:4px 9px 2px 11px}
+:root[data-theme="win98"] a:focus-visible,:root[data-theme="win98"] button:focus-visible{outline:1px dotted #000;outline-offset:-4px}
+:root[data-theme="win98"] .ticker{background:#FFFFE1;color:#000;border:2px solid;border-color:#808080 #fff #fff #808080;margin-top:6px}
+:root[data-theme="win98"] .ticker .lbl{background:linear-gradient(90deg,#000080,#1084D0);color:#fff;font-size:12px;letter-spacing:0;text-transform:none}
+:root[data-theme="win98"] .ticker .track{font-size:15px;padding:4px 0}
+:root[data-theme="win98"] .ticker a{color:#0000EE}
+:root[data-theme="win98"] .ticker .sep{color:#808080}
+:root[data-theme="win98"] .aotd{background:#C0C0C0;border:2px groove #fff;border-left:2px groove #fff;padding:8px 12px 10px}
+:root[data-theme="win98"] .aotd-h{font-size:12px;letter-spacing:0;text-transform:none;font-weight:700;color:#fff;background:linear-gradient(90deg,#000080,#1084D0);margin:-8px -12px 6px;padding:2px 8px}
+:root[data-theme="win98"] .aotd-h .ct{font-size:13px;color:#fff}
+:root[data-theme="win98"] .aotd-t{font-size:17px;font-weight:700}
+:root[data-theme="win98"] .aotd .chip{border:1px solid #808080;background:#fff;font-size:11px;letter-spacing:0;font-weight:400;text-transform:none}
+:root[data-theme="win98"] .aotd-f{font-size:13px}
+:root[data-theme="win98"] .aotd-bar{height:14px;background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080}
+:root[data-theme="win98"] .aotd-bar i{background:repeating-linear-gradient(90deg,#000080 0 8px,transparent 8px 10px)}
+:root[data-theme="win98"] .aotd summary{letter-spacing:0;text-transform:none;font-size:12px;font-weight:400;color:#000}
+:root[data-theme="win98"] .sec-h{background:#000080;color:#fff;border:0;padding:2px 6px;letter-spacing:0;text-transform:none;font-size:12px;font-weight:700}
+:root[data-theme="win98"] .sec-h b{color:#fff}
+:root[data-theme="win98"] ol.feed{background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;padding:2px}
+:root[data-theme="win98"] .feed li{border-radius:0;padding:3px 4px}
+:root[data-theme="win98"] .feed li:hover{background:#000080;color:#fff}
+:root[data-theme="win98"] .feed li:hover a,:root[data-theme="win98"] .feed li:hover .m,:root[data-theme="win98"] .feed li:hover .n{color:#fff}
+:root[data-theme="win98"] .feed .t{font-size:14px;font-weight:700}
+:root[data-theme="win98"] .feed .m,:root[data-theme="win98"] .feed .n{font-size:12px}
+:root[data-theme="win98"] .empty{background:#fff}
+:root[data-theme="win98"] .note{border:2px solid;border-color:#808080 #fff #fff #808080;background:#FFFFE1;color:#000}
+:root[data-theme="win98"] .note b{color:#000080}
+:root[data-theme="win98"] .sync input{background:#fff;border:2px solid;border-color:#808080 #fff #fff #808080;border-radius:0}
+:root[data-theme="win98"] .screen,:root[data-theme="win98"] .gap{border:2px solid;border-color:#fff #404040 #404040 #fff;border-radius:0;box-shadow:inset -1px -1px #808080;font-size:14px;line-height:1.25}
+:root[data-theme="win98"] .screen{background:#000;position:sticky}
+:root[data-theme="win98"] .screen::after{display:none}
+:root[data-theme="win98"] .scr-h,:root[data-theme="win98"] .gap-h{background:linear-gradient(90deg,#000080,#1084D0);color:#fff;font:700 13px var(--display);letter-spacing:0}
+:root[data-theme="win98"] .scr-b{min-height:0;padding:8px 10px}
+:root[data-theme="win98"] .gap{background:#FFFFE1;color:#000}
+:root[data-theme="win98"] .gap a{color:#0000EE;text-decoration:underline}
+:root[data-theme="win98"] .gap-h select{font:12px var(--display);background:#fff;color:#000;border:2px inset #fff;border-radius:0}
+:root[data-theme="win98"] .gap .k,:root[data-theme="win98"] .k{font-size:12px;letter-spacing:0}
+:root[data-theme="win98"] .gap .cf,:root[data-theme="win98"] .gap .mut{font-size:12px}
+:root[data-theme="win98"] .gap .dl{color:#800000}
+:root[data-theme="win98"] .flag{font-size:12px;color:#FFFF00;letter-spacing:0}
+:root[data-theme="win98"] .v{font-size:15px}
+:root[data-theme="win98"] .score{color:#FFFF00}
+:root[data-theme="win98"] .tbl.tight{font-size:13px}
+:root[data-theme="win98"] .foot{font-size:12px;letter-spacing:0}
+:root[data-theme="win98"] .dots button{font-family:var(--display);background:#C0C0C0;color:#000;border-color:#fff #404040 #404040 #fff;padding:1px 8px}
+:root[data-theme="win98"] .dots button[aria-current="true"]{background:#C0C0C0;color:#000;border-color:#404040 #fff #fff #404040;font-weight:700}
+:root[data-theme="win98"] .bar{height:10px;background:#C0C0C0;border:2px solid;border-color:#808080 #fff #fff #808080}
+:root[data-theme="win98"] .bar i{background:#000080}
+:root[data-theme="win98"] #mode{display:none}
+:root[data-theme="win98"] body::after{content:"\229E Start";position:fixed;left:0;right:0;bottom:0;height:34px;padding:7px 10px;background:#C0C0C0;
+  border-top:2px solid #fff;box-shadow:0 -1px #DFDFDF;font:700 13px/1.4 var(--display);color:#000;z-index:9;pointer-events:none}
 </style>
 </head>
 <body>
@@ -178,6 +254,7 @@ ol.feed{list-style:none;margin:0;padding:0}
       <span id="date">MONDAY 02 NOVEMBER 2026</span><br>
       <span class="utc" id="clock">DAY 306 / 00:00:00 UTC</span><br>
       <button type="button" class="mode" id="mode" aria-label="Switch colour scheme">Mode: dark</button>
+      <button type="button" class="mode" id="theme" aria-label="Switch theme">Theme: NASA</button>
     </div>
   </header>
 
@@ -267,6 +344,21 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
   btn.addEventListener("click",function(){
     mode=mode==="dark"?"light":"dark"; apply();
     try{localStorage.setItem("acnet-mode",mode)}catch(e){}
+  });
+  apply();
+})();
+
+// theme toggle: NASA (default) or Windows 98
+(function(){
+  var root=document.documentElement, btn=document.getElementById("theme"), t="nasa";
+  try{if(localStorage.getItem("acnet-theme")==="win98")t="win98"}catch(e){}
+  function apply(){
+    if(t==="win98")root.setAttribute("data-theme","win98");else root.removeAttribute("data-theme");
+    btn.textContent="Theme: "+(t==="win98"?"Win98":"NASA");
+  }
+  btn.addEventListener("click",function(){
+    t=t==="nasa"?"win98":"nasa"; apply();
+    try{localStorage.setItem("acnet-theme",t)}catch(e){}
   });
   apply();
 })();
