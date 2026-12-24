@@ -1,0 +1,46 @@
+ESA diagnostic 2026-12-24 (run ~20:45 UTC). Each URL fetched once via the web-fetch agent (stands in for WebFetch).
+
+[1] https://www.esa.int/Science_Exploration/Space_Science
+(a) Success, live (no stored-copy note). (b) "Fetched ... from a non-preapproved source (HTTP 200 OK, text/html, 33039 characters)". No error/note. (c) 9 dated items (3 news + 6 videos); newest 23 DEC 2026. Canonical -> /directorates/about-us/directorates/science.
+
+[2] https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration
+(a) Success but STORED COPY, only 3 news. (b) "Fetched ... (HTTP 200 OK, text/html, 30793 characters). retrieved_at: 2026-12-23 04:45 UTC (stored copy)". (c) 3 stories; newest 22 DEC 2026.
+
+[3] https://www.esa.int/Applications/Observing_the_Earth
+(a) Success, stored copy about 11h old. (b) "retrieved_at: 2026-12-24 09:05 UTC (stored copy)" (HTTP 200, 30556 chars). (c) 11 dated items; newest 23 DEC 2026.
+
+[4] https://www.esa.int/Enabling_Support/Space_Transportation
+(a) Success, stored copy ~1 day old. (b) "(HTTP 200 OK, text/html, 27275 characters). retrieved_at: 2026-12-23 04:43 UTC (stored copy)". (c) 3 news (+4 videos); newest 22 DEC 2026.
+
+[5] https://www.esa.int/Enabling_Support/Operations
+(a) Success, live. (b) "(HTTP 200 OK, text/html, 31742 characters)". No stored-copy note. (c) 9 cards (4 dated news); newest 23 DEC 2026.
+
+[6] https://www.esa.int/Applications/Connectivity_and_Secure_Communications
+(a) Success, stored copy ~2 days old; page is a directorate page. (b) "(HTTP 200 OK, text/html, 36152 characters). retrieved_at: 2026-12-22 05:15 UTC (stored copy)". (c) 6 items (3 news + 3 video); newest 21 DEC 2026.
+
+[7] https://www.esa.int/Applications/Satellite_navigation
+(a) Degraded: stale text/plain stored copy, titles and dates only, NO URLs. (b) "(HTTP 200 OK, text/plain, 2745 characters). retrieved_at: unknown (stored copy)". (c) 32 list items (2 Story type); newest 16/06/2026 - about 6 months stale.
+
+[8] https://www.esa.int/Enabling_Support/Space_Engineering_Technology
+(a) Success, live. (b) "(HTTP 200 OK, text/html, 33038 characters)". No note. (c) 4 news + 4 images; newest 22 DEC 2026.
+
+CONTROLS
+[9] https://www.nasa.gov/aeronautics/
+(a) Success, stored copy 6 days old. (b) "(HTTP 200 OK, text/html, 44065 characters). retrieved_at: 2026-12-18 19:53 UTC (stored copy)". (c) 8 stories; mostly no absolute dates; newest absolute 16 Dec 2026 (from URL).
+
+[10] https://rss.arxiv.org/rss/eess.SY
+(a) Success, partial, stored copy 3 days old. (b) "(HTTP 200 OK, application/rss+xml, 101039 characters, truncated to the first 39899, then a model-extracted summary of the rest). retrieved_at: 2026-12-21 09:02 UTC (stored copy)". (c) ~29 entries (19 verbatim); newest 21 Dec 2026.
+
+[11] https://www.gov.uk/search/news-and-communications.atom?organisations[]=ministry-of-defence
+(a) BLOCKED. (b) {"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The permission request for this URL was not answered in time. Do not retry. Continue without this page and report the blocked URL in your findings."} (c) 0 entries.
+
+[12] https://www.eurocae.net/news/
+(a) BLOCKED. (b) {"error_type":"PROVENANCE_REQUIRED","source":"target","message":"The user did not answer an earlier permission request in time, so the request for this URL was not sent to them. Do not retry. Continue without this page and report the blocked URL in your findings."} (c) 0.
+
+[13] https://www.nature.com/npjmgrav.rss
+(a) BLOCKED. (b) Same PROVENANCE_REQUIRED text as [12] ("The user did not answer an earlier permission request in time, so the request for this URL was not sent to them..."). (c) 0.
+
+WEBSEARCH allowed_domains ["esa.int"], "ESA space science news December 2026", standard
+Returned 10 links (no dates shown): esa.int/articles/.../hera-s-asteroids-spotlit-in-sunlight, .../new-brain-for-galileo, esa.int/articles/esa-member-states-make-historic-decision-..., esa.int/news-media/news, esa.int homepage, plus resilience.esa.int, cosmos.esa.int pages. Article URLs yes; dates no. Includes subdomains despite the esa.int filter.
+
+SUMMARY: ESA pages are NOT blocked - all 8 returned HTTP 200 with fresh stories (newest 21-23 Dec 2026). The failures seen in scheduled runs most likely come from (1) PROVENANCE_REQUIRED permission blocks that hit unattended runs for hosts not preapproved (gov.uk, eurocae, nature here; any ESA fetch can hit this when an approval prompt goes unanswered) and (2) stale stored copies (1-2 days on 4 ESA pages; Satellite_navigation is a 6-month-old link-less text/plain copy) that look "unreachable/empty" to the task. Pages are also only 3-4 stories deep and canonicalise to /directorates/ URLs.
