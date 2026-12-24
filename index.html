@@ -44,7 +44,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .logo{margin:0;font-family:var(--display);font-weight:900;font-size:clamp(44px,8.5vw,68px);letter-spacing:-.025em;line-height:.95;color:var(--red);
   background:linear-gradient(to bottom,var(--red) 0 66%,#711B0F 66% 100%) 0 0/100% .067em;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .logo b{font-weight:inherit}
-.side98{display:none}
 .tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:6px}
 .stamp{text-align:right;font-family:var(--crt);font-size:24px;line-height:1.05;color:var(--fg)}
 .stamp small{display:block;font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -262,18 +261,8 @@ ol.feed{list-style:none;margin:0;padding:0}
 :root[data-theme="win98"] .gap .k{font:bold 12px var(--display);letter-spacing:1px;text-transform:uppercase;color:#000066;border-top:1px solid #808080}
 :root[data-theme="win98"] .gap .cf,:root[data-theme="win98"] .gap .mut{font:11px var(--display);color:#444}
 :root[data-theme="win98"] .gap .dl{color:#cc0000}
-:root[data-theme="win98"] .cols{grid-template-columns:158px minmax(0,1fr) 320px}
-:root[data-theme="win98"] .side98{display:block;position:sticky;top:12px;align-self:start;background:#000066;color:#fff;font:12px/1.35 var(--display);padding-bottom:6px;border:2px solid;border-color:#fff #404040 #404040 #fff;box-shadow:0 0 0 1px #808080}
-:root[data-theme="win98"] .side98 h3{margin:0;padding:3px 8px;background:#cc0000;color:#fff;font:bold 11px var(--display);letter-spacing:1px;text-transform:uppercase}
-:root[data-theme="win98"] .side98 ul{list-style:none;margin:6px 0 10px;padding:0}
-:root[data-theme="win98"] .side98 li{padding:3px 8px 3px 16px;text-indent:-8px}
-:root[data-theme="win98"] .side98 li::before{content:"\25B8 ";color:#ff9966}
-:root[data-theme="win98"] .side98 a{color:#ffff99;text-decoration:none}
-:root[data-theme="win98"] .side98 a:hover{color:#fff;text-decoration:underline}
 :root[data-theme="win98"] #news{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:24px 28px;align-items:start}
 :root[data-theme="win98"] .grp+.grp{margin-top:0}
-@media (min-width:1400px){:root[data-theme="win98"] .cols{grid-template-columns:158px minmax(0,1fr) 380px}}
-@media (max-width:820px){:root[data-theme="win98"] .cols{grid-template-columns:minmax(0,1fr)}:root[data-theme="win98"] .side98{position:static}:root[data-theme="win98"] .side98 ul{display:flex;flex-wrap:wrap;gap:0 4px;margin:4px 0 6px}}
 @media (max-width:820px){:root[data-theme="win98"] .stamp{min-width:0}}
 </style>
 </head>
@@ -302,25 +291,6 @@ ol.feed{list-style:none;margin:0;padding:0}
   <section class="aotd" id="aotd" aria-label="Article of the day" hidden></section>
 
   <div class="cols">
-    <nav class="side98" aria-label="Pages">
-      <h3>Mission pages</h3>
-      <ul>
-        <li><a href="#aotd">Article of the day</a></li>
-        <li><a href="#g-science">Aerospace, Autonomy &amp; AI</a></li>
-        <li><a href="#g-space">Space &amp; Science</a></li>
-        <li><a href="#g-motorsport">Motorsport</a></li>
-        <li><a href="#screen">Sports</a></li>
-        <li><a href="#gap">Gap scan</a></li>
-      </ul>
-      <h3>Links of interest</h3>
-      <ul>
-        <li><a href="https://www.jpl.nasa.gov/" target="_blank" rel="noopener">JPL</a></li>
-        <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA</a></li>
-        <li><a href="https://eyes.nasa.gov/dsn/dsn.html" target="_blank" rel="noopener">Deep Space Network Now</a></li>
-        <li><a href="https://www.esa.int/" target="_blank" rel="noopener">ESA</a></li>
-        <li><a href="https://planet4589.org/space/jsr/jsr.html" target="_blank" rel="noopener">Jonathan's Space Report</a></li>
-      </ul>
-    </nav>
     <main>
       <div id="news"></div>
       <section class="gap" id="gap" aria-label="Weekly gap scan"></section>
