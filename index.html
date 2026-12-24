@@ -44,7 +44,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .logo{margin:0;font-family:var(--display);font-weight:900;font-size:clamp(44px,8.5vw,68px);letter-spacing:-.025em;line-height:.95;color:var(--red);
   background:linear-gradient(to bottom,var(--red) 0 66%,#711B0F 66% 100%) 0 0/100% .067em;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .logo b{font-weight:inherit}
-.btn98,.status98{display:none}
+.status98{display:none}
 .tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:6px}
 .stamp{text-align:right;font-family:var(--crt);font-size:24px;line-height:1.05;color:var(--fg)}
 .stamp small{display:block;font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -205,11 +205,6 @@ ol.feed{list-style:none;margin:0;padding:0}
 :root[data-theme="win98"] .stamp button{margin-top:6px}
 :root[data-theme="win98"] #mode{display:none}
 :root[data-theme="win98"] a:focus-visible,:root[data-theme="win98"] button:focus-visible{outline:1px dotted #fff;outline-offset:2px}
-:root[data-theme="win98"] .btn98{display:flex;gap:6px;padding:8px 18px;background:#000;border-bottom:1px solid #334}
-:root[data-theme="win98"] .btn98 a{flex:1;text-align:center;padding:10px 6px;font:bold 14px var(--display);letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:#fff;
-  background:linear-gradient(#2d62b3,#0d2f66);border:2px solid;border-color:#8ab4ea #04122e #04122e #8ab4ea}
-:root[data-theme="win98"] .btn98 a:hover{background:linear-gradient(#3b78d4,#144082);color:#ffff99}
-:root[data-theme="win98"] .btn98 a:active{border-color:#04122e #8ab4ea #8ab4ea #04122e}
 :root[data-theme="win98"] .status98{display:block;padding:6px 18px;background:#000;border-bottom:1px dotted #446;font:12px/1.4 var(--display);color:#cfd8e8}
 :root[data-theme="win98"] .status98 b{color:#ff9933}
 :root[data-theme="win98"] .ticker{background:#00102a;color:#99ccff;border:0;border-bottom:1px solid #335;margin:0}
@@ -272,7 +267,7 @@ ol.feed{list-style:none;margin:0;padding:0}
 :root[data-theme="win98"] .gap .k{font:bold 12px var(--display);letter-spacing:1px;text-transform:uppercase;color:#ff9933;border-top:1px solid #445566}
 :root[data-theme="win98"] .gap .cf,:root[data-theme="win98"] .gap .mut{font:11px var(--display);color:#8fa0b4}
 :root[data-theme="win98"] .gap .dl{color:#ff6666}
-@media (max-width:820px){:root[data-theme="win98"] .btn98{flex-wrap:wrap}:root[data-theme="win98"] .btn98 a{flex:1 1 45%}:root[data-theme="win98"] .stamp{text-align:left}}
+@media (max-width:820px){:root[data-theme="win98"] .stamp{text-align:left}}
 </style>
 </head>
 <body>
@@ -297,9 +292,6 @@ ol.feed{list-style:none;margin:0;padding:0}
     <div class="view"><div class="track" id="track"></div></div>
   </div>
 
-  <nav class="btn98" aria-label="Sections">
-    <a href="#g-science">Aerospace &amp; AI</a><a href="#g-space">Space &amp; Science</a><a href="#g-motorsport">Motorsport</a><a href="#screen">Sports</a>
-  </nav>
   <div class="status98" id="status98"></div>
 
   <section class="aotd" id="aotd" aria-label="Article of the day" hidden></section>
