@@ -12,11 +12,9 @@
   "gov.uk (DASA)",
   "arxiv.org",
   "sciencedaily.com",
-  "aria.org.uk",
-  "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
   "mdpi.com",
-  "frontiersin.org"
+  "frontiersin.org",
+  "aria.org.uk"
  ],
  "items": [
   {
@@ -25,6 +23,34 @@
    "s": "mdpi.com",
    "d": null,
    "f": "2026-12-23T06:26:18Z"
+  },
+  {
+   "t": "NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
+   "u": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+   "s": "nasa.gov",
+   "d": "2026-12-23",
+   "f": "2026-12-24T05:40:59Z"
+  },
+  {
+   "t": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
+   "u": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
+   "s": "nasa.gov",
+   "d": "2026-12-23",
+   "f": "2026-12-24T05:40:59Z"
+  },
+  {
+   "t": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk",
+   "s": "nasa.gov",
+   "d": "2026-12-23",
+   "f": "2026-12-24T05:40:59Z"
+  },
+  {
+   "t": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
+   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-24T05:40:59Z"
   },
   {
    "t": "A 72-year-old invention could unlock more powerful quantum computers",
@@ -349,5 +375,5 @@
    "f": "2026-12-15T05:25:57Z"
   }
  ],
- "updated": "2026-12-23T06:40:59Z"
+ "updated": "2026-12-24T05:40:59Z"
 }
