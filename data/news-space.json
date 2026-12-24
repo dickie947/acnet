@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-23T06:26:18Z",
+ "updated": "2026-12-24T05:30:59Z",
  "items": [
+  {
+   "t": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
+   "u": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
+   "s": "nasa.gov",
+   "d": "2026-12-23",
+   "f": "2026-12-24T05:30:59Z"
+  },
   {
    "t": "Starship launches on Flight 16, catches booster",
    "u": "https://spacenews.com/starship-launches-on-flight-16-catches-booster/",
@@ -259,6 +266,13 @@
    "s": "nasa.gov",
    "d": "2026-12-15",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-24T05:30:59Z"
   },
   {
    "t": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
@@ -546,32 +560,18 @@
    "s": "nasa.gov",
    "d": "2026-12-02",
    "f": "2026-12-03T06:42:45Z"
-  },
-  {
-   "t": "Cygnus XL Cargo Craft Approaching Station for Robotic Capture",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
-   "s": "nasa.gov",
-   "d": "2026-12-01",
-   "f": "2026-12-21T05:31:01Z"
-  },
-  {
-   "t": "Do you know what CONFERS is? The UK Space Agency is now a member, so read on…",
-   "u": "https://space.blog.gov.uk/2026/12/01/do-you-know-what-confers-is-the-uk-space-agency-is-now-a-member-so-read-on/",
-   "s": "gov.uk",
-   "d": "2026-12-01",
-   "f": "2026-12-17T05:46:26Z"
   }
  ],
  "failed": [
   "esa.int",
   "bas.ac.uk",
   "nature.com",
-  "nasa.gov",
-  "sciencedaily.com",
   "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk",
   "satnews.com",
-  "springer.com"
+  "springer.com",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
