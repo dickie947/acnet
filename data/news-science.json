@@ -1,6 +1,5 @@
 {
  "failed": [
-  "esa.int",
   "ati.org.uk",
   "turing.ac.uk",
   "easa.europa.eu",
@@ -53,6 +52,13 @@
    "f": "2026-12-24T05:40:59Z"
   },
   {
+   "t": "New brain for Galileo",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+   "s": "esa.int",
+   "d": "2026-12-21",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "A 72-year-old invention could unlock more powerful quantum computers",
    "u": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
    "s": "sciencedaily.com",
@@ -72,6 +78,13 @@
    "s": "mdpi.com",
    "d": null,
    "f": "2026-12-19T06:26:17Z"
+  },
+  {
+   "t": "A different orbit for better Arctic coverage",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-different-orbit-for-better-arctic-coverage",
+   "s": "esa.int",
+   "d": "2026-12-17",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "NASA’s X-59 Completes 50th Flight",
@@ -114,6 +127,13 @@
    "s": "aria.org.uk",
    "d": "2026-12-15",
    "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "ESA's resilience, navigation and connectivity programmes one year after the Ministerial Council",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/esa-s-navigation-and-connectivity-programmes-one-year-after-the-ministerial-council",
+   "s": "esa.int",
+   "d": "2026-12-15",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "After eight years in space, two spacecraft make history at Mercury",
@@ -200,11 +220,32 @@
    "f": "2026-12-18T05:41:42Z"
   },
   {
+   "t": "New technologies for reusable and sustainable large space structures presented at ESTEC",
+   "u": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/developing-technology/discovery-and-preparation/new-technologies-for-reusable-and-sustainable-large-space-structures-presented-at-estec",
+   "s": "esa.int",
+   "d": "2026-12-10",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
    "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
    "s": "nasa.gov",
    "d": "2026-12-09",
    "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "ESA joins international team to advance Linux for Space",
+   "u": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/latest-news/esa-joins-international-team-to-advance-linux-for-space",
+   "s": "esa.int",
+   "d": "2026-12-09",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "Deep space first: Hera asteroid mission learns to fly itself",
+   "u": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+   "s": "esa.int",
+   "d": "2026-12-09",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "AI Reveals a Hidden Weakness in the Deadliest Form of Brain Cancer",
@@ -219,6 +260,13 @@
    "s": "aria.org.uk",
    "d": "2026-12-08",
    "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "ESA-supported OrbFIX achieves first in-orbit precise positioning demonstration",
+   "u": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/latest-news/esa-supported-orbfix-achieves-first-in-orbit-precise-positioning-demonstration",
+   "s": "esa.int",
+   "d": "2026-12-07",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "Two new members appointed to the Turing's Board of Trustees",
@@ -368,5 +416,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-24T06:25:57Z"
+ "updated": "2026-12-24T20:17:25Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:25:57Z",
+ "updated": "2026-12-24T20:17:25Z",
  "items": [
   {
    "t": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
@@ -44,6 +44,20 @@
    "f": "2026-12-23T05:32:50Z"
   },
   {
+   "t": "Latest updates: BepiColombo's arrival at Mercury",
+   "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "s": "esa.int",
+   "d": "2026-12-23",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "Watch live: Italy expands IRIDE constellation",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+   "s": "esa.int",
+   "d": "2026-12-23",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
    "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "s": "space.com",
@@ -77,6 +91,20 @@
    "s": "sciencedaily.com",
    "d": "2026-12-22",
    "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Artemis solar wing controller tested in Europe",
+   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+   "s": "esa.int",
+   "d": "2026-12-22",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "s": "esa.int",
+   "d": "2026-12-22",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "NASA Troubleshooting Space Station Thermal System Issue",
@@ -191,6 +219,13 @@
    "f": "2026-12-19T05:31:05Z"
   },
   {
+   "t": "Evidence stacks up: Webb details some of first stars to form",
+   "u": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "s": "esa.int",
+   "d": "2026-12-18",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "Advanced Space Biology, Spacesuit Duties Keep Station Crew Busy",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/17/advanced-space-biology-spacesuit-duties-keep-station-crew-busy/",
    "s": "nasa.gov",
@@ -210,6 +245,13 @@
    "s": "sciencedaily.com",
    "d": "2026-12-17",
    "f": "2026-12-18T05:31:56Z"
+  },
+  {
+   "t": "Bumpy liquid films in space",
+   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/bumpy-liquid-films-in-space",
+   "s": "esa.int",
+   "d": "2026-12-17",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
@@ -266,6 +308,13 @@
    "s": "nasa.gov",
    "d": "2026-12-15",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "MetOp Second Generation-B1 sealed in rocket fairing",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing",
+   "s": "esa.int",
+   "d": "2026-12-15",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
@@ -329,6 +378,13 @@
    "s": "nasa.gov",
    "d": "2026-12-14",
    "f": "2026-12-15T05:31:43Z"
+  },
+  {
+   "t": "How did a secret dust help blindly test BepiColombo's instruments?",
+   "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
+   "s": "esa.int",
+   "d": "2026-12-14",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
@@ -492,78 +548,21 @@
    "f": "2026-12-14T05:31:17Z"
   },
   {
+   "t": "Report on Space Rider drop test investigation",
+   "u": "https://www.esa.int/articles/about-us/directorates/space-transportation/space-rider/report-on-space-rider-drop-test-investigation",
+   "s": "esa.int",
+   "d": "2026-12-09",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "Global fossil fuel emissions are finally falling, but there’s a catch",
    "u": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
    "s": "sciencedaily.com",
    "d": "2026-12-08",
    "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "Wound Healing and Lunar Construction Studies Top Research Schedule",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/08/wound-healing-and-lunar-construction-studies-top-research-schedule/",
-   "s": "nasa.gov",
-   "d": "2026-12-08",
-   "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-07",
-   "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "UK Space Agency funds new space debris research",
-   "u": "https://space.blog.gov.uk/2026/12/07/uk-space-agency-funds-new-space-debris-research/",
-   "s": "gov.uk",
-   "d": "2026-12-07",
-   "f": "2026-12-17T05:46:26Z"
-  },
-  {
-   "t": "Russian cargo spacecraft spotted over Africa on its way to the ISS",
-   "u": "https://www.space.com/space-exploration/international-space-station/russian-cargo-spacecraft-spotted-over-africa-on-its-way-to-the-iss-space-photo-of-the-day-for-dec-7-2026",
-   "s": "space.com",
-   "d": "2026-12-07",
-   "f": "2026-12-14T05:46:16Z"
-  },
-  {
-   "t": "Britain’s Skynet Decision Will Show What a ‘Sovereign’ Satellite Means",
-   "u": "https://satnews.com/2026/12/03/britains-skynet-decision-will-show-what-a-sovereign-satellite-means/",
-   "s": "satnews.com",
-   "d": "2026-12-03",
-   "f": "2026-12-22T06:26:02Z"
-  },
-  {
-   "t": "Thales Alenia Space and Cisco Team on European Orbital Data Center System",
-   "u": "https://satnews.com/2026/12/03/thales-alenia-space-and-cisco-team-on-european-orbital-data-center-system/",
-   "s": "satnews.com",
-   "d": "2026-12-03",
-   "f": "2026-12-16T06:25:58Z"
-  },
-  {
-   "t": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
-   "s": "nasa.gov",
-   "d": "2026-12-03",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-02",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "Tons of New Science and Supplies Unpacked and Activated Aboard Station",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
-   "s": "nasa.gov",
-   "d": "2026-12-02",
-   "f": "2026-12-03T06:42:45Z"
   }
  ],
  "failed": [
-  "esa.int",
   "bas.ac.uk",
   "nature.com",
   "nasa.gov",
