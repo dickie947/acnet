@@ -12,9 +12,9 @@
   "gov.uk (DASA)",
   "arxiv.org",
   "sciencedaily.com",
+  "aria.org.uk",
   "mdpi.com",
-  "frontiersin.org",
-  "aria.org.uk"
+  "frontiersin.org"
  ],
  "items": [
   {
@@ -368,5 +368,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-24T05:56:00Z"
+ "updated": "2026-12-24T06:25:57Z"
 }
