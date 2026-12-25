@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:11:20Z",
+ "updated": "2026-12-25T06:26:04Z",
  "items": [
   {
    "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
@@ -563,7 +563,6 @@
   }
  ],
  "failed": [
-  "springer.com",
   "nasa.gov",
   "sciencedaily.com",
   "gov.uk",
@@ -572,6 +571,8 @@
   "nasaspaceflight.com",
   "esa.int",
   "bas.ac.uk",
-  "nature.com"
+  "nature.com",
+  "satnews.com",
+  "springer.com"
  ]
 }

@@ -8,13 +8,13 @@
   "gov.uk (DE&S)",
   "gov.uk (DASA)",
   "arxiv.org",
-  "mdpi.com",
-  "frontiersin.org",
   "sciencedaily.com",
   "aria.org.uk",
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
-  "turing.ac.uk"
+  "turing.ac.uk",
+  "mdpi.com",
+  "frontiersin.org"
  ],
  "items": [
   {
@@ -431,5 +431,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-25T05:56:10Z"
+ "updated": "2026-12-25T06:26:04Z"
 }
