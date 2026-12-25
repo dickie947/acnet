@@ -1,9 +1,5 @@
 {
  "failed": [
-  "gov.uk (MOD)",
-  "gov.uk (Dstl)",
-  "gov.uk (DE&S)",
-  "gov.uk (DASA)",
   "arxiv.org",
   "sciencedaily.com",
   "aria.org.uk",
@@ -99,6 +95,13 @@
    "s": "esa.int",
    "d": "2026-12-17",
    "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "TF RAID Project Harrison: D4NA Industry Challenge Notice",
+   "u": "https://www.gov.uk/government/publications/tf-raid-project-harrison-d4na-industry-challenge-notice",
+   "s": "gov.uk",
+   "d": "2026-12-17",
+   "f": "2026-12-25T06:56:47Z"
   },
   {
    "t": "NASA’s X-59 Completes 50th Flight",
@@ -239,6 +242,13 @@
    "s": "esa.int",
    "d": "2026-12-10",
    "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+   "u": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+   "s": "gov.uk",
+   "d": "2026-12-10",
+   "f": "2026-12-25T06:56:47Z"
   },
   {
    "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
@@ -444,5 +454,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-25T06:41:26Z"
+ "updated": "2026-12-25T06:56:47Z"
 }
