@@ -1,8 +1,5 @@
 {
  "failed": [
-  "easa.europa.eu",
-  "eurocae.net",
-  "gov.uk (CAA)",
   "gov.uk (MOD)",
   "gov.uk (Dstl)",
   "gov.uk (DE&S)",
@@ -14,7 +11,9 @@
   "uncrewed-systems.com",
   "turing.ac.uk",
   "mdpi.com",
-  "frontiersin.org"
+  "frontiersin.org",
+  "easa.europa.eu",
+  "gov.uk (CAA)"
  ],
  "items": [
   {
@@ -277,6 +276,13 @@
    "f": "2026-12-18T05:41:42Z"
   },
   {
+   "t": "ED-038: Challenges in Applying Development Assurance and Safety Assessment to New and Emerging Aviation Technology",
+   "u": "https://www.eurocae.net/new-publication-ed-038-challenges-in-the-application-of-development-assurance-and-safety-assessment-processes-to-new-and-emerging-aviation-transportation-technology/",
+   "s": "eurocae.net",
+   "d": "2026-12-08",
+   "f": "2026-12-25T06:41:26Z"
+  },
+  {
    "t": "ESA-supported OrbFIX achieves first in-orbit precise positioning demonstration",
    "u": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/latest-news/esa-supported-orbfix-achieves-first-in-orbit-precise-positioning-demonstration",
    "s": "esa.int",
@@ -375,6 +381,13 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
+   "t": "ED-286A: Operational Services and Environment Definition for Counter-UAS Systems in Controlled Airspace",
+   "u": "https://www.eurocae.net/new-publication-ed-286a-operational-services-and-environment-definition-for-counter-uas-in-controlled-airspace/",
+   "s": "eurocae.net",
+   "d": "2026-11-24",
+   "f": "2026-12-25T06:41:26Z"
+  },
+  {
    "t": "IBM quantum computer solves problem classical computers can't in just 15 minutes",
    "u": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
    "s": "sciencedaily.com",
@@ -431,5 +444,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-25T06:26:04Z"
+ "updated": "2026-12-25T06:41:26Z"
 }
