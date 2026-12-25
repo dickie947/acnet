@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T20:17:25Z",
+ "updated": "2026-12-25T05:30:59Z",
  "items": [
+  {
+   "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-24",
+   "f": "2026-12-25T05:30:59Z"
+  },
   {
    "t": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
    "u": "https://nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
@@ -553,23 +560,16 @@
    "s": "esa.int",
    "d": "2026-12-09",
    "f": "2026-12-24T20:17:25Z"
-  },
-  {
-   "t": "Global fossil fuel emissions are finally falling, but there’s a catch",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-08",
-   "f": "2026-12-18T05:31:56Z"
   }
  ],
  "failed": [
   "bas.ac.uk",
   "nature.com",
-  "nasa.gov",
-  "sciencedaily.com",
   "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk",
-  "springer.com"
+  "springer.com",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
