@@ -1,7 +1,5 @@
 {
  "failed": [
-  "ati.org.uk",
-  "turing.ac.uk",
   "easa.europa.eu",
   "eurocae.net",
   "gov.uk (CAA)",
@@ -15,7 +13,8 @@
   "sciencedaily.com",
   "aria.org.uk",
   "aerospacetestinginternational.com",
-  "uncrewed-systems.com"
+  "uncrewed-systems.com",
+  "turing.ac.uk"
  ],
  "items": [
   {
@@ -45,6 +44,13 @@
    "s": "nasa.gov",
    "d": "2026-12-23",
    "f": "2026-12-24T05:40:59Z"
+  },
+  {
+   "t": "A year in review: RNC highlights 2026",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-year-in-review-rnc-highlights-2026",
+   "s": "esa.int",
+   "d": "2026-12-22",
+   "f": "2026-12-25T05:56:10Z"
   },
   {
    "t": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
@@ -80,6 +86,13 @@
    "s": "mdpi.com",
    "d": null,
    "f": "2026-12-19T06:26:17Z"
+  },
+  {
+   "t": "Laser links: ESA's ScyLight and OPS join forces to advance space communications",
+   "u": "https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications",
+   "s": "esa.int",
+   "d": "2026-12-18",
+   "f": "2026-12-25T05:56:10Z"
   },
   {
    "t": "A different orbit for better Arctic coverage",
@@ -418,5 +431,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-25T05:40:52Z"
+ "updated": "2026-12-25T05:56:10Z"
 }
