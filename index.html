@@ -44,6 +44,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .logo{margin:0;font-family:var(--display);font-weight:900;font-size:clamp(44px,8.5vw,68px);letter-spacing:-.025em;line-height:.95;color:var(--red);
   background:linear-gradient(to bottom,var(--red) 0 66%,#711B0F 66% 100%) 0 0/100% .067em;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .logo b{font-weight:inherit}
+.lw{display:none}
 .status98{display:none}
 .tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:6px}
 .stamp{text-align:right;font-family:var(--crt);font-size:24px;line-height:1.05;color:var(--fg)}
@@ -502,6 +503,14 @@ ol.feed{list-style:none;margin:0;padding:0}
 :root[data-theme="jpl"] .gap .dl{color:#cc0000}
 :root[data-theme="jpl"] .status98 b{color:#cc3300}
 :root[data-theme="jpl"] .status98 #feeds98 b{color:#000}
+:root[data-theme="jpl"] .logo{line-height:0}
+:root[data-theme="jpl"] .logo .lt{position:absolute;left:-9999px}
+:root[data-theme="jpl"] .lw{display:block;width:200px;height:auto;max-width:60vw}
+:root[data-theme="jpl"] .lo{stroke:#ff9933}:root[data-theme="jpl"] .lo2{fill:#ff9933}:root[data-theme="jpl"] .ls{fill:#001a33}:root[data-theme="jpl"] .lm{fill:#fff}:root[data-theme="jpl"] .la{fill:#ff9933}
+:root[data-theme="win98"] .logo{line-height:0}
+:root[data-theme="win98"] .logo .lt{position:absolute;left:-9999px}
+:root[data-theme="win98"] .lw{display:block;width:200px;height:auto;max-width:60vw}
+:root[data-theme="win98"] .lo{stroke:#ff9933}:root[data-theme="win98"] .lo2{fill:#ff9933}:root[data-theme="win98"] .ls{fill:#001a33}:root[data-theme="win98"] .lm{fill:#fff}:root[data-theme="win98"] .la{fill:#ff9933}
 </style>
 </head>
 <body>
@@ -509,7 +518,7 @@ ol.feed{list-style:none;margin:0;padding:0}
 <div class="wrap">
   <header class="banner">
     <div>
-      <h1 class="logo">AC<b>net</b></h1>
+      <h1 class="logo"><span class="lt">AC<b>net</b></span><svg class="lw" viewBox="0 0 200 64" width="200" height="64" aria-hidden="true" focusable="false"><ellipse class="lo" cx="100" cy="34" rx="92" ry="17" transform="rotate(-9 100 34)" fill="none" stroke-width="1.6"/><circle class="lo2" cx="184" cy="20" r="4"/><g font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="900" font-style="italic" font-size="38" letter-spacing="-1"><text class="ls" x="16" y="46">ACnet</text><text class="lm" x="14" y="44">AC<tspan class="la">net</tspan></text></g></svg></h1>
       <div class="tag">Aerospace &amp; space news aggregator</div>
     </div>
     <div class="stamp">
