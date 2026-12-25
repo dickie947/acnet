@@ -1,6 +1,5 @@
 {
  "failed": [
-  "arxiv.org",
   "sciencedaily.com",
   "aria.org.uk",
   "aerospacetestinginternational.com",
@@ -116,6 +115,13 @@
    "s": "aria.org.uk",
    "d": "2026-12-16",
    "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight",
+   "u": "https://arxiv.org/abs/2612.26895",
+   "s": "arxiv.org",
+   "d": "2026-12-16",
+   "f": "2026-12-25T07:11:12Z"
   },
   {
    "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
@@ -454,5 +460,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-25T06:56:47Z"
+ "updated": "2026-12-25T07:11:12Z"
 }
