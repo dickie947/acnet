@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:46:20Z",
+ "updated": "2026-12-26T06:11:38Z",
  "items": [
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
@@ -98,6 +98,13 @@
    "s": "nasa.gov",
    "d": null,
    "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Hera’s asteroids spotlit in sunlight",
+   "u": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
+   "s": "esa.int",
+   "d": "2026-12-23",
+   "f": "2026-12-26T06:11:38Z"
   },
   {
    "t": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery",
@@ -217,6 +224,13 @@
    "s": "space.com",
    "d": null,
    "f": "2026-12-21T05:46:29Z"
+  },
+  {
+   "t": "New brain for Galileo",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+   "s": "esa.int",
+   "d": "2026-12-21",
+   "f": "2026-12-26T06:11:38Z"
   },
   {
    "t": "Watch SpaceX launch its Starship Flight 16 megarocket test today after a pad abort (livestream schedule)",
@@ -387,6 +401,13 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
+   "t": "ESA Member States make historic decision for Europe’s future in space exploration",
+   "u": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "s": "esa.int",
+   "d": "2026-12-15",
+   "f": "2026-12-26T06:11:38Z"
+  },
+  {
    "t": "How did a secret dust help blindly test BepiColombo's instruments?",
    "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
    "s": "esa.int",
@@ -539,40 +560,18 @@
    "s": "satnews.com",
    "d": "2026-12-11",
    "f": "2026-12-21T06:26:32Z"
-  },
-  {
-   "t": "NASA's Roman Completes Orbital Insertion Burn, Arrives at L2",
-   "u": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-   "s": "nasa.gov",
-   "d": "2026-12-11",
-   "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "Muscle and Stem Cell Studies on Station Aim to Improve Human Health",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/11/muscle-and-stem-cell-studies-on-station-aim-to-improve-human-health/",
-   "s": "nasa.gov",
-   "d": "2026-12-11",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA reveals stunning first images from its revolutionary Roman Space Telescope",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261210215134.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-10",
-   "f": "2026-12-19T05:31:05Z"
   }
  ],
  "failed": [
   "nasa.gov",
   "sciencedaily.com",
-  "esa.int",
-  "bas.ac.uk",
-  "nature.com",
   "satnews.com",
   "springer.com",
   "spacenews.com",
   "ukspace.org",
   "adsadvance.co.uk",
-  "nasaspaceflight.com"
+  "nasaspaceflight.com",
+  "bas.ac.uk",
+  "nature.com"
  ]
 }
