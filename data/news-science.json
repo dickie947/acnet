@@ -1,7 +1,6 @@
 {
  "failed": [
   "sciencedaily.com",
-  "turing.ac.uk",
   "mdpi.com",
   "frontiersin.org",
   "easa.europa.eu",
@@ -13,11 +12,11 @@
  ],
  "items": [
   {
-   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
-   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
-   "s": "mdpi.com",
-   "d": null,
-   "f": "2026-12-23T06:26:18Z"
+   "t": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-23",
+   "f": "2026-12-26T05:25:57Z"
   },
   {
    "t": "NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
@@ -41,11 +40,18 @@
    "f": "2026-12-24T05:40:59Z"
   },
   {
-   "t": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-23",
-   "f": "2026-12-26T05:25:57Z"
+   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
+   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-23T06:26:18Z"
+  },
+  {
+   "t": "Artemis solar wing controller tested in Europe",
+   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+   "s": "esa.int",
+   "d": "2026-12-22",
+   "f": "2026-12-26T05:56:51Z"
   },
   {
    "t": "A year in review: RNC highlights 2026",
@@ -55,18 +61,18 @@
    "f": "2026-12-25T05:56:10Z"
   },
   {
-   "t": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
-   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
-   "s": "nasa.gov",
-   "d": "2026-12-21",
-   "f": "2026-12-24T05:40:59Z"
-  },
-  {
    "t": "New brain for Galileo",
    "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
    "s": "esa.int",
    "d": "2026-12-21",
    "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "NASA Launches First Balloon of 2026-2027 Antarctic Season",
+   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-24T05:40:59Z"
   },
   {
    "t": "A 72-year-old invention could unlock more powerful quantum computers",
@@ -90,13 +96,6 @@
    "f": "2026-12-19T06:26:17Z"
   },
   {
-   "t": "Laser links: ESA's ScyLight and OPS join forces to advance space communications",
-   "u": "https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications",
-   "s": "esa.int",
-   "d": "2026-12-18",
-   "f": "2026-12-25T05:56:10Z"
-  },
-  {
    "t": "This bacteria-powered computer gets more powerful as it grows",
    "u": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
    "s": "sciencedaily.com",
@@ -104,11 +103,18 @@
    "f": "2026-12-26T05:25:57Z"
   },
   {
-   "t": "A different orbit for better Arctic coverage",
-   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-different-orbit-for-better-arctic-coverage",
+   "t": "Laser links: ESA's ScyLight and OPS join forces to advance space communications",
+   "u": "https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications",
    "s": "esa.int",
+   "d": "2026-12-18",
+   "f": "2026-12-25T05:56:10Z"
+  },
+  {
+   "t": "New training method helps AI forecasts retain finer weather detail across different scales",
+   "u": "https://www.turing.ac.uk/news/new-training-method-helps-ai-forecasts-retain-finer-weather-detail-across-different-scales",
+   "s": "turing.ac.uk",
    "d": "2026-12-17",
-   "f": "2026-12-24T20:17:25Z"
+   "f": "2026-12-26T05:56:51Z"
   },
   {
    "t": "TF RAID Project Harrison: D4NA Industry Challenge Notice",
@@ -118,18 +124,11 @@
    "f": "2026-12-25T06:56:47Z"
   },
   {
-   "t": "NASA’s X-59 Completes 50th Flight",
-   "u": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
-   "s": "nasa.gov",
-   "d": "2026-12-16",
-   "f": "2026-12-17T05:40:58Z"
-  },
-  {
-   "t": "Our 2026 highlights",
-   "u": "https://aria.org.uk/insights/2026/our-2026-highlights",
-   "s": "aria.org.uk",
-   "d": "2026-12-16",
-   "f": "2026-12-18T05:41:42Z"
+   "t": "A different orbit for better Arctic coverage",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/resilience/a-different-orbit-for-better-arctic-coverage",
+   "s": "esa.int",
+   "d": "2026-12-17",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "Constrained Multi-Agent Reinforcement Learning for Airborne Separation Assurance in Free Flight",
@@ -139,18 +138,25 @@
    "f": "2026-12-25T07:11:12Z"
   },
   {
-   "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-15",
-   "f": "2026-12-18T05:26:42Z"
+   "t": "Our 2026 highlights",
+   "u": "https://aria.org.uk/insights/2026/our-2026-highlights",
+   "s": "aria.org.uk",
+   "d": "2026-12-16",
+   "f": "2026-12-18T05:41:42Z"
   },
   {
-   "t": "Scientists Give Robots Glowing Skin That Lights Up with Every Move",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-   "s": "sciencedaily.com",
+   "t": "NASA’s X-59 Completes 50th Flight",
+   "u": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+   "s": "nasa.gov",
+   "d": "2026-12-16",
+   "f": "2026-12-17T05:40:58Z"
+  },
+  {
+   "t": "ESA's resilience, navigation and connectivity programmes one year after the Ministerial Council",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/esa-s-navigation-and-connectivity-programmes-one-year-after-the-ministerial-council",
+   "s": "esa.int",
    "d": "2026-12-15",
-   "f": "2026-12-18T05:26:42Z"
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "Robot Locomotion",
@@ -167,11 +173,32 @@
    "f": "2026-12-18T05:41:42Z"
   },
   {
-   "t": "ESA's resilience, navigation and connectivity programmes one year after the Ministerial Council",
-   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/esa-s-navigation-and-connectivity-programmes-one-year-after-the-ministerial-council",
-   "s": "esa.int",
+   "t": "AI Could Help Prevent Rheumatoid Arthritis Before the Pain Begins",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+   "s": "sciencedaily.com",
    "d": "2026-12-15",
-   "f": "2026-12-24T20:17:25Z"
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Scientists Give Robots Glowing Skin That Lights Up with Every Move",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-15",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:40:57Z"
   },
   {
    "t": "After eight years in space, two spacecraft make history at Mercury",
@@ -202,18 +229,11 @@
    "f": "2026-12-14T05:26:12Z"
   },
   {
-   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
-   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
+   "t": "NASA Wallops to Support December Rocket Launch",
+   "u": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
    "s": "nasa.gov",
-   "d": "2026-12-14",
+   "d": "2026-12-13",
    "f": "2026-12-15T05:40:57Z"
-  },
-  {
-   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-14",
-   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "Diamonds aren't forever at eight times the speed of sound",
@@ -221,13 +241,6 @@
    "s": "sciencedaily.com",
    "d": "2026-12-13",
    "f": "2026-12-15T05:25:57Z"
-  },
-  {
-   "t": "NASA Wallops to Support December Rocket Launch",
-   "u": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
-   "s": "nasa.gov",
-   "d": "2026-12-13",
-   "f": "2026-12-15T05:40:57Z"
   },
   {
    "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
@@ -244,18 +257,11 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
-   "t": "Preparing UK aerospace for a generational opportunity",
-   "u": "https://www.ati.org.uk/news-events/news/preparing-uk-aerospace-for-a-generational-opportunity/",
-   "s": "ati.org.uk",
+   "t": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+   "u": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+   "s": "gov.uk",
    "d": "2026-12-10",
-   "f": "2026-12-14T06:12:02Z"
-  },
-  {
-   "t": "Field notes from the Arctic",
-   "u": "https://aria.org.uk/insights/2026/field-notes-from-the-arctic",
-   "s": "aria.org.uk",
-   "d": "2026-12-10",
-   "f": "2026-12-18T05:41:42Z"
+   "f": "2026-12-25T06:56:47Z"
   },
   {
    "t": "New technologies for reusable and sustainable large space structures presented at ESTEC",
@@ -265,18 +271,18 @@
    "f": "2026-12-24T20:17:25Z"
   },
   {
-   "t": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
-   "u": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
-   "s": "gov.uk",
+   "t": "Field notes from the Arctic",
+   "u": "https://aria.org.uk/insights/2026/field-notes-from-the-arctic",
+   "s": "aria.org.uk",
    "d": "2026-12-10",
-   "f": "2026-12-25T06:56:47Z"
+   "f": "2026-12-18T05:41:42Z"
   },
   {
-   "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
-   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
-   "s": "nasa.gov",
-   "d": "2026-12-09",
-   "f": "2026-12-14T05:40:51Z"
+   "t": "Preparing UK aerospace for a generational opportunity",
+   "u": "https://www.ati.org.uk/news-events/news/preparing-uk-aerospace-for-a-generational-opportunity/",
+   "s": "ati.org.uk",
+   "d": "2026-12-10",
+   "f": "2026-12-14T06:12:02Z"
   },
   {
    "t": "ESA joins international team to advance Linux for Space",
@@ -293,11 +299,18 @@
    "f": "2026-12-24T20:17:25Z"
   },
   {
-   "t": "AI Reveals a Hidden Weakness in the Deadliest Form of Brain Cancer",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-   "s": "sciencedaily.com",
+   "t": "NASA Kicks Off 2026-2027 Antarctic Balloon Season",
+   "u": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+   "s": "nasa.gov",
+   "d": "2026-12-09",
+   "f": "2026-12-14T05:40:51Z"
+  },
+  {
+   "t": "ED-038: Challenges in Applying Development Assurance and Safety Assessment to New and Emerging Aviation Technology",
+   "u": "https://www.eurocae.net/new-publication-ed-038-challenges-in-the-application-of-development-assurance-and-safety-assessment-processes-to-new-and-emerging-aviation-transportation-technology/",
+   "s": "eurocae.net",
    "d": "2026-12-08",
-   "f": "2026-12-18T05:26:42Z"
+   "f": "2026-12-25T06:41:26Z"
   },
   {
    "t": "Resilient Climate and Ecosystems",
@@ -307,11 +320,11 @@
    "f": "2026-12-18T05:41:42Z"
   },
   {
-   "t": "ED-038: Challenges in Applying Development Assurance and Safety Assessment to New and Emerging Aviation Technology",
-   "u": "https://www.eurocae.net/new-publication-ed-038-challenges-in-the-application-of-development-assurance-and-safety-assessment-processes-to-new-and-emerging-aviation-transportation-technology/",
-   "s": "eurocae.net",
+   "t": "AI Reveals a Hidden Weakness in the Deadliest Form of Brain Cancer",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+   "s": "sciencedaily.com",
    "d": "2026-12-08",
-   "f": "2026-12-25T06:41:26Z"
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "ESA-supported OrbFIX achieves first in-orbit precise positioning demonstration",
@@ -328,11 +341,11 @@
    "f": "2026-12-14T06:12:02Z"
   },
   {
-   "t": "NASA Wallops to Support December Sounding Rocket Launch",
-   "u": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
-   "s": "nasa.gov",
+   "t": "Trust Everything, Everywhere",
+   "u": "https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/opportunity-seeds?tabId=alex-portfolio",
+   "s": "aria.org.uk",
    "d": "2026-12-02",
-   "f": "2026-12-14T05:40:51Z"
+   "f": "2026-12-18T05:41:42Z"
   },
   {
    "t": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
@@ -349,25 +362,18 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
-   "t": "Trust Everything, Everywhere",
-   "u": "https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/opportunity-seeds?tabId=alex-portfolio",
-   "s": "aria.org.uk",
+   "t": "NASA Wallops to Support December Sounding Rocket Launch",
+   "u": "https://www.nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch/",
+   "s": "nasa.gov",
    "d": "2026-12-02",
-   "f": "2026-12-18T05:41:42Z"
+   "f": "2026-12-14T05:40:51Z"
   },
   {
-   "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
-   "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
+   "t": "The Turing appoints Professor Jason McEwen to new role of Chief Scientific Officer",
+   "u": "https://www.turing.ac.uk/news/turing-appoints-professor-jason-mcewen-new-role-chief-scientific-officer",
    "s": "turing.ac.uk",
    "d": "2026-12-01",
-   "f": "2026-12-14T06:12:02Z"
-  },
-  {
-   "t": "A Tiny Electronic Device That Learns Like the Brain Could Transform AI",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-01",
-   "f": "2026-12-18T05:26:42Z"
+   "f": "2026-12-26T05:56:51Z"
   },
   {
    "t": "Accelerated Adaptation",
@@ -377,11 +383,18 @@
    "f": "2026-12-18T05:41:42Z"
   },
   {
-   "t": "Princeton Scientists Build a Computer with Living Brain Cells That Could Transform AI",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "t": "A Tiny Electronic Device That Learns Like the Brain Could Transform AI",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
    "s": "sciencedaily.com",
-   "d": "2026-11-30",
+   "d": "2026-12-01",
    "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "The Turing appoints Prof Jason McEwen to new role of Chief Scientific Officer",
+   "u": "https://www.turing.ac.uk/news/turing-appoints-prof-jason-mcewen-new-role-chief-scientific-officer",
+   "s": "turing.ac.uk",
+   "d": "2026-12-01",
+   "f": "2026-12-14T06:12:02Z"
   },
   {
    "t": "Opportunity seeds: two years on, what we have learnt",
@@ -403,6 +416,13 @@
    "s": "aria.org.uk",
    "d": "2026-11-30",
    "f": "2026-12-18T05:41:42Z"
+  },
+  {
+   "t": "Princeton Scientists Build a Computer with Living Brain Cells That Could Transform AI",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-30",
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
@@ -475,5 +495,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-26T05:41:00Z"
+ "updated": "2026-12-26T05:56:51Z"
 }
