@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-26T05:31:12Z",
+ "updated": "2026-12-26T05:46:20Z",
  "items": [
-  {
-   "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
-   "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
-   "s": "nasa.gov",
-   "d": "2026-12-24",
-   "f": "2026-12-25T05:30:59Z"
-  },
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
@@ -21,6 +14,48 @@
    "s": "nasa.gov",
    "d": "2026-12-24",
    "f": "2026-12-26T05:31:12Z"
+  },
+  {
+   "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-24",
+   "f": "2026-12-25T05:30:59Z"
+  },
+  {
+   "t": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+   "s": "nasa.gov",
+   "d": "2026-12-23",
+   "f": "2026-12-26T05:31:12Z"
+  },
+  {
+   "t": "NASA's X-59 jet makes its 50th flight",
+   "u": "https://space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+   "s": "space.com",
+   "d": "2026-12-23",
+   "f": "2026-12-25T05:46:20Z"
+  },
+  {
+   "t": "Watch the biggest full moon of the year on Dec. 23 with this free supermoon livestream",
+   "u": "https://space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream",
+   "s": "space.com",
+   "d": "2026-12-23",
+   "f": "2026-12-25T05:46:20Z"
+  },
+  {
+   "t": "Latest updates: BepiColombo's arrival at Mercury",
+   "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "s": "esa.int",
+   "d": "2026-12-23",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
+   "t": "Watch live: Italy expands IRIDE constellation",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+   "s": "esa.int",
+   "d": "2026-12-23",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
@@ -65,39 +100,25 @@
    "f": "2026-12-23T05:32:50Z"
   },
   {
-   "t": "Latest updates: BepiColombo's arrival at Mercury",
-   "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "s": "esa.int",
-   "d": "2026-12-23",
-   "f": "2026-12-24T20:17:25Z"
-  },
-  {
-   "t": "Watch live: Italy expands IRIDE constellation",
-   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
-   "s": "esa.int",
-   "d": "2026-12-23",
-   "f": "2026-12-24T20:17:25Z"
-  },
-  {
-   "t": "NASA's X-59 jet makes its 50th flight",
-   "u": "https://space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
-   "s": "space.com",
-   "d": "2026-12-23",
+   "t": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery",
+   "u": "https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/",
+   "s": "spacenews.com",
+   "d": "2026-12-22",
    "f": "2026-12-25T05:46:20Z"
   },
   {
-   "t": "Watch the biggest full moon of the year on Dec. 23 with this free supermoon livestream",
-   "u": "https://space.com/stargazing/watch-the-biggest-full-moon-of-the-year-today-with-this-free-supermoon-livestream",
-   "s": "space.com",
-   "d": "2026-12-23",
-   "f": "2026-12-25T05:46:20Z"
+   "t": "Artemis solar wing controller tested in Europe",
+   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
+   "s": "esa.int",
+   "d": "2026-12-22",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
-   "t": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
-   "s": "nasa.gov",
-   "d": "2026-12-23",
-   "f": "2026-12-26T05:31:12Z"
+   "t": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+   "s": "esa.int",
+   "d": "2026-12-22",
+   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
@@ -135,25 +156,18 @@
    "f": "2026-12-23T05:32:50Z"
   },
   {
-   "t": "Artemis solar wing controller tested in Europe",
-   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe",
-   "s": "esa.int",
-   "d": "2026-12-22",
-   "f": "2026-12-24T20:17:25Z"
+   "t": "Crew Redocks Dragon Spacecraft to Different Station Port",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-26T05:31:12Z"
   },
   {
-   "t": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-   "s": "esa.int",
-   "d": "2026-12-22",
-   "f": "2026-12-24T20:17:25Z"
-  },
-  {
-   "t": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery",
-   "u": "https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/",
-   "s": "spacenews.com",
-   "d": "2026-12-22",
-   "f": "2026-12-25T05:46:20Z"
+   "t": "Crew Boards Dragon for Station Port Relocation",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-26T05:31:12Z"
   },
   {
    "t": "NASA Troubleshooting Space Station Thermal System Issue",
@@ -205,18 +219,11 @@
    "f": "2026-12-21T05:46:29Z"
   },
   {
-   "t": "Crew Redocks Dragon Spacecraft to Different Station Port",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
-   "s": "nasa.gov",
-   "d": "2026-12-21",
-   "f": "2026-12-26T05:31:12Z"
-  },
-  {
-   "t": "Crew Boards Dragon for Station Port Relocation",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
-   "s": "nasa.gov",
-   "d": "2026-12-21",
-   "f": "2026-12-26T05:31:12Z"
+   "t": "Watch SpaceX launch its Starship Flight 16 megarocket test today after a pad abort (livestream schedule)",
+   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+   "s": "space.com",
+   "d": "2026-12-20",
+   "f": "2026-12-26T05:46:20Z"
   },
   {
    "t": "Scientists Discover the Secret Behind the Tiny Sparks That May Have Started Life on Earth",
@@ -261,6 +268,13 @@
    "f": "2026-12-20T05:46:20Z"
   },
   {
+   "t": "Evidence stacks up: Webb details some of first stars to form",
+   "u": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "s": "esa.int",
+   "d": "2026-12-18",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "One of Earth's Toughest Creatures Could Survive on Mars for Over 1,000 Years",
    "u": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
    "s": "sciencedaily.com",
@@ -282,10 +296,10 @@
    "f": "2026-12-19T05:31:05Z"
   },
   {
-   "t": "Evidence stacks up: Webb details some of first stars to form",
-   "u": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+   "t": "Bumpy liquid films in space",
+   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/bumpy-liquid-films-in-space",
    "s": "esa.int",
-   "d": "2026-12-18",
+   "d": "2026-12-17",
    "f": "2026-12-24T20:17:25Z"
   },
   {
@@ -308,13 +322,6 @@
    "s": "sciencedaily.com",
    "d": "2026-12-17",
    "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "Bumpy liquid films in space",
-   "u": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/low-earth-orbit/international-space-station/bumpy-liquid-films-in-space",
-   "s": "esa.int",
-   "d": "2026-12-17",
-   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
@@ -345,6 +352,13 @@
    "f": "2026-12-17T05:31:07Z"
   },
   {
+   "t": "MetOp Second Generation-B1 sealed in rocket fairing",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing",
+   "s": "esa.int",
+   "d": "2026-12-15",
+   "f": "2026-12-24T20:17:25Z"
+  },
+  {
    "t": "Cosmic Particle Detector, Spacesuits Keep Station Crew Focused",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/15/cosmic-particle-detector-spacesuits-keep-station-crew-focused/",
    "s": "nasa.gov",
@@ -373,10 +387,10 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "MetOp Second Generation-B1 sealed in rocket fairing",
-   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing",
+   "t": "How did a secret dust help blindly test BepiColombo's instruments?",
+   "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
    "s": "esa.int",
-   "d": "2026-12-15",
+   "d": "2026-12-14",
    "f": "2026-12-24T20:17:25Z"
   },
   {
@@ -441,13 +455,6 @@
    "s": "nasa.gov",
    "d": "2026-12-14",
    "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "How did a secret dust help blindly test BepiColombo's instruments?",
-   "u": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
-   "s": "esa.int",
-   "d": "2026-12-14",
-   "f": "2026-12-24T20:17:25Z"
   },
   {
    "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
@@ -553,26 +560,19 @@
    "s": "sciencedaily.com",
    "d": "2026-12-10",
    "f": "2026-12-19T05:31:05Z"
-  },
-  {
-   "t": "NASA's Europa Clipper Snaps Earth Images on Way to Jupiter's Icy Moon",
-   "u": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-   "s": "nasa.gov",
-   "d": "2026-12-10",
-   "f": "2026-12-15T05:31:43Z"
   }
  ],
  "failed": [
   "nasa.gov",
   "sciencedaily.com",
-  "gov.uk",
-  "ukspace.org",
-  "adsadvance.co.uk",
-  "nasaspaceflight.com",
   "esa.int",
   "bas.ac.uk",
   "nature.com",
   "satnews.com",
-  "springer.com"
+  "springer.com",
+  "spacenews.com",
+  "ukspace.org",
+  "adsadvance.co.uk",
+  "nasaspaceflight.com"
  ]
 }
