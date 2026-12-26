@@ -1,14 +1,15 @@
 {
  "failed": [
   "sciencedaily.com",
-  "aria.org.uk",
-  "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
   "turing.ac.uk",
   "mdpi.com",
   "frontiersin.org",
   "easa.europa.eu",
-  "gov.uk (CAA)"
+  "gov.uk (CAA)",
+  "aria.org.uk",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com",
+  "nasa.gov"
  ],
  "items": [
   {
@@ -474,5 +475,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-26T05:25:57Z"
+ "updated": "2026-12-26T05:41:00Z"
 }
