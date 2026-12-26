@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:11:38Z",
+ "updated": "2026-12-26T06:26:03Z",
  "items": [
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
@@ -565,13 +565,13 @@
  "failed": [
   "nasa.gov",
   "sciencedaily.com",
-  "satnews.com",
-  "springer.com",
   "spacenews.com",
   "ukspace.org",
   "adsadvance.co.uk",
   "nasaspaceflight.com",
   "bas.ac.uk",
-  "nature.com"
+  "nature.com",
+  "satnews.com",
+  "springer.com"
  ]
 }
