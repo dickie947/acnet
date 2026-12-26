@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:26:04Z",
+ "updated": "2026-12-26T05:31:12Z",
  "items": [
   {
    "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
@@ -7,6 +7,20 @@
    "s": "nasa.gov",
    "d": "2026-12-24",
    "f": "2026-12-25T05:30:59Z"
+  },
+  {
+   "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
+   "s": "nasa.gov",
+   "d": "2026-12-24",
+   "f": "2026-12-26T05:31:12Z"
+  },
+  {
+   "t": "Spacewalkers Exit Station to Replace Faulty Pump with Spare",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/",
+   "s": "nasa.gov",
+   "d": "2026-12-24",
+   "f": "2026-12-26T05:31:12Z"
   },
   {
    "t": "LOXSAT Launches to Advance Cryogenic Technologies in Space",
@@ -77,6 +91,13 @@
    "s": "space.com",
    "d": "2026-12-23",
    "f": "2026-12-25T05:46:20Z"
+  },
+  {
+   "t": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/23/expedition-75-crew-prepares-for-christmas-eve-spacewalk/",
+   "s": "nasa.gov",
+   "d": "2026-12-23",
+   "f": "2026-12-26T05:31:12Z"
   },
   {
    "t": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
@@ -182,6 +203,20 @@
    "s": "space.com",
    "d": null,
    "f": "2026-12-21T05:46:29Z"
+  },
+  {
+   "t": "Crew Redocks Dragon Spacecraft to Different Station Port",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-26T05:31:12Z"
+  },
+  {
+   "t": "Crew Boards Dragon for Station Port Relocation",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-boards-dragon-for-station-port-relocation/",
+   "s": "nasa.gov",
+   "d": "2026-12-21",
+   "f": "2026-12-26T05:31:12Z"
   },
   {
    "t": "Scientists Discover the Secret Behind the Tiny Sparks That May Have Started Life on Earth",
@@ -524,41 +559,6 @@
    "u": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
    "s": "nasa.gov",
    "d": "2026-12-10",
-   "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "Heart, Breath, and Exercise Studies Pack Crew Research Schedule on Station",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/10/heart-breath-and-exercise-studies-pack-crew-research-schedule-on-station/",
-   "s": "nasa.gov",
-   "d": "2026-12-10",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA's Voyager 1 Sending Data to Earth Again",
-   "u": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
-   "s": "nasa.gov",
-   "d": "2026-12-10",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "The year's strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-10",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "After eight years in space, two spacecraft make history at Mercury",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-10",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
-   "u": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "s": "nasa.gov",
-   "d": "2026-12-09",
    "f": "2026-12-15T05:31:43Z"
   }
  ],
