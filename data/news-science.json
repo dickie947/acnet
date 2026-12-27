@@ -2,15 +2,21 @@
  "failed": [
   "easa.europa.eu",
   "gov.uk (CAA)",
-  "aria.org.uk",
-  "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
-  "nasa.gov",
   "mdpi.com",
   "frontiersin.org",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "aria.org.uk",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com"
  ],
  "items": [
+  {
+   "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-24",
+   "f": "2026-12-27T05:41:15Z"
+  },
   {
    "t": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
    "u": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
@@ -509,5 +515,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-27T05:26:04Z"
+ "updated": "2026-12-27T05:41:15Z"
 }
