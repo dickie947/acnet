@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:26:03Z",
+ "updated": "2026-12-27T05:30:50Z",
  "items": [
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
@@ -478,6 +478,13 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
+   "t": "James Webb spots a monster black hole from the dawn of time",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-27T05:30:50Z"
+  },
+  {
    "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
    "u": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
    "s": "sciencedaily.com",
@@ -553,13 +560,6 @@
    "s": "sciencedaily.com",
    "d": "2026-12-12",
    "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-   "u": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
-   "s": "satnews.com",
-   "d": "2026-12-11",
-   "f": "2026-12-21T06:26:32Z"
   }
  ],
  "failed": [
