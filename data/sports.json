@@ -145,21 +145,21 @@
  },
  "lfc": {
   "last": [
-   "TOTTENHAM HOTSPUR",
-   "19 Dec 2026",
-   "Anfield \u00b7 HOME"
+   "HULL CITY",
+   "26 Dec 2026",
+   "MKM Stadium \u00b7 AWAY"
   ],
   "lastLabel": "LAST MATCH",
   "next": [
-   "HULL CITY",
-   "26 Dec 2026 17:30",
-   "MKM Stadium \u00b7 AWAY"
+   "ASTON VILLA",
+   "30 Dec 2026 20:15",
+   "Villa Park \u00b7 AWAY"
   ],
   "nextLabel": "NEXT MATCH",
   "podium": null,
   "podiumLabel": null,
-  "score": "FT  LFC 2 - 1 TOT",
-  "source": "LIVERPOOLFC.COM / FOOTBALLWEBPAGES",
+  "score": "FT  LFC 1 - 1 HUL",
+  "source": "FOOTBALLWEBPAGES / LIVERPOOLFC.COM",
   "table": [
    [
     "ARSENAL",
@@ -168,44 +168,44 @@
    ],
    [
     "MANCHESTER CITY",
-    "16",
-    "31"
+    "17",
+    "34"
    ],
    [
     "BRIGHTON & HOVE ALBION",
-    "16",
-    "30"
+    "17",
+    "33"
    ],
    [
     "LIVERPOOL",
-    "16",
-    "29",
+    "17",
+    "30",
     "hl"
    ],
    [
+    "ASTON VILLA",
+    "17",
+    "28"
+   ],
+   [
     "LEEDS UNITED",
-    "16",
+    "17",
     "27"
    ],
    [
     "BRENTFORD",
-    "16",
-    "25"
+    "17",
+    "26"
    ],
    [
-    "ASTON VILLA",
-    "16",
+    "HULL CITY",
+    "17",
     "25"
    ],
    [
     "NEWCASTLE UNITED",
-    "16",
+    "17",
     "25"
-   ],
-   [
-    "HULL CITY",
-    "16",
-    "24"
    ],
    [
     "CHELSEA",
@@ -213,14 +213,14 @@
     "23"
    ],
    [
-    "AFC BOURNEMOUTH",
-    "16",
+    "TOTTENHAM HOTSPUR",
+    "17",
     "23"
    ],
    [
-    "TOTTENHAM HOTSPUR",
-    "16",
-    "20"
+    "AFC BOURNEMOUTH",
+    "17",
+    "23"
    ],
    [
     "NOTTINGHAM FOREST",
@@ -229,8 +229,13 @@
    ],
    [
     "EVERTON",
-    "16",
+    "17",
     "18"
+   ],
+   [
+    "SUNDERLAND",
+    "17",
+    "17"
    ],
    [
     "COVENTRY CITY",
@@ -238,22 +243,17 @@
     "16"
    ],
    [
-    "SUNDERLAND",
-    "16",
-    "14"
+    "FULHAM",
+    "17",
+    "13"
    ],
    [
-    "FULHAM",
-    "16",
+    "IPSWICH TOWN",
+    "17",
     "13"
    ],
    [
     "CRYSTAL PALACE",
-    "16",
-    "12"
-   ],
-   [
-    "IPSWICH TOWN",
     "16",
     "12"
    ],
@@ -263,7 +263,7 @@
     "11"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 21 DEC",
-  "updated": "2026-12-23T06:31:40Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 26 DEC",
+  "updated": "2026-12-27T06:40:00Z"
  }
 }
