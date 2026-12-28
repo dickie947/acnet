@@ -1,7 +1,6 @@
 {
  "failed": [
   "sciencedaily.com",
-  "aria.org.uk",
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
   "mdpi.com",
@@ -14,6 +13,13 @@
   "gov.uk (DASA)"
  ],
  "items": [
+  {
+   "t": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-27",
+   "f": "2026-12-28T05:41:10Z"
+  },
   {
    "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
    "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
@@ -519,5 +525,5 @@
    "f": "2026-11-28T06:43:12Z"
   }
  ],
- "updated": "2026-12-27T06:56:04Z"
+ "updated": "2026-12-28T05:41:10Z"
 }
