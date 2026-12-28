@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:30:59Z",
+ "updated": "2026-12-28T05:46:11Z",
  "items": [
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
@@ -21,6 +21,13 @@
    "s": "nasa.gov",
    "d": "2026-12-24",
    "f": "2026-12-25T05:30:59Z"
+  },
+  {
+   "t": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+   "u": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+   "s": "space.com",
+   "d": "2026-12-24",
+   "f": "2026-12-28T05:46:11Z"
   },
   {
    "t": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
@@ -553,13 +560,6 @@
    "s": "nasa.gov",
    "d": "2026-12-12",
    "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA's Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-12",
-   "f": "2026-12-14T05:31:17Z"
   }
  ],
  "failed": [
@@ -567,11 +567,10 @@
   "sciencedaily.com",
   "bas.ac.uk",
   "nature.com",
-  "space.com",
+  "satnews.com",
+  "springer.com",
   "spacenews.com",
   "ukspace.org",
-  "adsadvance.co.uk",
-  "satnews.com",
-  "springer.com"
+  "adsadvance.co.uk"
  ]
 }
