@@ -163,8 +163,8 @@
   "table": [
    [
     "ARSENAL",
-    "16",
-    "37"
+    "17",
+    "38"
    ],
    [
     "MANCHESTER CITY",
@@ -198,6 +198,11 @@
     "26"
    ],
    [
+    "CHELSEA",
+    "17",
+    "26"
+   ],
+   [
     "HULL CITY",
     "17",
     "25"
@@ -206,11 +211,6 @@
     "NEWCASTLE UNITED",
     "17",
     "25"
-   ],
-   [
-    "CHELSEA",
-    "16",
-    "23"
    ],
    [
     "TOTTENHAM HOTSPUR",
@@ -224,7 +224,7 @@
    ],
    [
     "NOTTINGHAM FOREST",
-    "16",
+    "17",
     "18"
    ],
    [
@@ -239,8 +239,13 @@
    ],
    [
     "COVENTRY CITY",
-    "16",
+    "17",
     "16"
+   ],
+   [
+    "MANCHESTER UNITED",
+    "17",
+    "14"
    ],
    [
     "FULHAM",
@@ -248,22 +253,17 @@
     "13"
    ],
    [
-    "IPSWICH TOWN",
+    "CRYSTAL PALACE",
     "17",
     "13"
    ],
    [
-    "CRYSTAL PALACE",
-    "16",
-    "12"
-   ],
-   [
-    "MANCHESTER UNITED",
-    "16",
-    "11"
+    "IPSWICH TOWN",
+    "17",
+    "13"
    ]
   ],
-  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 26 DEC",
-  "updated": "2026-12-27T06:40:00Z"
+  "tableLabel": "PREMIER LEAGUE  (PLD / PTS) AFTER 27 DEC",
+  "updated": "2026-12-28T06:36:33Z"
  }
 }
