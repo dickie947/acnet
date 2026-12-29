@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T05:31:13Z",
+ "updated": "2026-12-29T05:46:13Z",
  "items": [
+  {
+   "t": "'Short stack' of giant SLS rocket rolls out",
+   "u": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+   "s": "space.com",
+   "d": "2026-12-28",
+   "f": "2026-12-29T05:46:13Z"
+  },
   {
    "t": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
@@ -14,6 +21,13 @@
    "s": "nasa.gov",
    "d": "2026-12-27",
    "f": "2026-12-29T05:31:13Z"
+  },
+  {
+   "t": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+   "u": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+   "s": "space.com",
+   "d": "2026-12-24",
+   "f": "2026-12-28T05:46:11Z"
   },
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
@@ -37,11 +51,11 @@
    "f": "2026-12-25T05:30:59Z"
   },
   {
-   "t": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-   "u": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-   "s": "space.com",
-   "d": "2026-12-24",
-   "f": "2026-12-28T05:46:11Z"
+   "t": "Hera’s asteroids spotlit in sunlight",
+   "u": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
+   "s": "esa.int",
+   "d": "2026-12-23",
+   "f": "2026-12-26T06:11:38Z"
   },
   {
    "t": "Expedition 75 Crew Prepares for Christmas Eve Spacewalk",
@@ -121,13 +135,6 @@
    "f": "2026-12-23T05:32:50Z"
   },
   {
-   "t": "Hera’s asteroids spotlit in sunlight",
-   "u": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight",
-   "s": "esa.int",
-   "d": "2026-12-23",
-   "f": "2026-12-26T06:11:38Z"
-  },
-  {
    "t": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery",
    "u": "https://spacenews.com/spacex-catches-starship-upper-stage-demonstrating-full-vehicle-recovery/",
    "s": "spacenews.com",
@@ -182,6 +189,13 @@
    "s": "sciencedaily.com",
    "d": "2026-12-22",
    "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "New brain for Galileo",
+   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+   "s": "esa.int",
+   "d": "2026-12-21",
+   "f": "2026-12-26T06:11:38Z"
   },
   {
    "t": "Crew Redocks Dragon Spacecraft to Different Station Port",
@@ -245,13 +259,6 @@
    "s": "space.com",
    "d": null,
    "f": "2026-12-21T05:46:29Z"
-  },
-  {
-   "t": "New brain for Galileo",
-   "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
-   "s": "esa.int",
-   "d": "2026-12-21",
-   "f": "2026-12-26T06:11:38Z"
   },
   {
    "t": "Watch SpaceX launch its Starship Flight 16 megarocket test today after a pad abort (livestream schedule)",
@@ -387,6 +394,13 @@
    "f": "2026-12-17T05:31:07Z"
   },
   {
+   "t": "ESA Member States make historic decision for Europe’s future in space exploration",
+   "u": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+   "s": "esa.int",
+   "d": "2026-12-15",
+   "f": "2026-12-26T06:11:38Z"
+  },
+  {
    "t": "MetOp Second Generation-B1 sealed in rocket fairing",
    "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing",
    "s": "esa.int",
@@ -422,11 +436,11 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "ESA Member States make historic decision for Europe’s future in space exploration",
-   "u": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-   "s": "esa.int",
-   "d": "2026-12-15",
-   "f": "2026-12-26T06:11:38Z"
+   "t": "James Webb spots a monster black hole from the dawn of time",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-27T05:30:50Z"
   },
   {
    "t": "How did a secret dust help blindly test BepiColombo's instruments?",
@@ -499,13 +513,6 @@
    "f": "2026-12-15T05:31:43Z"
   },
   {
-   "t": "James Webb spots a monster black hole from the dawn of time",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-14",
-   "f": "2026-12-27T05:30:50Z"
-  },
-  {
    "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
    "u": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
    "s": "sciencedaily.com",
@@ -553,23 +560,17 @@
    "s": "sciencedaily.com",
    "d": "2026-12-12",
    "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "A clever physics trick could capture the sunlight that solar panels miss",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-12",
-   "f": "2026-12-18T05:31:56Z"
   }
  ],
  "failed": [
   "bas.ac.uk",
   "nature.com",
   "springer.com",
-  "spacenews.com",
-  "ukspace.org",
-  "adsadvance.co.uk",
   "nasa.gov",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "spacenews.com",
+  "gov.uk",
+  "ukspace.org",
+  "adsadvance.co.uk"
  ]
 }
