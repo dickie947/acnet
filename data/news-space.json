@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T06:12:08Z",
+ "updated": "2026-12-29T06:26:12Z",
  "items": [
-  {
-   "t": "'Short stack' of giant SLS rocket rolls out",
-   "u": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
-   "s": "space.com",
-   "d": "2026-12-28",
-   "f": "2026-12-29T05:46:13Z"
-  },
   {
    "t": "Six radar satellites join Italy’s IRIDE",
    "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
    "s": "esa.int",
    "d": "2026-12-28",
    "f": "2026-12-29T06:12:08Z"
+  },
+  {
+   "t": "'Short stack' of giant SLS rocket rolls out",
+   "u": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+   "s": "space.com",
+   "d": "2026-12-28",
+   "f": "2026-12-29T05:46:13Z"
   },
   {
    "t": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
@@ -563,7 +563,6 @@
   }
  ],
  "failed": [
-  "springer.com",
   "nasa.gov",
   "sciencedaily.com",
   "spacenews.com",
@@ -571,6 +570,7 @@
   "ukspace.org",
   "adsadvance.co.uk",
   "bas.ac.uk",
-  "nature.com"
+  "nature.com",
+  "springer.com"
  ]
 }
