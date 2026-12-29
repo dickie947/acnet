@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:46:13Z",
+ "updated": "2026-12-29T06:12:08Z",
  "items": [
   {
    "t": "'Short stack' of giant SLS rocket rolls out",
@@ -7,6 +7,13 @@
    "s": "space.com",
    "d": "2026-12-28",
    "f": "2026-12-29T05:46:13Z"
+  },
+  {
+   "t": "Six radar satellites join Italy’s IRIDE",
+   "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+   "s": "esa.int",
+   "d": "2026-12-28",
+   "f": "2026-12-29T06:12:08Z"
   },
   {
    "t": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
@@ -553,24 +560,17 @@
    "s": "sciencedaily.com",
    "d": "2026-12-12",
    "f": "2026-12-19T05:31:05Z"
-  },
-  {
-   "t": "NASA’s Roman Space Telescope Reveals the Stunning Aftermath of a Galactic Collision",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-12",
-   "f": "2026-12-18T05:31:56Z"
   }
  ],
  "failed": [
-  "bas.ac.uk",
-  "nature.com",
   "springer.com",
   "nasa.gov",
   "sciencedaily.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "bas.ac.uk",
+  "nature.com"
  ]
 }
