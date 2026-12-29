@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-28T06:26:09Z",
+ "updated": "2026-12-29T05:31:13Z",
  "items": [
+  {
+   "t": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
+   "s": "nasa.gov",
+   "d": "2026-12-27",
+   "f": "2026-12-29T05:31:13Z"
+  },
+  {
+   "t": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-27",
+   "f": "2026-12-29T05:31:13Z"
+  },
   {
    "t": "Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/",
@@ -546,30 +560,16 @@
    "s": "sciencedaily.com",
    "d": "2026-12-12",
    "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "NASA's Asteroid Bennu Sample Yields Phosphorous Critical for Life",
-   "u": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
-   "s": "nasa.gov",
-   "d": "2026-12-12",
-   "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis",
-   "u": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-   "s": "nasa.gov",
-   "d": "2026-12-12",
-   "f": "2026-12-14T05:31:17Z"
   }
  ],
  "failed": [
-  "nasa.gov",
-  "sciencedaily.com",
   "bas.ac.uk",
   "nature.com",
   "springer.com",
   "spacenews.com",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
