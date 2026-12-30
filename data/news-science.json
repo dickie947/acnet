@@ -3,17 +3,46 @@
   "sciencedaily.com",
   "mdpi.com",
   "frontiersin.org",
+  "easa.europa.eu",
+  "aria.org.uk",
   "aerospacetestinginternational.com",
-  "uncrewed-systems.com",
-  "easa.europa.eu"
+  "uncrewed-systems.com"
  ],
  "items": [
+  {
+   "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station",
+   "s": "nasa.gov",
+   "d": "2026-12-29",
+   "f": "2026-12-30T05:40:56Z"
+  },
+  {
+   "t": "Second NASA Balloon Ready for Antarctica Flight",
+   "u": "https://nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight",
+   "s": "nasa.gov",
+   "d": "2026-12-29",
+   "f": "2026-12-30T05:40:56Z"
+  },
+  {
+   "t": "Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+   "u": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+   "s": "nasa.gov",
+   "d": "2026-12-28",
+   "f": "2026-12-30T05:40:56Z"
+  },
   {
    "t": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
    "u": "https://nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module",
    "s": "nasa.gov",
    "d": "2026-12-27",
    "f": "2026-12-28T05:41:10Z"
+  },
+  {
+   "t": "Second Spacewalk Begins to Replace Failed Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-27",
+   "f": "2026-12-30T05:40:56Z"
   },
   {
    "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
@@ -527,5 +556,5 @@
    "f": "2026-11-28T06:43:12Z"
   }
  ],
- "updated": "2026-12-29T06:41:02Z"
+ "updated": "2026-12-30T05:40:56Z"
 }
