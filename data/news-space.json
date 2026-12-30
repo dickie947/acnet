@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-29T06:26:12Z",
+ "updated": "2026-12-30T05:31:09Z",
  "items": [
+  {
+   "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station",
+   "s": "nasa.gov",
+   "d": "2026-12-29",
+   "f": "2026-12-30T05:31:09Z"
+  },
   {
    "t": "Six radar satellites join Italy’s IRIDE",
    "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
@@ -28,6 +35,13 @@
    "s": "nasa.gov",
    "d": "2026-12-27",
    "f": "2026-12-29T05:31:13Z"
+  },
+  {
+   "t": "Second Spacewalk Begins to Replace Failed Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-27",
+   "f": "2026-12-30T05:31:09Z"
   },
   {
    "t": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
@@ -546,31 +560,17 @@
    "s": "sciencedaily.com",
    "d": "2026-12-13",
    "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "Astronomers discover a record-breaking pair of supermassive black holes",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-13",
-   "f": "2026-12-14T05:31:17Z"
-  },
-  {
-   "t": "NASA's Roman Space Telescope just captured 300 million stars in a single image",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-12",
-   "f": "2026-12-19T05:31:05Z"
   }
  ],
  "failed": [
-  "nasa.gov",
-  "sciencedaily.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk",
   "bas.ac.uk",
   "nature.com",
-  "springer.com"
+  "springer.com",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
