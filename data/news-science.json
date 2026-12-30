@@ -59,6 +59,13 @@
    "f": "2026-12-28T07:11:24Z"
   },
   {
+   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
+   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-23T06:26:18Z"
+  },
+  {
    "t": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
    "u": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
    "s": "sciencedaily.com",
@@ -85,13 +92,6 @@
    "s": "nasa.gov",
    "d": "2026-12-23",
    "f": "2026-12-24T05:40:59Z"
-  },
-  {
-   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
-   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
-   "s": "mdpi.com",
-   "d": null,
-   "f": "2026-12-23T06:26:18Z"
   },
   {
    "t": "Artemis solar wing controller tested in Europe",
@@ -234,20 +234,6 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
-   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-14",
-   "f": "2026-12-18T05:26:42Z"
-  },
-  {
-   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
-   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
-   "s": "nasa.gov",
-   "d": "2026-12-14",
-   "f": "2026-12-15T05:40:57Z"
-  },
-  {
    "t": "After eight years in space, two spacecraft make history at Mercury",
    "u": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
    "s": "sciencedaily.com",
@@ -274,6 +260,20 @@
    "s": "sciencedaily.com",
    "d": null,
    "f": "2026-12-14T05:26:12Z"
+  },
+  {
+   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:40:57Z"
   },
   {
    "t": "New powers to detect, deter and defeat hostile drones",
@@ -556,5 +556,5 @@
    "f": "2026-11-28T06:43:12Z"
   }
  ],
- "updated": "2026-12-30T05:40:56Z"
+ "updated": "2026-12-30T05:56:04Z"
 }
