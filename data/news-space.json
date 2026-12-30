@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:31:09Z",
+ "updated": "2026-12-30T05:46:34Z",
  "items": [
   {
    "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
@@ -563,14 +563,15 @@
   }
  ],
  "failed": [
-  "spacenews.com",
-  "gov.uk",
-  "ukspace.org",
-  "adsadvance.co.uk",
   "bas.ac.uk",
   "nature.com",
   "springer.com",
   "nasa.gov",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "spacenews.com",
+  "gov.uk",
+  "ukspace.org",
+  "adsadvance.co.uk",
+  "nasaspaceflight.com"
  ]
 }
