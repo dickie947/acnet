@@ -318,6 +318,13 @@
    "f": "2026-12-26T06:56:41Z"
   },
   {
+   "t": "Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes",
+   "u": "https://arxiv.org/abs/2612.15942",
+   "s": "arxiv.org",
+   "d": "2026-12-11",
+   "f": "2026-12-30T07:11:08Z"
+  },
+  {
    "t": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
    "u": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
    "s": "gov.uk",
@@ -386,6 +393,13 @@
    "s": "sciencedaily.com",
    "d": "2026-12-08",
    "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "A Unified Control and Traceable Evaluation Platform for Multi-UAV Simulation: Implementation and Layered Pilot Evaluation",
+   "u": "https://arxiv.org/abs/2612.09370",
+   "s": "arxiv.org",
+   "d": "2026-12-08",
+   "f": "2026-12-30T07:11:08Z"
   },
   {
    "t": "ESA-supported OrbFIX achieves first in-orbit precise positioning demonstration",
@@ -556,5 +570,5 @@
    "f": "2026-11-28T06:43:12Z"
   }
  ],
- "updated": "2026-12-30T06:41:21Z"
+ "updated": "2026-12-30T07:11:08Z"
 }
