@@ -10,6 +10,20 @@
  ],
  "items": [
   {
+   "t": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-31T05:26:14Z"
+  },
+  {
+   "t": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "s": "sciencedaily.com",
+   "d": null,
+   "f": "2026-12-31T05:26:14Z"
+  },
+  {
    "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
    "u": "https://nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station",
    "s": "nasa.gov",
@@ -554,21 +568,7 @@
    "s": "turing.ac.uk",
    "d": "2026-11-17",
    "f": "2026-12-14T06:12:02Z"
-  },
-  {
-   "t": "NASA smashed into an asteroid. Now Hera has revealed a strange new world",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261116023351.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-16",
-   "f": "2026-11-28T06:43:12Z"
-  },
-  {
-   "t": "NASA is offering $1 million for bold ideas to help build a Moon base",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-15",
-   "f": "2026-11-28T06:43:12Z"
   }
  ],
- "updated": "2026-12-30T07:11:08Z"
+ "updated": "2026-12-31T05:26:14Z"
 }
