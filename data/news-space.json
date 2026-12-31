@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-31T05:31:01Z",
+ "updated": "2026-12-31T05:46:10Z",
  "items": [
   {
-   "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
-   "u": "https://nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station",
-   "s": "nasa.gov",
-   "d": "2026-12-29",
-   "f": "2026-12-30T05:31:09Z"
+   "t": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
+   "u": "https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/",
+   "s": "spacenews.com",
+   "d": null,
+   "f": "2026-12-31T05:46:10Z"
+  },
+  {
+   "t": "Rocket Lab wraps up 2026 with Electron launch for confidential customer",
+   "u": "https://spacenews.com/rocket-lab-wraps-up-2026-with-electron-launch-for-confidential-customer/",
+   "s": "spacenews.com",
+   "d": null,
+   "f": "2026-12-31T05:46:10Z"
   },
   {
    "t": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
@@ -23,6 +30,13 @@
    "f": "2026-12-31T05:31:01Z"
   },
   {
+   "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station",
+   "s": "nasa.gov",
+   "d": "2026-12-29",
+   "f": "2026-12-30T05:31:09Z"
+  },
+  {
    "t": "Six radar satellites join Italy’s IRIDE",
    "u": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
    "s": "esa.int",
@@ -37,6 +51,13 @@
    "f": "2026-12-29T05:46:13Z"
   },
   {
+   "t": "Second Spacewalk Begins to Replace Failed Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-27",
+   "f": "2026-12-30T05:31:09Z"
+  },
+  {
    "t": "Astronauts Prep for Spacewalk to Continue Thermal Repairs",
    "u": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
    "s": "nasa.gov",
@@ -49,13 +70,6 @@
    "s": "nasa.gov",
    "d": "2026-12-27",
    "f": "2026-12-29T05:31:13Z"
-  },
-  {
-   "t": "Second Spacewalk Begins to Replace Failed Pump Module",
-   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module",
-   "s": "nasa.gov",
-   "d": "2026-12-27",
-   "f": "2026-12-30T05:31:09Z"
   },
   {
    "t": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
@@ -84,6 +98,13 @@
    "s": "nasa.gov",
    "d": "2026-12-24",
    "f": "2026-12-25T05:30:59Z"
+  },
+  {
+   "t": "NASA's X-59 jet makes its 50th flight",
+   "u": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
+   "s": "space.com",
+   "d": "2026-12-23",
+   "f": "2026-12-31T05:46:10Z"
   },
   {
    "t": "Hera’s asteroids spotlit in sunlight",
@@ -135,13 +156,6 @@
    "f": "2026-12-24T05:30:59Z"
   },
   {
-   "t": "Starship launches on Flight 16, catches booster",
-   "u": "https://spacenews.com/starship-launches-on-flight-16-catches-booster/",
-   "s": "spacenews.com",
-   "d": null,
-   "f": "2026-12-23T05:46:08Z"
-  },
-  {
    "t": "NASA's Golden Age: Historic 2026, From Moon to Mars",
    "u": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
    "s": "nasa.gov",
@@ -191,7 +205,14 @@
    "f": "2026-12-24T20:17:25Z"
   },
   {
-   "t": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success",
+   "t": "Starship launches on Flight 16, catches booster",
+   "u": "https://spacenews.com/starship-launches-on-flight-16-catches-booster/",
+   "s": "spacenews.com",
+   "d": "2026-12-22",
+   "f": "2026-12-23T05:46:08Z"
+  },
+  {
+   "t": "SpaceX Starship Flight 16 live updates: tower catch, double landing success",
    "u": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
    "s": "space.com",
    "d": "2026-12-22",
@@ -539,39 +560,15 @@
    "s": "nasa.gov",
    "d": "2026-12-14",
    "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "ULA Team Begins Early Atlas V Preps for NASA's Boeing Starliner-1",
-   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
-   "s": "nasa.gov",
-   "d": "2026-12-14",
-   "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "Time Itself May Have a Tiny Flaw That No Clock Can Escape",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-13",
-   "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-13",
-   "f": "2026-12-18T05:31:56Z"
   }
  ],
  "failed": [
-  "spacenews.com",
-  "gov.uk",
-  "ukspace.org",
-  "adsadvance.co.uk",
-  "nasaspaceflight.com",
   "esa.int",
   "bas.ac.uk",
   "nature.com",
   "nasa.gov",
-  "sciencedaily.com"
+  "sciencedaily.com",
+  "ukspace.org",
+  "adsadvance.co.uk"
  ]
 }
