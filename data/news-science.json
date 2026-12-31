@@ -1,13 +1,13 @@
 {
  "failed": [
   "sciencedaily.com",
-  "mdpi.com",
-  "frontiersin.org",
   "easa.europa.eu",
   "aria.org.uk",
   "aerospacetestinginternational.com",
   "uncrewed-systems.com",
-  "nasa.gov"
+  "nasa.gov",
+  "mdpi.com",
+  "frontiersin.org"
  ],
  "items": [
   {
@@ -46,13 +46,6 @@
    "f": "2026-12-30T05:40:56Z"
   },
   {
-   "t": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
-   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module",
-   "s": "nasa.gov",
-   "d": "2026-12-27",
-   "f": "2026-12-28T05:41:10Z"
-  },
-  {
    "t": "Second Spacewalk Begins to Replace Failed Pump Module",
    "u": "https://nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module",
    "s": "nasa.gov",
@@ -60,11 +53,11 @@
    "f": "2026-12-30T05:40:56Z"
   },
   {
-   "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
-   "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+   "t": "Astronauts Complete Second Spacewalk for Pump Module Replacement",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module",
    "s": "nasa.gov",
-   "d": "2026-12-24",
-   "f": "2026-12-27T05:41:15Z"
+   "d": "2026-12-27",
+   "f": "2026-12-28T05:41:10Z"
   },
   {
    "t": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
@@ -74,11 +67,11 @@
    "f": "2026-12-28T07:11:24Z"
   },
   {
-   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
-   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
-   "s": "mdpi.com",
-   "d": null,
-   "f": "2026-12-23T06:26:18Z"
+   "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+   "u": "https://nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module",
+   "s": "nasa.gov",
+   "d": "2026-12-24",
+   "f": "2026-12-27T05:41:15Z"
   },
   {
    "t": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
@@ -107,6 +100,13 @@
    "s": "nasa.gov",
    "d": "2026-12-23",
    "f": "2026-12-24T05:40:59Z"
+  },
+  {
+   "t": "Simulation for Demonstrating Compliance in Civil Aircraft Airworthiness Certification",
+   "u": "https://www.mdpi.com/2226-4310/13/12/1096",
+   "s": "mdpi.com",
+   "d": null,
+   "f": "2026-12-23T06:26:18Z"
   },
   {
    "t": "Artemis solar wing controller tested in Europe",
@@ -249,6 +249,27 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
+   "t": "New powers to detect, deter and defeat hostile drones",
+   "u": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+   "s": "gov.uk",
+   "d": "2026-12-14",
+   "f": "2026-12-26T06:56:41Z"
+  },
+  {
+   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-12-14",
+   "f": "2026-12-18T05:26:42Z"
+  },
+  {
+   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
+   "s": "nasa.gov",
+   "d": "2026-12-14",
+   "f": "2026-12-15T05:40:57Z"
+  },
+  {
    "t": "After eight years in space, two spacecraft make history at Mercury",
    "u": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
    "s": "sciencedaily.com",
@@ -277,27 +298,6 @@
    "f": "2026-12-14T05:26:12Z"
   },
   {
-   "t": "Tiny Wires That Outperform Copper Could Revolutionize Computer Chips",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-14",
-   "f": "2026-12-18T05:26:42Z"
-  },
-  {
-   "t": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
-   "u": "https://nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1",
-   "s": "nasa.gov",
-   "d": "2026-12-14",
-   "f": "2026-12-15T05:40:57Z"
-  },
-  {
-   "t": "New powers to detect, deter and defeat hostile drones",
-   "u": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
-   "s": "gov.uk",
-   "d": "2026-12-14",
-   "f": "2026-12-26T06:56:41Z"
-  },
-  {
    "t": "NASA Wallops to Support December Rocket Launch",
    "u": "https://www.nasa.gov/blogs/wallops/2026/12/13/nasa-wallops-to-support-december-rocket-launch/",
    "s": "nasa.gov",
@@ -319,11 +319,11 @@
    "f": "2026-12-14T05:40:51Z"
   },
   {
-   "t": "AI Beats Humans at Creative Writing but Has One Surprising Weakness",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-   "s": "sciencedaily.com",
+   "t": "Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes",
+   "u": "https://arxiv.org/abs/2612.15942",
+   "s": "arxiv.org",
    "d": "2026-12-11",
-   "f": "2026-12-18T05:26:42Z"
+   "f": "2026-12-30T07:11:08Z"
   },
   {
    "t": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
@@ -333,11 +333,11 @@
    "f": "2026-12-26T06:56:41Z"
   },
   {
-   "t": "Assured Residual Autonomy for Drone Delivery: Coordinated Evidence on Energy Risk, Runtime Safety, and Solver Regimes",
-   "u": "https://arxiv.org/abs/2612.15942",
-   "s": "arxiv.org",
+   "t": "AI Beats Humans at Creative Writing but Has One Surprising Weakness",
+   "u": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+   "s": "sciencedaily.com",
    "d": "2026-12-11",
-   "f": "2026-12-30T07:11:08Z"
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
@@ -389,6 +389,13 @@
    "f": "2026-12-14T05:40:51Z"
   },
   {
+   "t": "A Unified Control and Traceable Evaluation Platform for Multi-UAV Simulation: Implementation and Layered Pilot Evaluation",
+   "u": "https://arxiv.org/abs/2612.09370",
+   "s": "arxiv.org",
+   "d": "2026-12-08",
+   "f": "2026-12-30T07:11:08Z"
+  },
+  {
    "t": "ED-038: Challenges in Applying Development Assurance and Safety Assessment to New and Emerging Aviation Technology",
    "u": "https://www.eurocae.net/new-publication-ed-038-challenges-in-the-application-of-development-assurance-and-safety-assessment-processes-to-new-and-emerging-aviation-transportation-technology/",
    "s": "eurocae.net",
@@ -408,13 +415,6 @@
    "s": "sciencedaily.com",
    "d": "2026-12-08",
    "f": "2026-12-18T05:26:42Z"
-  },
-  {
-   "t": "A Unified Control and Traceable Evaluation Platform for Multi-UAV Simulation: Implementation and Layered Pilot Evaluation",
-   "u": "https://arxiv.org/abs/2612.09370",
-   "s": "arxiv.org",
-   "d": "2026-12-08",
-   "f": "2026-12-30T07:11:08Z"
   },
   {
    "t": "ESA-supported OrbFIX achieves first in-orbit precise positioning demonstration",
@@ -515,18 +515,18 @@
    "f": "2026-12-18T05:26:42Z"
   },
   {
-   "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
-   "u": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-11-25",
-   "f": "2026-12-18T05:26:42Z"
-  },
-  {
    "t": "New ESA campaign explores the future of autonomous satellite swarms",
    "u": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/developing-technology/discovery-and-preparation/new-esa-campaign-explores-the-future-of-autonomous-satellite-swarms",
    "s": "esa.int",
    "d": "2026-11-25",
    "f": "2026-12-27T05:56:08Z"
+  },
+  {
+   "t": "What Is a Thought Made of? Why Human Consciousness May Be Beyond AI's Reach",
+   "u": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
+   "s": "sciencedaily.com",
+   "d": "2026-11-25",
+   "f": "2026-12-18T05:26:42Z"
   },
   {
    "t": "ED-286A: Operational Services and Environment Definition for Counter-UAS Systems in Controlled Airspace",
@@ -571,5 +571,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2026-12-31T05:41:08Z"
+ "updated": "2026-12-31T06:25:57Z"
 }
