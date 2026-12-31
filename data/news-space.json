@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:46:10Z",
+ "updated": "2026-12-31T06:11:19Z",
  "items": [
   {
    "t": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
@@ -422,6 +422,13 @@
    "f": "2026-12-18T05:31:56Z"
   },
   {
+   "t": "Key outcomes of the 353rd ESA Council meeting",
+   "u": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting",
+   "s": "esa.int",
+   "d": "2026-12-17",
+   "f": "2026-12-31T06:11:19Z"
+  },
+  {
    "t": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
    "u": "https://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
    "s": "satnews.com",
@@ -553,19 +560,9 @@
    "s": "nasa.gov",
    "d": "2026-12-14",
    "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75",
-   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/14/biotechnology-spacewalk-gear-start-the-week-for-expedition-75/",
-   "s": "nasa.gov",
-   "d": "2026-12-14",
-   "f": "2026-12-15T05:31:43Z"
   }
  ],
  "failed": [
-  "esa.int",
-  "bas.ac.uk",
-  "nature.com",
   "nasa.gov",
   "sciencedaily.com",
   "ukspace.org",
