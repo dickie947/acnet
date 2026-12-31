@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:26:08Z",
+ "updated": "2026-12-31T05:31:01Z",
  "items": [
   {
    "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
@@ -7,6 +7,20 @@
    "s": "nasa.gov",
    "d": "2026-12-29",
    "f": "2026-12-30T05:31:09Z"
+  },
+  {
+   "t": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+   "s": "nasa.gov",
+   "d": "2026-12-29",
+   "f": "2026-12-31T05:31:01Z"
+  },
+  {
+   "t": "Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance",
+   "u": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/",
+   "s": "nasa.gov",
+   "d": "2026-12-29",
+   "f": "2026-12-31T05:31:01Z"
   },
   {
    "t": "Six radar satellites join Italy’s IRIDE",
@@ -546,25 +560,9 @@
    "s": "sciencedaily.com",
    "d": "2026-12-13",
    "f": "2026-12-18T05:31:56Z"
-  },
-  {
-   "t": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-   "u": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/",
-   "s": "satnews.com",
-   "d": "2026-12-13",
-   "f": "2026-12-16T06:25:58Z"
-  },
-  {
-   "t": "NASA's Roman Space Telescope captures a dazzling sea of 10 million stars",
-   "u": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-   "s": "sciencedaily.com",
-   "d": "2026-12-13",
-   "f": "2026-12-14T05:31:17Z"
   }
  ],
  "failed": [
-  "nasa.gov",
-  "sciencedaily.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
@@ -572,6 +570,8 @@
   "nasaspaceflight.com",
   "esa.int",
   "bas.ac.uk",
-  "nature.com"
+  "nature.com",
+  "nasa.gov",
+  "sciencedaily.com"
  ]
 }
