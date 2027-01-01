@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:46:21Z",
+ "updated": "2027-01-01T06:25:51Z",
  "items": [
   {
    "t": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
@@ -14,6 +14,13 @@
    "s": "spacenews.com",
    "d": null,
    "f": "2026-12-31T05:46:10Z"
+  },
+  {
+   "t": "PLD Space Completes First-Stage Wet Dress Rehearsal and 120-Second TEPREL-C Engine Firing for MIURA 5",
+   "u": "https://satnews.com/2026/12/30/pld-space-completes-first-stage-wet-dress-rehearsal-and-120-second-teprel-c-engine-firing-for-miura-5/",
+   "s": "satnews.com",
+   "d": "2026-12-30",
+   "f": "2027-01-01T06:25:51Z"
   },
   {
    "t": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
@@ -553,13 +560,6 @@
    "s": "nasa.gov",
    "d": "2026-12-14",
    "f": "2026-12-15T05:31:43Z"
-  },
-  {
-   "t": "NASA's Mission to Study Ice Clouds Undergoes Integration",
-   "u": "https://science.nasa.gov/blogs/polsir/2026/12/14/nasas-mission-to-study-ice-clouds-undergoes-integration/",
-   "s": "nasa.gov",
-   "d": "2026-12-14",
-   "f": "2026-12-15T05:31:43Z"
   }
  ],
  "failed": [
@@ -569,6 +569,7 @@
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
-  "adsadvance.co.uk"
+  "adsadvance.co.uk",
+  "springer.com"
  ]
 }
