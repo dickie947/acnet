@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:25:57Z",
+ "updated": "2027-01-01T05:46:21Z",
  "items": [
   {
    "t": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
@@ -565,6 +565,9 @@
  "failed": [
   "nasa.gov",
   "sciencedaily.com",
+  "space.com",
+  "spacenews.com",
+  "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk"
  ]
