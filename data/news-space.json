@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:31:51Z",
+ "updated": "2027-01-02T05:46:15Z",
  "items": [
   {
    "t": "2027 and Still Counting",
@@ -563,12 +563,13 @@
   }
  ],
  "failed": [
+  "springer.com",
+  "sciencedaily.com",
   "space.com",
   "spacenews.com",
   "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk",
-  "springer.com",
-  "sciencedaily.com"
+  "nasaspaceflight.com"
  ]
 }
