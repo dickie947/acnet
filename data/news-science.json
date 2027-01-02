@@ -7,7 +7,10 @@
   "ati.org.uk",
   "turing.ac.uk",
   "easa.europa.eu",
-  "gov.uk (CAA)"
+  "gov.uk (CAA)",
+  "aerospacetestinginternational.com",
+  "uncrewed-systems.com",
+  "nasa.gov"
  ],
  "items": [
   {
@@ -564,5 +567,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2027-01-01T06:41:11Z"
+ "updated": "2027-01-02T05:41:08Z"
 }
