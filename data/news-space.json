@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:46:15Z",
+ "updated": "2027-01-02T06:11:24Z",
  "items": [
   {
    "t": "2027 and Still Counting",
@@ -37,13 +37,6 @@
    "f": "2027-01-02T05:31:51Z"
   },
   {
-   "t": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky",
-   "u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
-   "s": "nasa.gov",
-   "d": "2026-12-31",
-   "f": "2027-01-02T05:31:51Z"
-  },
-  {
    "t": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
    "u": "https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/",
    "s": "spacenews.com",
@@ -56,6 +49,13 @@
    "s": "spacenews.com",
    "d": null,
    "f": "2026-12-31T05:46:10Z"
+  },
+  {
+   "t": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky",
+   "u": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
+   "s": "nasa.gov",
+   "d": "2026-12-31",
+   "f": "2027-01-02T05:31:51Z"
   },
   {
    "t": "PLD Space Completes First-Stage Wet Dress Rehearsal and 120-Second TEPREL-C Engine Firing for MIURA 5",
@@ -184,6 +184,34 @@
    "f": "2026-12-25T05:30:59Z"
   },
   {
+   "t": "NASA's Golden Age: Historic 2026, From Moon to Mars",
+   "u": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "Space Out in the Large Magellanic Cloud",
+   "u": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA Awards Contracts to Expand Moon Base Development",
+   "u": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
+   "t": "NASA Looks Ahead to Moon Base Mission Control",
+   "u": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "s": "nasa.gov",
+   "d": null,
+   "f": "2026-12-23T05:32:50Z"
+  },
+  {
    "t": "NASA's X-59 jet makes its 50th flight",
    "u": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026",
    "s": "space.com",
@@ -238,34 +266,6 @@
    "s": "nasa.gov",
    "d": "2026-12-23",
    "f": "2026-12-24T05:30:59Z"
-  },
-  {
-   "t": "NASA's Golden Age: Historic 2026, From Moon to Mars",
-   "u": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "s": "nasa.gov",
-   "d": null,
-   "f": "2026-12-23T05:32:50Z"
-  },
-  {
-   "t": "Space Out in the Large Magellanic Cloud",
-   "u": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "s": "nasa.gov",
-   "d": null,
-   "f": "2026-12-23T05:32:50Z"
-  },
-  {
-   "t": "NASA Awards Contracts to Expand Moon Base Development",
-   "u": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "s": "nasa.gov",
-   "d": null,
-   "f": "2026-12-23T05:32:50Z"
-  },
-  {
-   "t": "NASA Looks Ahead to Moon Base Mission Control",
-   "u": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "s": "nasa.gov",
-   "d": null,
-   "f": "2026-12-23T05:32:50Z"
   },
   {
    "t": "SpaceX catches Starship upper stage, demonstrating full vehicle recovery",
@@ -331,6 +331,13 @@
    "f": "2026-12-23T05:32:50Z"
   },
   {
+   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
+   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+   "s": "space.com",
+   "d": null,
+   "f": "2026-12-21T05:46:29Z"
+  },
+  {
    "t": "New brain for Galileo",
    "u": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
    "s": "esa.int",
@@ -392,13 +399,6 @@
    "s": "nasa.gov",
    "d": "2026-12-21",
    "f": "2026-12-22T05:30:57Z"
-  },
-  {
-   "t": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 21? (Full mission timeline)",
-   "u": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-   "s": "space.com",
-   "d": null,
-   "f": "2026-12-21T05:46:29Z"
   },
   {
    "t": "Watch SpaceX launch its Starship Flight 16 megarocket test today after a pad abort (livestream schedule)",
@@ -570,6 +570,9 @@
   "gov.uk",
   "ukspace.org",
   "adsadvance.co.uk",
-  "nasaspaceflight.com"
+  "nasaspaceflight.com",
+  "esa.int",
+  "bas.ac.uk",
+  "nature.com"
  ]
 }
