@@ -25,6 +25,13 @@
    "f": "2026-12-31T05:26:14Z"
   },
   {
+   "t": "DeSimplex: Uncertainty-Aware Runtime Assurance Architecture for Learning-Enabled Autonomy",
+   "u": "https://arxiv.org/abs/2612.47515",
+   "s": "arxiv.org",
+   "d": "2026-12-30",
+   "f": "2027-01-02T07:10:59Z"
+  },
+  {
    "t": "Spacewalk Begins to Complete Pump Module Installation on Station",
    "u": "https://nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station",
    "s": "nasa.gov",
@@ -564,5 +571,5 @@
    "f": "2026-12-14T06:12:02Z"
   }
  ],
- "updated": "2027-01-02T06:26:02Z"
+ "updated": "2027-01-02T07:10:59Z"
 }
